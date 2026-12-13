@@ -10,8 +10,6 @@
 
 **Xpods brings the AirPods features Apple keeps for its own devices to Android, and adds Android-native versions of the features Apple only offers on the iPhone.** It speaks the AirPods' own Bluetooth control protocol, so on Android 17 most features work without root.
 
-Bikesh ([ASCII2741](https://github.com/ASCII2741)) develops Xpods independently.
-
 **Every feature is free.** There are no purchases, no license keys and nothing locked. If Xpods is useful to you, you can [support it](#support-xpods).
 
 ## Highlights
