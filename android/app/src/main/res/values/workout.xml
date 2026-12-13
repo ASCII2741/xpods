@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Before the workout -->
+    <string name="workout_type_title">Workout type</string>
+    <string name="workout_type_walking">Walking</string>
+    <string name="workout_type_running">Running</string>
+    <string name="workout_type_biking">Cycling</string>
+    <string name="workout_type_strength">Strength training</string>
+    <string name="workout_type_other">Other workout</string>
+    <string name="workout_max_hr">Maximum heart rate</string>
+    <string name="workout_max_hr_description">Heart-rate zones are based on %1$d bpm. A common estimate is 220 minus your age.</string>
+    <string name="workout_not_connected">Connect your AirPods to start a workout.</string>
+    <string name="workout_ready">Your AirPods measure your heart rate during the workout, also while the screen is off.</string>
+    <string name="workout_start">Start workout</string>
+    <string name="workout_health_connect_on">When you end a workout, it is saved to Health Connect together with your heart rate.</string>
+    <string name="workout_health_connect_off">To save workouts to Health Connect, turn on Save to Health Connect on the Heart Rate screen.</string>
+    <string name="workout_health_connect_permission">To save workouts to Health Connect, allow Xpods to write exercise data.</string>
+    <string name="workout_health_connect_play">Saving workouts to Health Connect is not available in this version.</string>
+
+    <!-- During the workout -->
+    <string name="workout_paused">Paused</string>
+    <string name="workout_paused_note">Paused. Your heart rate is still shown but does not count for this workout.</string>
+    <string name="workout_reconnecting">AirPods disconnected. The workout continues, and heart rate comes back when they reconnect.</string>
+    <string name="workout_not_measuring">Heart rate is not being measured.</string>
+    <string name="workout_measure">Measure heart rate</string>
+    <string name="workout_pause">Pause</string>
+    <string name="workout_resume">Resume</string>
+    <string name="workout_end">End workout</string>
+    <string name="workout_zone">Zone %1$d</string>
+    <string name="workout_zone_below">Below zone 1</string>
+    <string name="workout_zone_range">%1$d–%2$d bpm</string>
+    <string name="workout_zone_from">%1$d bpm and above</string>
+    <string name="workout_section_stats">This workout</string>
+    <string name="workout_section_zones">Time in heart-rate zones</string>
+    <string name="workout_zone_note">Zones are based on a maximum heart rate of %1$d bpm.</string>
+    <string name="workout_leave_title">Leave the workout screen?</string>
+    <string name="workout_leave_message">The workout keeps running and measuring your heart rate. To pause or end it, come back through Heart Rate, then Start a workout.</string>
+    <string name="workout_leave">Leave</string>
+    <string name="workout_stay">Stay</string>
+
+    <!-- After the workout -->
+    <string name="workout_summary_title">Workout ended</string>
+    <string name="workout_saving">Saving to Health Connect…</string>
+    <string name="workout_saved">Saved to Health Connect.</string>
+    <string name="workout_not_saved">The workout could not be saved to Health Connect.</string>
+    <string name="workout_health_connect_hint">Not saved to Health Connect. To save workouts, turn on Save to Health Connect on the Heart Rate screen.</string>
+    <string name="workout_health_connect_permission_needed">Not saved yet. Allow Xpods to write exercise data to Health Connect to save this workout.</string>
+    <string name="workout_too_short">Workouts shorter than %1$d seconds are not saved to Health Connect.</string>
+    <string name="workout_done">Done</string>
+</resources>

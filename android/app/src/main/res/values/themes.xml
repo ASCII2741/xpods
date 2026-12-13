@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme. Compose draws the screens; these items only cover the launch
+         window and system bars. Icons are dark on the light theme and light on the dark one. -->
+    <style name="Theme.Xpods" parent="Theme.AppCompat.DayNight">
+         <item name="android:windowBackground">@color/xpods_background</item>
+         <item name="android:windowLightStatusBar">?android:attr/isLightTheme</item>
+         <item name="android:windowLightNavigationBar">?android:attr/isLightTheme</item>
+         <item name="android:statusBarColor">@android:color/transparent</item>
+         <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Quick panel (QuickSettingsDialogActivity): the window stays see-through and the panel draws
+         its own Xpods scrim. No backdrop blur (design: sheets and dialogs). -->
+    <style name="Theme.TransparentDialog" parent="Theme.AppCompat.Dialog">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item> <!-- Set to false for full width -->
+        <item name="android:backgroundDimEnabled">true</item> <!-- Dim background -->
+        <item name="android:windowAnimationStyle">@android:style/Animation.Translucent</item> <!-- Optional: Add animation -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+  <style name="Theme.Xpods.AppWidgetContainerParent" parent="@android:style/Theme.DeviceDefault">
+    <item name="appWidgetRadius">32dp</item>
+    <item name="appWidgetPadding">0dp</item>
+  </style>
+
+  <style name="Theme.Xpods.AppWidgetContainer" parent="Theme.Xpods.AppWidgetContainerParent">
+    <item name="appWidgetPadding">0dp</item>
+  </style>
+</resources>

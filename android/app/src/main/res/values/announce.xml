@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Announce Notifications -->
+    <string name="announce_unavailable_play">Announce Notifications is not available in this version.</string>
+    <string name="announce_toggle">Announce Notifications</string>
+    <string name="announce_toggle_description">Reads new notifications from the apps you choose aloud through your AirPods while you wear them.</string>
+
+    <!-- Notification access -->
+    <string name="announce_access_title">Notification access</string>
+    <string name="announce_access_allowed">Allowed</string>
+    <string name="announce_disclosure">To read notifications aloud, Xpods needs notification access, which lets it see the notifications on this phone. Xpods reads aloud only notifications from the apps you tick, only through your AirPods, and keeps nothing afterwards. With this access Xpods also notices calls ringing in other apps, such as WhatsApp or Telegram, so you can answer or decline them by nodding or shaking your head while you wear your AirPods; you can turn that off on this screen. Notification content is never logged, saved or sent anywhere; it stays on this phone.</string>
+    <string name="announce_grant_access">Allow notification access</string>
+    <string name="announce_restricted_settings_hint">If the switch for Xpods is greyed out, open App info, tap the menu in the top corner, choose Allow restricted settings, then try again.</string>
+    <string name="announce_open_app_info">Open App info</string>
+    <string name="announce_settings_unavailable">Could not open the system settings.</string>
+
+    <!-- Options -->
+    <string name="announce_options_title">Options</string>
+    <string name="announce_sender_only">Announce sender only</string>
+    <string name="announce_sender_only_description">Reads the app and the sender, not the message.</string>
+    <string name="announce_only_locked">Only when the phone is locked</string>
+    <string name="announce_only_locked_description">Stays quiet while you are using the phone.</string>
+    <string name="announce_gestures">Head gestures</string>
+    <string name="announce_gestures_mark_read">Shake your head to dismiss. Nod to mark as read.</string>
+    <string name="announce_gestures_open">Shake your head to dismiss. Nod to open the app.</string>
+    <string name="announce_gestures_dismiss_only">Shake your head to dismiss.</string>
+
+    <!-- Nod action -->
+    <string name="announce_nod_title">When you nod</string>
+    <string name="announce_nod_mark_read">Mark as read</string>
+    <string name="announce_nod_open">Open the app</string>
+    <string name="announce_nod_none">Do nothing</string>
+    <string name="announce_nod_description">Mark as read works only for apps that offer it on their notifications. Android may not let an app open while the phone is locked or Xpods is in the background.</string>
+
+    <!-- Calls from other apps (CallNotificationHandler, pref voip_head_gestures) -->
+    <string name="announce_calls_title">Calls from other apps</string>
+    <string name="announce_call_gestures">Answer with head gestures</string>
+    <string name="announce_call_gestures_description">When a call from another app, such as WhatsApp or Telegram, rings while you wear your AirPods, nod to answer or shake your head to decline. Works even when Announce Notifications is off. Needs notification access and Head gestures turned on.</string>
+
+    <!-- Apps -->
+    <string name="announce_apps_title">Apps</string>
+    <string name="announce_apps_description">Only notifications from the apps you tick are read aloud. Apps that notified you recently are listed first.</string>
+    <string name="announce_apps_loading">Loading apps…</string>
+    <string name="announce_apps_empty">No apps found.</string>
+    <string name="announce_apps_none_ticked">Tick at least one app. Nothing is read aloud until you do.</string>
+
+    <!-- Notes -->
+    <string name="announce_conditions_note">Notifications are read only while your AirPods are connected to Xpods, at least one AirPod is in your ear and the sound goes to your AirPods. Silent and hidden notifications, repeats of a notification already read, ongoing notifications, calls and alarms are skipped, and Do Not Disturb is respected.</string>
+    <string name="announce_background_note">After the phone restarts or Xpods is updated, Android may block announcements until you open Xpods once.</string>
+
+    <!-- Spoken in place of the app name when it cannot be read. -->
+    <string name="announce_unknown_app">Notification</string>
+</resources>

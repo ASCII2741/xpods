@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms. -->
+<resources>
+    <!-- Google Play does not allow external donation links, so the Buy me a coffee row is hidden. -->
+    <string name="xpods_donate_url" translatable="false"></string>
+</resources>

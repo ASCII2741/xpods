@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Xpods status glyph for notifications and Quick Settings tiles: the monochrome launcher mark
+    (drawable-v24/ic_launcher_monochrome.xml, a woven X with stereo sound waves) scaled from its
+    108-unit canvas onto a 24dp icon. The system tints it, so only white and alpha are used.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.4"
+        android:scaleY="0.4"
+        android:translateX="-42"
+        android:translateY="-42">
+        <path
+            android:pathData="M72,36L60.36,47.64M47.64,60.36L36,72"
+            android:strokeColor="@android:color/white"
+            android:strokeLineCap="butt"
+            android:strokeWidth="12" />
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M66,36a6,6 0,1 0,12 0a6,6 0,1 0,-12 0zM30,72a6,6 0,1 0,12 0a6,6 0,1 0,-12 0z" />
+        <path
+            android:pathData="M36,36L72,72"
+            android:strokeColor="@android:color/white"
+            android:strokeLineCap="round"
+            android:strokeWidth="12" />
+        <path
+            android:pathData="M33.95,49.74A20.5,20.5 0,0 0,33.95 58.26M74.05,49.74A20.5,20.5 0,0 1,74.05 58.26"
+            android:strokeColor="@android:color/white"
+            android:strokeLineCap="round"
+            android:strokeWidth="4" />
+        <path
+            android:pathData="M28.63,44.77A27,27 0,0 0,28.63 63.23M79.37,44.77A27,27 0,0 1,79.37 63.23"
+            android:strokeAlpha="0.6"
+            android:strokeColor="@android:color/white"
+            android:strokeLineCap="round"
+            android:strokeWidth="4" />
+    </group>
+</vector>

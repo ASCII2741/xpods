@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="health_rationale_title">How Xpods uses Health Connect</string>
+    <string name="health_rationale_body">Xpods writes to Health Connect only after you turn on Save to Health Connect on the Heart Rate screen.\n\nWhat is written: heart rate measured by your AirPods, saved as one record per minute of measuring, and workouts you record in Xpods, with their start time, end time and type. Each record names your AirPods model as the source device.\n\nXpods only asks for permission to write. It does not read any data from Health Connect, and Xpods itself does not upload anything. Which other apps can read this data is up to you, in Health Connect.\n\nTo stop, turn off Save to Health Connect or remove the Xpods permissions in Health Connect. Data already written stays in Health Connect until you delete it there.\n\nHeart-rate readings from Xpods are for fitness use only and are not medical measurements.</string>
+    <string name="health_connect_toggle">Save to Health Connect</string>
+    <string name="health_connect_unavailable">Health Connect is not available on this device. It needs Android 14 or later.</string>
+    <string name="health_connect_grant">Allow access in Health Connect</string>
+</resources>

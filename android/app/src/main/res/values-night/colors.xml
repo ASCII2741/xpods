@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Xpods "Midnight Signal" tokens, dark theme. popup_* in values/colors.xml point at these
+         names, so they switch with the theme. -->
+    <color name="xpods_background">#FF0A0D22</color>
+    <color name="xpods_background_deep">#FF070916</color>
+    <color name="xpods_surface">#FF111535</color>
+    <color name="xpods_surface_high">#FF1A1F4D</color>
+    <color name="xpods_surface_top">#FF252B63</color>
+    <color name="xpods_outline">#FF5A6099</color>
+    <!-- #BEC8FF at 10%: 1dp card edge -->
+    <color name="xpods_hairline">#1ABEC8FF</color>
+    <color name="xpods_text">#FFF2F4FF</color>
+    <color name="xpods_text_secondary">#FFB9BEE6</color>
+    <color name="xpods_text_tertiary">#FF8F95C8</color>
+    <color name="xpods_accent_start">#FF22D3EE</color>
+    <color name="xpods_accent_end">#FFA78BFA</color>
+    <color name="xpods_on_accent">#FF070916</color>
+    <color name="xpods_ok">#FF34D399</color>
+    <color name="xpods_warn">#FFFBBF24</color>
+    <color name="xpods_error">#FFFB7185</color>
+</resources>

@@ -1,0 +1,20 @@
+<resources>
+
+  <style name="Widget.Xpods.AppWidget.Container" parent="android:Widget"></style>
+
+  <style name="Widget.Xpods.AppWidget.InnerView" parent="android:Widget"></style>
+
+  <!-- RemoteViews and service overlays inflate platform views without an AppCompat activity. -->
+  <style name="Widget.Xpods.Icon" parent="">
+    <item name="android:tint">@color/xpods_text</item>
+  </style>
+  <style name="Widget.Xpods.Icon.Charging">
+    <item name="android:tint">@color/xpods_ok</item>
+  </style>
+  <style name="Widget.Xpods.Icon.Secondary">
+    <item name="android:tint">@color/xpods_text_secondary</item>
+  </style>
+  <style name="Widget.Xpods.Icon.OnAccent">
+    <item name="android:tint">@color/xpods_on_accent</item>
+  </style>
+</resources>

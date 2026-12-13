@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Xpods charging case: original line art from docs/design/chosen-design.json, a 36x31 rounded
+    rectangle (radius 11) with a lid line at one third and a status dot.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="44dp"
+    android:height="40dp"
+    android:viewportWidth="44"
+    android:viewportHeight="40">
+    <path
+        android:fillColor="@color/xpods_surface_high"
+        android:pathData="M15,5H29A11,11 0,0 1,40 16V25A11,11 0,0 1,29 36H15A11,11 0,0 1,4 25V16A11,11 0,0 1,15 5Z"
+        android:strokeColor="@color/xpods_text"
+        android:strokeWidth="1.6" />
+    <path
+        android:pathData="M4.8,16.5h34.4"
+        android:strokeColor="@color/xpods_text_tertiary"
+        android:strokeWidth="1.4" />
+    <path
+        android:fillColor="@color/xpods_ok"
+        android:pathData="M20.1,23a1.9,1.9 0,1 0,3.8 0a1.9,1.9 0,1 0,-3.8 0z" />
+</vector>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Status and the Start button -->
+    <string name="live_translation_intro">Choose a microphone and the language being spoken, then press Start. What is said appears in the transcript below.</string>
+    <string name="live_translation_listening_phone">Listening with the phone microphone…</string>
+    <string name="live_translation_listening_airpods">Listening with the AirPods microphone…</string>
+    <string name="live_translation_start">Start</string>
+    <string name="live_translation_stop">Stop</string>
+    <string name="live_translation_unavailable">Speech recognition is not available on this phone.</string>
+
+    <!-- Microphone -->
+    <string name="live_translation_source_title">Microphone</string>
+    <string name="live_translation_source_phone">Phone microphone (other person)</string>
+    <string name="live_translation_source_airpods">AirPods microphone (you)</string>
+    <string name="live_translation_source_not_connected">Not connected</string>
+    <string name="live_translation_airpods_mic_note">The AirPods microphone is tuned for your own voice and may not pick up other people. For the person you are talking to, hold the phone toward them and use the phone microphone.</string>
+
+    <!-- Languages and translation -->
+    <string name="live_translation_language_title">Language</string>
+    <string name="live_translation_language">Spoken language</string>
+    <string name="live_translation_translation_title">Translation</string>
+    <string name="live_translation_target">Translate to</string>
+    <string name="live_translation_target_off">Do not translate</string>
+    <string name="live_translation_target_none">Not available for this language</string>
+    <string name="live_translation_speak">Speak translation</string>
+    <string name="live_translation_speak_description">Reads each translation aloud in your AirPods. Used with the phone microphone only, so your own speech is not translated back into your ears.</string>
+    <string name="live_translation_no_voice">No text-to-speech voice is installed for this language, so translations are shown but not spoken.</string>
+    <string name="live_translation_transcript_only">On-device translation is not available on this phone, so Live Translation shows a transcript only.</string>
+
+    <!-- Transcript -->
+    <string name="live_translation_transcript_title">Transcript</string>
+    <string name="live_translation_transcript_empty">Nothing yet.</string>
+    <string name="live_translation_clear">Clear</string>
+    <string name="live_translation_translation_failed">Could not translate this line.</string>
+
+    <!-- Microphone permission, asked when Start is first pressed -->
+    <string name="live_translation_permission_title">Microphone access</string>
+    <string name="live_translation_permission_disclosure">Live Translation listens through the microphone you choose and turns speech into text on this phone while this screen is open. Nothing is recorded or saved. Android asks you to allow microphone access next.</string>
+    <string name="live_translation_permission_continue">Continue</string>
+    <string name="live_translation_permission_denied">Microphone access is off for Xpods. Allow it in the app settings to use Live Translation.</string>
+    <string name="live_translation_open_settings">Open settings</string>
+
+    <!-- AirPods microphone problems; listening continues with the phone microphone -->
+    <string name="live_translation_pipe_unsupported">The speech recognizer on this phone does not accept audio from the AirPods microphone, so the phone microphone is used instead.</string>
+    <string name="live_translation_airpods_no_audio">No audio arrived from the AirPods microphone, so the phone microphone is used instead. Check that the AirPods are in your ears.</string>
+    <string name="live_translation_airpods_stopped">The AirPods microphone stopped sending audio, so the phone microphone is used instead.</string>
+    <string name="live_translation_airpods_unavailable">The AirPods microphone is not available right now, so the phone microphone is used instead.</string>
+    <string name="live_translation_mic_blocked">The microphone is muted or in use by a call. Unmute it or end the call, then press Start.</string>
+
+    <!-- Recognizer errors; listening stops -->
+    <string name="live_translation_error_language_unsupported">The speech recognizer does not support this language. Choose another one.</string>
+    <string name="live_translation_error_language_unavailable">This language is not downloaded for on-device speech recognition yet.</string>
+    <string name="live_translation_download_language">Download language</string>
+    <string name="live_translation_download_requested">Download requested. Press Start again when it has finished.</string>
+    <string name="live_translation_download_failed">The download could not be started. Choose another language.</string>
+    <string name="live_translation_error_busy">The speech recognizer is busy in another app. Try again in a moment.</string>
+    <string name="live_translation_error_network">The speech service could not be reached.</string>
+    <string name="live_translation_error_service">The speech service stopped. Press Start to try again.</string>
+    <string name="live_translation_error_generic">Speech recognition stopped (error %1$d). Press Start to try again.</string>
+
+    <!-- Privacy -->
+    <string name="live_translation_privacy">Speech recognition and translation run on this phone. Audio and text stay on the device and are not saved, and the transcript is cleared when you leave this screen.</string>
+    <string name="live_translation_privacy_default_service">This phone has no on-device speech recognition, so its default speech service is used and asked to work offline. Xpods does not save audio or text, and the transcript is cleared when you leave this screen.</string>
+</resources>

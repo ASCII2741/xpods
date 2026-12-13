@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Quick Settings tile labels, used in the manifest and on the live tiles. -->
+    <string name="tile_anc_label">Listening mode</string>
+    <string name="tile_conversation_awareness">Conversation Awareness</string>
+    <string name="tile_camera">Camera remote</string>
+
+    <!-- Listening mode tile: the current mode is the tile label. -->
+    <string name="tile_mode_off">Off</string>
+    <string name="tile_mode_transparency">Transparency</string>
+    <string name="tile_mode_adaptive">Adaptive</string>
+    <string name="tile_mode_noise_cancellation">Noise Cancellation</string>
+
+    <!-- Tile subtitles; Quick Settings cuts these off at about 15 characters. -->
+    <string name="tile_disconnected">Disconnected</string>
+    <string name="tile_not_supported">Not supported</string>
+
+    <!-- Launcher shortcuts: short labels about 10 characters at most, long labels about 25. -->
+    <string name="shortcut_camera_short">Camera</string>
+    <string name="shortcut_camera_long">Camera remote</string>
+    <string name="shortcut_heart_rate_short">Heart rate</string>
+    <string name="shortcut_heart_rate_long">Measure heart rate</string>
+    <string name="shortcut_find_short">Find</string>
+    <string name="shortcut_find_long">Find AirPods</string>
+</resources>

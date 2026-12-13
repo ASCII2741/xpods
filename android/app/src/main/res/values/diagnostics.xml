@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="diagnostics_service_unavailable">AirPods details appear here while Xpods is running and connected. The phone checks work without AirPods.</string>
+
+    <string name="diagnostics_capabilities">AirPods capabilities</string>
+    <string name="diagnostics_no_capabilities">No capability list received on this connection.</string>
+    <string name="diagnostics_capabilities_complete">All %1$d entries were read.</string>
+    <string name="diagnostics_capabilities_incomplete">%1$d entries were read. Reading stopped at an id of unknown size, so later entries are missing.</string>
+    <string name="diagnostics_no_protocol">Advertised features without a known protocol</string>
+    <string name="diagnostics_ear_tip_fit_test">Ear-tip fit test (0x17)</string>
+    <string name="diagnostics_case_sound">Case sound (0x12)</string>
+    <string name="diagnostics_hearing_test">Hearing test (0xD0)</string>
+    <string name="diagnostics_advertised_no_protocol">Advertised, no known protocol</string>
+    <string name="diagnostics_not_advertised">Not advertised</string>
+    <string name="diagnostics_unknown_incomplete">Unknown, the list is incomplete</string>
+
+    <string name="diagnostics_buds">Buds</string>
+    <string name="diagnostics_connection">AACP connection</string>
+    <string name="diagnostics_connected">Connected</string>
+    <string name="diagnostics_not_connected">Not connected</string>
+    <string name="diagnostics_primary_bud">Primary bud</string>
+    <string name="diagnostics_left">Left</string>
+    <string name="diagnostics_right">Right</string>
+    <string name="diagnostics_left_in_ear">Left in ear</string>
+    <string name="diagnostics_right_in_ear">Right in ear</string>
+    <string name="diagnostics_yes">Yes</string>
+    <string name="diagnostics_no">No</string>
+    <string name="diagnostics_unknown">Unknown</string>
+
+    <string name="diagnostics_sensor_services">Sensor services</string>
+    <string name="diagnostics_descriptor_services">Published services (descriptor field 5)</string>
+    <string name="diagnostics_ack_services">Acknowledged services (fields 9 and 12)</string>
+    <string name="diagnostics_none">None</string>
+    <string name="diagnostics_rejected_tails">Rejected heart-rate reports</string>
+    <string name="diagnostics_rejected_tails_description">Status bytes of reports that were not used, with how often each was seen. Heart rates are never shown here.</string>
+    <string name="diagnostics_rejected_tail">%1$s x %2$d</string>
+
+    <string name="diagnostics_control_values">Control values</string>
+    <string name="diagnostics_control_values_description">Values the AirPods reported on this connection. Ids without a name follow the named ones.</string>
+    <string name="diagnostics_no_control_values">No control values reported.</string>
+
+    <string name="diagnostics_phone">Phone</string>
+    <string name="diagnostics_probes_description">What this phone offers to Xpods: speech recognition, on-device translation, Health Connect, spatial audio, companion devices, text-to-speech and the decoder for the AirPods microphone. Results are also written to logcat with the tag XpodsProbe.</string>
+    <string name="diagnostics_probes_not_run">Not checked yet</string>
+    <string name="diagnostics_run_probes">Run probes</string>
+    <string name="diagnostics_running_probes">Running probes…</string>
+
+    <string name="diagnostics_packet_log">Packet log</string>
+    <string name="diagnostics_packet_log_description">Kept in memory only and cleared when Xpods stops. Keys, serial numbers, addresses, names, sensor readings and audio are hidden, and packets of unknown content show only their type and length.</string>
+    <string name="diagnostics_packet_log_entries">Entries</string>
+    <string name="diagnostics_copy_packet_log">Copy packet log</string>
+    <string name="diagnostics_packet_log_copied_newest">Copied the newest %1$d entries.</string>
+    <string name="diagnostics_packet_log_copy_failed">Could not copy the packet log.</string>
+    <string name="diagnostics_packet_log_clip_label">Xpods packet log</string>
+
+    <!-- Device details and the root log collector entry -->
+    <string name="diagnostics_this_phone">This phone</string>
+    <string name="diagnostics_android_version">Android version</string>
+    <string name="diagnostics_app_version">Xpods version</string>
+    <string name="diagnostics_copy_device_details">Copy device details</string>
+    <string name="diagnostics_device_details_clip_label">Xpods device details</string>
+    <string name="diagnostics_device_details_copy_failed">Could not copy the device details.</string>
+    <string name="diagnostics_collect_logs_root">Collect logs (root)</string>
+</resources>

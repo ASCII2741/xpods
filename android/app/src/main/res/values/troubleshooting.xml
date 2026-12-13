@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Troubleshooting (root log collector), reached from Diagnostics on rooted phones.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="troubleshooting_step_xposed">Check in Xposed that the Xpods module has Bluetooth in its scope.</string>
+    <string name="troubleshooting_step_disconnect">Put your AirPods in the case and close the lid so they disconnect.</string>
+    <string name="troubleshooting_step_preparing">Preparing to collect logs…</string>
+    <string name="troubleshooting_step_collecting">Open the case and connect your AirPods. Collection stops a few seconds after they connect, or tap Stop.</string>
+    <string name="troubleshooting_step_done">Logs collected. Save or share them.</string>
+
+    <string name="troubleshooting_open_xposed">Open Xposed settings</string>
+    <string name="troubleshooting_continue">Continue</string>
+    <string name="troubleshooting_preparing">Preparing…</string>
+    <string name="troubleshooting_collecting">Collecting logs…</string>
+    <string name="troubleshooting_stop">Stop</string>
+    <string name="troubleshooting_share">Share</string>
+    <string name="troubleshooting_save">Save</string>
+    <string name="troubleshooting_done">Done</string>
+    <string name="troubleshooting_share_log">Share log</string>
+    <string name="troubleshooting_log_content">Log</string>
+
+    <string name="troubleshooting_log_saved">Log saved</string>
+    <!-- %1$s: file name of the saved log -->
+    <string name="troubleshooting_log_saved_named">Log saved: %1$s</string>
+    <!-- %1$s: system error message -->
+    <string name="troubleshooting_save_failed">Could not save the log: %1$s</string>
+    <!-- %1$s: system error message -->
+    <string name="troubleshooting_collect_failed">Could not collect logs: %1$s</string>
+    <!-- %1$s: system error message -->
+    <string name="troubleshooting_log_load_failed">Could not open the log: %1$s</string>
+    <string name="troubleshooting_collection_stopped">Log collection stopped</string>
+
+    <string name="troubleshooting_delete">Delete</string>
+    <string name="troubleshooting_delete_all">Delete all</string>
+    <string name="troubleshooting_delete_log_title">Delete this log?</string>
+    <string name="troubleshooting_delete_all_title">Delete all logs?</string>
+    <string name="troubleshooting_delete_message">This cannot be undone.</string>
+    <string name="troubleshooting_log_deleted">Log deleted</string>
+    <string name="troubleshooting_delete_failed">Could not delete the log</string>
+    <string name="troubleshooting_delete_all_failed">Could not delete the logs</string>
+    <plurals name="troubleshooting_logs_deleted">
+        <item quantity="one">Deleted %d log</item>
+        <item quantity="other">Deleted %d logs</item>
+    </plurals>
+</resources>

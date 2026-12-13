@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="capture_permission">Allow camera access to take photos and videos here with your AirPods. Xpods saves them to your gallery.</string>
+    <string name="capture_allow">Allow camera access</string>
+    <string name="capture_unavailable">Camera unavailable</string>
+    <string name="capture_retry">Try again</string>
+    <string name="capture_photo_mode">Photo</string>
+    <string name="capture_video_mode">Video</string>
+    <string name="capture_flip">Flip camera</string>
+    <string name="capture_photo">Take photo</string>
+    <string name="capture_record">Start recording</string>
+    <string name="capture_stop">Stop recording</string>
+    <string name="capture_elapsed">%1$02d:%2$02d</string>
+    <string name="capture_audio">Record sound</string>
+    <string name="capture_muted">Microphone access denied. Videos will be silent.</string>
+    <string name="capture_gesture_hint">Use either stem to take a photo or start and stop video. The selected gesture returns to its usual action when you leave the camera.</string>
+    <string name="capture_saved">Saved to DCIM/Xpods</string>
+    <string name="capture_failed">Couldn’t save the capture. Check camera access and free space.</string>
+    <string name="capture_in_app_note">The remote works in this in-app camera. Video sound uses the phone’s selected microphone.</string>
+    <string name="capture_not_connected">AirPods are not connected. Use the on-screen button.</string>
+</resources>

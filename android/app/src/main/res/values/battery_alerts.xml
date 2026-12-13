@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="battery_alerts_channel">Low battery</string>
+    <string name="battery_alerts_channel_description">Alerts when an AirPod or the case is running low on battery.</string>
+    <string name="battery_alerts_toggle">Low-battery notifications</string>
+    <string name="battery_alerts_toggle_description">Notify once at 20 and 10 percent for each AirPod and the case.</string>
+    <string name="battery_alert_title_left">Left AirPod battery low</string>
+    <string name="battery_alert_title_right">Right AirPod battery low</string>
+    <string name="battery_alert_title_case">Case battery low</string>
+    <string name="battery_alert_text">%1$d%% battery remaining</string>
+</resources>

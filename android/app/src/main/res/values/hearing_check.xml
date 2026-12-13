@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Intro -->
+    <string name="hearing_check_title">Hearing check (not a medical test)</string>
+    <string name="hearing_check_disclaimer">This check plays quiet beeps in one ear at a time and suggests Custom EQ settings from your answers. It is not a medical hearing test. It cannot detect or diagnose hearing loss and does not replace a test by a hearing professional. The results are relative to this phone and these AirPods, not calibrated hearing levels, and cannot be compared with an audiogram.</string>
+    <string name="hearing_check_before">Before you start</string>
+    <string name="hearing_check_quiet_room">Sit in a quiet room</string>
+    <string name="hearing_check_quiet_room_description">Background noise hides the quietest beeps.</string>
+    <string name="hearing_check_wear_both">Wear both AirPods</string>
+    <string name="hearing_check_both_in">Both AirPods are in your ears.</string>
+    <string name="hearing_check_put_both_in">Put both AirPods in your ears.</string>
+    <string name="hearing_check_volume">Media volume</string>
+    <string name="hearing_check_volume_description">Set to %1$d%% while the check runs, then put back.</string>
+    <string name="hearing_check_noise_cancellation">Noise Cancellation</string>
+    <string name="hearing_check_noise_cancellation_description">Turned on while the check runs, then your listening mode is put back.</string>
+    <string name="hearing_check_phone_sound">Phone sound settings</string>
+    <string name="hearing_check_phone_sound_description">For a fair result, turn off Mono audio, keep the left and right balance centered, and turn off sound effects such as an equalizer or surround sound.</string>
+    <string name="hearing_check_how">You will hear three short beeps at a time, first in your right ear, then in your left. After each set, answer whether you heard them. Some are very quiet, so answer honestly. The check takes about 5 to 10 minutes.</string>
+    <string name="hearing_check_start">Start check</string>
+    <string name="hearing_check_not_connected">Connect your AirPods to start.</string>
+    <string name="hearing_check_no_media_audio">Media audio is not connected to your AirPods. Turn on media audio for them in Bluetooth settings.</string>
+    <string name="hearing_check_kept">Kept result</string>
+    <string name="hearing_check_kept_from">Result from %1$s</string>
+
+    <!-- Test -->
+    <string name="hearing_check_right_ear">Right ear</string>
+    <string name="hearing_check_left_ear">Left ear</string>
+    <string name="hearing_check_progress">%1$s · frequency %2$d of %3$d</string>
+    <string name="hearing_check_frequency">%1$d Hz</string>
+    <string name="hearing_check_listen">Listen…</string>
+    <string name="hearing_check_question">Did you hear the beeps?</string>
+    <string name="hearing_check_heard">I heard it</string>
+    <string name="hearing_check_did_not_hear">I did not hear it</string>
+    <string name="hearing_check_paused_disconnected">Your AirPods disconnected. The check continues when they reconnect.</string>
+    <string name="hearing_check_paused_ears">Put both AirPods back in your ears to continue.</string>
+    <string name="hearing_check_tone_failed">The beeps could not be played through your AirPods.</string>
+    <string name="hearing_check_try_again">Try again</string>
+    <string name="hearing_check_ear_done">Right ear done. Next, the beeps play in your left ear.</string>
+    <string name="hearing_check_continue">Continue</string>
+    <string name="hearing_check_stop">Stop check</string>
+
+    <!-- Result -->
+    <string name="hearing_check_results">Your results</string>
+    <string name="hearing_check_frequency_column">Frequency</string>
+    <string name="hearing_check_db">%1$d dB</string>
+    <string name="hearing_check_not_heard">Not heard</string>
+    <string name="hearing_check_results_note">Each value is the level of the quietest beep you heard, in dB relative to the loudest sound this phone sends at the check volume. A value closer to zero means a louder beep was needed. Not heard: no reliable answer, even at the loudest beep. These values only compare your own results across frequencies and ears.</string>
+    <string name="hearing_check_eq">Suggested Custom EQ</string>
+    <string name="hearing_check_eq_note">Bands you heard less well than your others are raised and the rest are lowered, on the Custom EQ scale where 50 is flat. The suggestion is relative and does not measure how well you hear.</string>
+    <string name="hearing_check_apply">Apply as Custom EQ</string>
+    <string name="hearing_check_applied">Custom EQ applied</string>
+    <string name="hearing_check_apply_needs_connection">Connect your AirPods to apply the suggestion.</string>
+    <string name="hearing_check_not_hearing_aid">This does not configure the Hearing Aid feature or any other hearing setting of your AirPods.</string>
+    <string name="hearing_check_keep">Keep result</string>
+    <string name="hearing_check_kept_toast">Result kept on this phone</string>
+    <string name="hearing_check_delete_kept">Delete kept result</string>
+    <string name="hearing_check_deleted_toast">Kept result deleted</string>
+    <string name="hearing_check_keep_note">Results are discarded when you leave this screen unless you keep them. A kept result stays on this phone only and is not backed up.</string>
+    <string name="hearing_check_done">Done</string>
+    <string name="hearing_check_professional">If you have any concerns about your hearing, see a hearing professional.</string>
+</resources>

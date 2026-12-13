@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    App Settings and About.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="root_features">Root features</string>
+    <string name="settings_email_support">Email support</string>
+    <string name="settings_report_bug">Report a bug</string>
+    <string name="settings_close">Close</string>
+    <string name="settings_send">Send</string>
+    <!-- Appearance: follow the system dark mode, or always light or dark -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="about_donate">Buy me a coffee</string>
+    <string name="about_donate_description">Xpods is free. Tips keep it going.</string>
+    <!-- About > License. %1$s is xpods_copyright, which stays in English. -->
+    <string name="about_license">License</string>
+    <string name="about_license_description">GPL-3.0-or-later. Free software with no warranty. %1$s</string>
+</resources>

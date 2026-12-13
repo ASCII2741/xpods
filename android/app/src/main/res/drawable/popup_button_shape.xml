@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Popup close button: Xpods icon-button shape (16dp radius) on the tonal surface. -->
+<shape
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <solid
+        android:color="@color/xpods_surface_high">
+    </solid>
+
+    <corners
+        android:radius="16dp">
+    </corners>
+
+</shape>

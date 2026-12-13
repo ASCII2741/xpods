@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Material Symbols "bolt" (Outlined, filled) by Google, Apache License 2.0.
+    The group maps the symbol's 960-unit grid (y from -960 to 0) onto the 24x24 viewport.
+    Callers tint it (Widget.Xpods.Icon.Charging), so only white is used.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:scaleX="0.025"
+        android:scaleY="0.025"
+        android:translateY="24">
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="m320-80 40-280H160l360-520h80l-40 320h240L400-80h-80Z" />
+    </group>
+</vector>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Static launcher shortcuts. MainActivity reads the OPEN_SCREEN extra (EXTRA_OPEN_SCREEN in
+    services/tiles/CameraTileService.kt) and opens the screen once onboarding is done.
+    The system parses this file, so keep the ids, target names and extra values literal strings;
+    labels must be string resources.
+    The icon is the adaptive launcher icon: launchers usually put a plain glyph such as the white
+    @drawable/airpods on a white backdrop, where it would not be visible.
+-->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="camera"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_camera_short"
+        android:shortcutLongLabel="@string/shortcut_camera_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.ascii2741.xpods"
+            android:targetClass="io.github.ascii2741.xpods.MainActivity">
+            <extra
+                android:name="io.github.ascii2741.xpods.OPEN_SCREEN"
+                android:value="camera" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="heart_rate"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_heart_rate_short"
+        android:shortcutLongLabel="@string/shortcut_heart_rate_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.ascii2741.xpods"
+            android:targetClass="io.github.ascii2741.xpods.MainActivity">
+            <extra
+                android:name="io.github.ascii2741.xpods.OPEN_SCREEN"
+                android:value="heart_rate" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="find"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_find_short"
+        android:shortcutLongLabel="@string/shortcut_find_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.ascii2741.xpods"
+            android:targetClass="io.github.ascii2741.xpods.MainActivity">
+            <extra
+                android:name="io.github.ascii2741.xpods.OPEN_SCREEN"
+                android:value="find" />
+        </intent>
+    </shortcut>
+</shortcuts>

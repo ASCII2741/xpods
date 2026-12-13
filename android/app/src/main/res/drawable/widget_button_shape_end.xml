@@ -1,0 +1,16 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/xpods_surface_top" />
+            <corners android:topLeftRadius="8dp" android:topRightRadius="20dp" android:bottomLeftRadius="8dp" android:bottomRightRadius="20dp" />
+            <padding android:left="8dp" android:top="8dp" android:right="8dp" android:bottom="8dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/xpods_surface_high" />
+            <corners android:topLeftRadius="8dp" android:topRightRadius="20dp" android:bottomLeftRadius="8dp" android:bottomRightRadius="20dp" />
+            <padding android:left="8dp" android:top="8dp" android:right="8dp" android:bottom="8dp" />
+        </shape>
+    </item>
+</selector>

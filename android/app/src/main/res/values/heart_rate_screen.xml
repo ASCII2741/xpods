@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Screen -->
+    <string name="hr_not_connected">Connect your AirPods to measure heart rate.</string>
+    <string name="hr_intro">Wear one or both AirPods and press Start measuring.</string>
+    <string name="hr_measuring">Measuring. Keep your AirPods in your ears.</string>
+    <string name="hr_section_session">This measurement</string>
+    <string name="hr_stat_lowest">Lowest</string>
+    <string name="hr_stat_average">Average</string>
+    <string name="hr_stat_highest">Highest</string>
+    <string name="hr_stat_duration">Duration</string>
+    <string name="hr_section_measurement">Measurement</string>
+    <string name="hr_background">Keep measuring when I leave this screen</string>
+    <string name="hr_background_description">When on, measuring continues until you press Stop measuring or the AirPods disconnect. Uses more battery. When off, it stops when you leave this screen or the display turns off.</string>
+    <string name="hr_health_connect_description">Adds your readings to Health Connect, one record per minute of measuring.</string>
+    <string name="hr_health_connect_denied">Health Connect access was not allowed.</string>
+    <string name="hr_alert_high">High heart rate alert</string>
+    <string name="hr_alert_low">Low heart rate alert</string>
+    <string name="hr_alert_off">Off</string>
+    <string name="hr_alert_above">Notify when above %1$d bpm for a minute</string>
+    <string name="hr_alert_below">Notify when below %1$d bpm for a minute</string>
+    <string name="hr_alert_note">Alerts are checked only while heart rate is being measured.</string>
+    <string name="hr_notifications_needed">Allow notifications to get heart rate alerts.</string>
+    <string name="hr_allow_notifications">Allow notifications</string>
+    <!-- Shown in place of hr_allow_notifications once Android no longer shows its dialog. -->
+    <string name="hr_open_notification_settings">Open notification settings</string>
+    <!-- Before the connected model and its firmware are known; Start waits for them. -->
+    <string name="hr_reading_info">Reading information from your AirPods…</string>
+    <!-- In place of the screen, for a model without the sensor (reached from a shortcut). -->
+    <string name="hr_not_supported">These AirPods do not have a heart rate sensor.</string>
+    <string name="hr_medical_note">For fitness use only. Xpods and these readings are not a medical device and must not be used to diagnose or treat any condition.</string>
+    <string name="hr_start_workout">Start a workout</string>
+
+    <!-- Alerts -->
+    <string name="hr_alert_channel">Heart rate alerts</string>
+    <string name="hr_alert_channel_description">Tells you when your heart rate stays above or below your chosen limits while Xpods measures it.</string>
+    <string name="hr_alert_high_title">High heart rate</string>
+    <string name="hr_alert_low_title">Low heart rate</string>
+    <string name="hr_alert_body">Your heart rate has been outside your chosen range for a minute.</string>
+</resources>

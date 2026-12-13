@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Xpods launcher mark: a woven X with stereo sound waves.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+    Drawn on the 108x108 adaptive-icon canvas; everything stays inside the 66dp safe zone.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Lower stroke of the X, split where the upper stroke passes over it. -->
+    <path
+        android:pathData="M72,36L60.36,47.64M47.64,60.36L36,72"
+        android:strokeWidth="12"
+        android:strokeLineCap="butt">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="36" android:startY="36" android:endX="72" android:endY="72" android:startColor="#FF22D3EE" android:endColor="#FFA78BFA" />
+        </aapt:attr>
+    </path>
+    <!-- Round ends of the lower stroke. -->
+    <path android:pathData="M66,36a6,6 0 1,0 12,0a6,6 0 1,0 -12,0zM30,72a6,6 0 1,0 12,0a6,6 0 1,0 -12,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="36" android:startY="36" android:endX="72" android:endY="72" android:startColor="#FF22D3EE" android:endColor="#FFA78BFA" />
+        </aapt:attr>
+    </path>
+    <!-- Upper stroke of the X. -->
+    <path
+        android:pathData="M36,36L72,72"
+        android:strokeWidth="12"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="36" android:startY="36" android:endX="72" android:endY="72" android:startColor="#FF22D3EE" android:endColor="#FFA78BFA" />
+        </aapt:attr>
+    </path>
+    <!-- Left channel sound waves. -->
+    <path
+        android:pathData="M33.95,49.74A20.5,20.5 0,0 0,33.95 58.26"
+        android:strokeColor="#FF22D3EE"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M28.63,44.77A27,27 0,0 0,28.63 63.23"
+        android:strokeAlpha="0.6"
+        android:strokeColor="#FF22D3EE"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+    <!-- Right channel sound waves. -->
+    <path
+        android:pathData="M74.05,49.74A20.5,20.5 0,0 1,74.05 58.26"
+        android:strokeColor="#FFA78BFA"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M79.37,44.77A27,27 0,0 1,79.37 63.23"
+        android:strokeAlpha="0.6"
+        android:strokeColor="#FFA78BFA"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+</vector>

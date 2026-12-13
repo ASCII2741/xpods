@@ -1,0 +1,270 @@
+import java.util.Properties
+
+val appVersionName = rootProject.extra["appVersionName"] as String
+val appVersionCode = rootProject.extra["appVersionCode"] as Int
+
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.aboutLibraries)
+//    alias(libs.plugins.hilt)
+    id("kotlin-parcelize")
+}
+
+val localPropsFile = rootProject.file("local.properties")
+val props = Properties().apply {
+    if (localPropsFile.exists()) {
+        load(localPropsFile.inputStream())
+    }
+}
+
+val releaseSigningAvailable = listOf(
+    "RELEASE_STORE_FILE",
+    "RELEASE_STORE_PASSWORD",
+    "RELEASE_KEY_ALIAS",
+    "RELEASE_KEY_PASSWORD"
+).all { props[it]?.toString()?.isNotBlank() == true }
+
+kotlin {
+    compilerOptions {
+        optIn.add(
+            "androidx.compose.material3.ExperimentalMaterial3ExpressiveApi"
+        )
+    }
+}
+
+android {
+    signingConfigs {
+        if (releaseSigningAvailable) {
+            create("release") {
+                storeFile = file(props["RELEASE_STORE_FILE"] as String)
+                storePassword = props["RELEASE_STORE_PASSWORD"] as String
+                keyAlias = props["RELEASE_KEY_ALIAS"] as String
+                keyPassword = props["RELEASE_KEY_PASSWORD"] as String
+            }
+        }
+    }
+    namespace = "io.github.ascii2741.xpods"
+    compileSdk = 37
+
+    defaultConfig {
+        applicationId = "io.github.ascii2741.xpods"
+        targetSdk = 37
+        versionCode = appVersionCode
+        versionName = appVersionName
+    }
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+            )
+            externalNativeBuild {
+                cmake {
+                    arguments += "-DCMAKE_BUILD_TYPE=Release"
+                }
+            }
+            if (releaseSigningAvailable) {
+                signingConfig = signingConfigs.getByName("release")
+            }
+            defaultConfig {
+                minSdk = 33
+            }
+        }
+        debug {
+            if (releaseSigningAvailable) {
+                signingConfig = signingConfigs.getByName("release")
+            }
+            versionNameSuffix = "-debug"
+            defaultConfig {
+                minSdk = 33
+            }
+        }
+    }
+    productFlavors {
+        create("foss") {
+            dimension = "env"
+            buildConfigField("Boolean", "PLAY_BUILD", "false")
+            buildConfigField("Boolean", "FEATURE_HEART_RATE", "true")
+            buildConfigField("Boolean", "FEATURE_HEALTH_CONNECT", "true")
+            buildConfigField("Boolean", "FEATURE_NOTIFICATION_ACCESS", "true")
+        }
+        create("play") {
+            dimension = "env"
+            buildConfigField("Boolean", "PLAY_BUILD", "true")
+            // Off until the Play health and notification-access declarations are filed.
+            buildConfigField("Boolean", "FEATURE_HEART_RATE", "false")
+            buildConfigField("Boolean", "FEATURE_HEALTH_CONNECT", "false")
+            buildConfigField("Boolean", "FEATURE_NOTIFICATION_ACCESS", "false")
+            versionNameSuffix = "-play"
+            minSdk = 36
+        }
+    }
+    testOptions {
+        unitTests.isReturnDefaultValues = true
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
+    }
+    buildFeatures {
+        compose = true
+        viewBinding = true
+        buildConfig = true
+    }
+    androidResources {
+        generateLocaleConfig = true
+    }
+    externalNativeBuild {
+        cmake {
+            path = file("src/main/cpp/CMakeLists.txt")
+            version = "3.22.1"
+        }
+    }
+
+    ndkVersion = "30.0.14904198"
+
+    flavorDimensions += "env"
+}
+
+dependencies {
+    testImplementation(libs.junit)
+    implementation(libs.protobuf.javalite)
+    implementation(libs.camera.core)
+    implementation(libs.camera.camera2)
+    implementation(libs.camera.lifecycle)
+    implementation(libs.camera.view)
+    implementation(libs.camera.video)
+    implementation(platform(libs.androidx.compose.bom))
+    implementation(libs.accompanist.permissions)
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.lifecycle.process)
+    implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.ui)
+    implementation(libs.androidx.ui.graphics)
+    implementation(libs.androidx.ui.tooling.preview)
+    implementation(libs.androidx.material3)
+    implementation(libs.annotations)
+    implementation(libs.androidx.navigation.compose)
+    implementation(libs.androidx.constraintlayout)
+    implementation(libs.androidx.dynamicanimation)
+    implementation(libs.androidx.compose.ui)
+    implementation(libs.androidx.compose.material.icons.core)
+    debugImplementation(libs.androidx.compose.ui.tooling)
+    implementation(libs.androidx.compose.foundation.layout)
+    implementation(libs.aboutlibraries)
+    implementation(libs.aboutlibraries.compose.m3)
+//    implementation(libs.hilt)
+//    implementation(libs.hilt.compiler)
+    compileOnly(libs.libxposed.api)
+    implementation(libs.libxposed.service)
+    // Proprietary Google Play libraries: play flavor only, never in the FOSS build.
+    add("playImplementation", libs.play.review)
+    add("playImplementation", libs.play.review.ktx)
+    implementation(libs.androidx.navigation3.ui)
+    implementation(libs.androidx.navigation3.runtime)
+    implementation(libs.androidx.lifecycle.viewmodel.navigation3)
+    implementation(libs.androidx.navigationevent)
+}
+
+aboutLibraries {
+    collect {
+        // Bundled assets that are not Gradle dependencies (Inter font, Material Symbols icons).
+        configPath = file("aboutlibraries")
+    }
+    export {
+        prettyPrint = true
+        excludeFields = listOf("generated")
+        outputFile = file("src/main/res/raw/aboutlibraries.json")
+    }
+}
+
+val rootModuleDir = rootProject.file("../root-module-manual")
+val releaseDir = rootProject.file("../release")
+
+fun cap(s: String) = s.replaceFirstChar { it.uppercase() }
+
+// Without the release key AGP writes app-foss-release-unsigned.apk; never package or rename that as a release.
+fun Task.requireReleaseSigning() {
+    val signed = releaseSigningAvailable
+    doFirst {
+        if (!signed) {
+            throw GradleException(
+                "Release signing is not configured. Set RELEASE_STORE_FILE, RELEASE_STORE_PASSWORD, " +
+                    "RELEASE_KEY_ALIAS and RELEASE_KEY_PASSWORD in local.properties."
+            )
+        }
+    }
+}
+
+fun registerRootModuleZipTask(
+    name: String,
+    flavor: String,
+    buildType: String
+) = tasks.register<Zip>(name) {
+
+    val variantTask = "assemble${cap(flavor)}${cap(buildType)}"
+    dependsOn(variantTask)
+    if (buildType == "release") requireReleaseSigning()
+
+    val apkPath = "outputs/apk/$flavor/$buildType/app-$flavor-$buildType.apk"
+
+    from(rootModuleDir)
+
+    duplicatesStrategy = DuplicatesStrategy.WARN
+
+    from(layout.buildDirectory.file(apkPath)) {
+        into("system/priv-app/Xpods")
+        rename { "Xpods.apk" }
+    }
+
+    delete(layout.buildDirectory.dir("outputs/rootModuleZips"))
+
+    archiveFileName.set("Xpods-FOSS-v$appVersionName-$appVersionCode-$buildType.zip")
+    destinationDirectory.set(layout.buildDirectory.dir("outputs/rootModuleZips"))
+}
+
+val zipRelease = registerRootModuleZipTask(
+    "zipReleaseModule",
+    "foss",
+    "release"
+)
+
+val zipDebug = registerRootModuleZipTask(
+    "zipDebugModule",
+    "foss",
+    "debug"
+)
+
+val collect = tasks.register<Copy>("collectReleaseArtifacts") {
+    description = "Collects release artifacts into a single directory."
+    requireReleaseSigning()
+
+    dependsOn(
+        zipRelease,
+        zipDebug,
+        "bundlePlayRelease"
+    )
+
+    into(releaseDir)
+
+    from(layout.buildDirectory.dir("outputs/apk/foss/release")) {
+        include("*.apk")
+        rename(".*", "Xpods-FOSS-v$appVersionName-$appVersionCode-release.apk")
+    }
+
+    from(layout.buildDirectory.dir("outputs/apk/foss/debug")) {
+        include("*.apk")
+        rename(".*", "Xpods-FOSS-v$appVersionName-$appVersionCode-debug.apk")
+    }
+
+    from(layout.buildDirectory.dir("outputs/bundle/playRelease")) {
+        include("*.aab")
+    }
+
+    from(layout.buildDirectory.dir("outputs/rootModuleZips")) {
+        include("*.zip")
+    }
+}

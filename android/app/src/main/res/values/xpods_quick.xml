@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Quick panel opened from the listening-mode Quick Settings tile.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="quick_panel_connected">Connected</string>
+    <string name="quick_panel_volume">Media volume</string>
+    <!-- Listening-mode widget, read by TalkBack on the current mode. %1$s is the mode name. -->
+    <string name="widget_mode_selected">%1$s, selected</string>
+</resources>

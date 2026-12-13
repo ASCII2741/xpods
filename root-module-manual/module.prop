@@ -1,0 +1,7 @@
+id=xpods
+name=Xpods
+version=v1.0.5
+versionCode=100050301
+author=@ASCII2741
+description=Installs Xpods as a system app so it can hold BLUETOOTH_PRIVILEGED and MODIFY_PHONE_STATE for better integration with Android.
+updateJson=https://raw.githubusercontent.com/ASCII2741/xpods/main/extras/update_nonpatch.json

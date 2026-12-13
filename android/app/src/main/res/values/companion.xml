@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- App Settings: optional Companion Device Manager association (KeepConnectedSetting) -->
+    <string name="companion_title">Background connection</string>
+    <string name="companion_toggle">Keep connected in background</string>
+    <string name="companion_description">Lets Android start Xpods when your AirPods connect, even after the app was closed, and show the new name in Bluetooth settings after a rename. Android asks you to allow it once.</string>
+    <string name="companion_no_airpods">Connect your AirPods to this phone once, then turn this on.</string>
+    <string name="companion_waiting">Waiting for Android to confirm…</string>
+    <string name="companion_failed">Android could not find the AirPods. Keep them connected and out of the case, then try again.</string>
+    <string name="companion_other_airpods">Set up for other AirPods. To use it with these AirPods, turn it off and on again.</string>
+</resources>

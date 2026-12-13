@@ -1,0 +1,20 @@
+{
+  "uniqueId": "com.google.material:material-symbols",
+  "name": "Material Symbols",
+  "description": "Material Symbols record_voice_over, smartphone, bolt, close, bluetooth and undo, and the Material Icons save icon. Copyright Google LLC.",
+  "website": "https://fonts.google.com/icons",
+  "developers": [
+    {
+      "name": "Google"
+    }
+  ],
+  "organization": {
+    "name": "Google LLC"
+  },
+  "scm": {
+    "url": "https://github.com/google/material-design-icons"
+  },
+  "licenses": [
+    "Apache-2.0"
+  ]
+}

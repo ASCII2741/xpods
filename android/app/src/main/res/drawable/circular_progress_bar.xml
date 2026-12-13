@@ -1,0 +1,17 @@
+<!-- Battery ring progress: the Xpods signal gradient swept over the filled arc, from 12 o'clock. -->
+<rotate
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fromDegrees="270"
+    android:toDegrees="270">
+    <shape
+        android:shape="ring"
+        android:innerRadiusRatio="3.0"
+        android:thickness="5dp"
+        android:useLevel="true">
+        <gradient
+            android:type="sweep"
+            android:useLevel="true"
+            android:startColor="@color/xpods_accent_start"
+            android:endColor="@color/xpods_accent_end" />
+    </shape>
+</rotate>

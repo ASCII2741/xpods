@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Main AirPods screen: battery gauges and feature tiles.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="home_connected">Connected</string>
+    <!-- Battery gauge, read by TalkBack. %1$s is Left, Right or Case. -->
+    <string name="home_battery_level">%1$s, %2$d percent</string>
+    <string name="home_battery_level_charging">%1$s, %2$d percent, charging</string>
+    <string name="home_battery_unknown">%1$s, unknown</string>
+    <!-- Under the case gauge when its level comes from the case's own Bluetooth advert. -->
+    <string name="home_battery_updated_now">Updated just now</string>
+    <plurals name="home_battery_updated_minutes">
+        <item quantity="one">Updated %d min ago</item>
+        <item quantity="other">Updated %d min ago</item>
+    </plurals>
+    <string name="home_disconnect_audio_hint">Xpods disconnected. To disconnect the audio too, use Android\'s Bluetooth settings.</string>
+</resources>

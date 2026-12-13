@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Audio and hearing screens.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="hearing_aid_enable_title">Enable Hearing Aid</string>
+    <string name="hearing_aid_enable_message">Enabling Hearing Aid will disable Headphone Accommodation and Customized Transparency Mode.</string>
+    <string name="hearing_aid_enable_confirm">Enable</string>
+    <!-- Equalizer, while Recommended is selected -->
+    <string name="eq_recommended_description">Your AirPods use their built-in tuning. Choose Custom to adjust low, mid and high.</string>
+</resources>

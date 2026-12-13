@@ -1,0 +1,9 @@
+<!-- Island undo button: the island's one action, so it takes the signal gradient (icon in xpods_on_accent). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <size android:width="64dp" android:height="64dp" />
+    <gradient
+        android:angle="315"
+        android:startColor="@color/xpods_accent_start"
+        android:endColor="@color/xpods_accent_end" />
+</shape>

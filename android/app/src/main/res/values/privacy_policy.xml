@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Xpods privacy policy, in-app form. Shown by PrivacyPolicyContent (onboarding page and
+    Settings > Privacy policy) in the order below. Keep in step with PRIVACY.md.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- %1$s: R.string.xpods_privacy_effective_date -->
+    <string name="policy_effective">Effective %1$s</string>
+
+    <string name="policy_short_version_title">The short version</string>
+    <string name="policy_short_version_body">Xpods works on your phone, with your AirPods, and nowhere else. There is no Xpods account, no Xpods server, no in-app purchases, no analytics, no ads and no crash reporting. The developer cannot see your data. Information leaves your phone only when you send it yourself, for example by sharing a recording or writing an email, or through the system and store services described below.</string>
+
+    <string name="policy_stored_title">What Xpods keeps on this phone</string>
+    <string name="policy_stored_body">• Your settings and choices in the app.\n• Details your AirPods report over Bluetooth: name, model, firmware version, serial numbers, Bluetooth addresses, and the pairing keys Xpods needs to read their battery and status.\n• The few items described under each feature below.\n\nAll of this is stored in the app’s private storage. It is left out of Android cloud backup and phone-to-phone transfer, so it is not copied to your Google account or to a new phone. Clearing the app’s storage or uninstalling Xpods deletes it.</string>
+
+    <string name="policy_internet_title">Internet</string>
+    <string name="policy_internet_body">Xpods’ own code never connects to the internet. Links you tap (GitHub or support pages) open in your browser or another app.</string>
+    <!-- FOSS build -->
+    <string name="policy_internet_foss">This version does not even have the internet permission.</string>
+    <!-- Play build only (BuildConfig.PLAY_BUILD true) -->
+    <string name="policy_internet_play">The Google Play version includes Google’s in-app review component, which can show Google Play’s rating prompt. The prompt is run by Google Play, under Google’s privacy policy. This version does not have the internet permission either.</string>
+
+    <string name="policy_bluetooth_title">Bluetooth and your AirPods</string>
+    <string name="policy_bluetooth_body">Xpods uses Bluetooth to find, connect to and control your AirPods. The scan is declared as not used for location, and Xpods never asks for your location. To stay connected it runs a background service with a notification, can start again after the phone restarts, and, if you turn on Keep connected in background, registers your AirPods with Android as a companion device.</string>
+
+    <string name="policy_calls_title">Phone calls</string>
+    <string name="policy_calls_body">Xpods checks whether the phone is ringing, in a call or idle, so it can answer or end a call when you use the AirPods controls or a head gesture, and manage audio switching. It does not read phone numbers, contacts or call history.</string>
+
+    <!-- Shown only when BuildConfig.FEATURE_HEART_RATE is true -->
+    <string name="policy_heart_rate_title">Heart rate</string>
+    <string name="policy_heart_rate_body">Heart-rate readings from your AirPods are kept in memory only, to show your current heart rate, the statistics of a measurement or workout, and the alerts you set. Readings are not saved by Xpods. Your alert limits and workout preferences are saved as settings.</string>
+
+    <!-- Shown only when BuildConfig.FEATURE_HEALTH_CONNECT is true -->
+    <string name="policy_health_connect_title">Health Connect</string>
+    <string name="policy_health_connect_body">Only after you turn on Save to Health Connect, Xpods writes your heart rate (one record per minute of measuring) and the workouts you record (start, end and type) to Health Connect, naming your AirPods model as the source. Xpods asks only for permission to write and never reads from Health Connect. Health data is used only to provide this feature. It is never used for advertising and never shared by Xpods with anyone. You decide in Health Connect which other apps can read it, and you can delete it there.</string>
+
+    <string name="policy_recordings_title">Microphone recordings</string>
+    <string name="policy_recordings_body">The AirPods recorder uses the AirPods microphone only while you are recording. A recording in progress is held in a temporary file. It is kept only when you tap Save; otherwise it is deleted when you close the recorder. Saved recordings stay in the app, are left out of backups, and leave the phone only when you share them.</string>
+
+    <string name="policy_camera_title">Camera</string>
+    <string name="policy_camera_body">The camera is used only while the Xpods camera screen is open. Photos and videos are saved to your gallery in DCIM/Xpods, where they are treated like your other photos, including by any photo backup you use. Xpods adds no location to them. Videos include sound only when Record sound is on and microphone access is allowed.</string>
+
+    <!-- Shown only when BuildConfig.FEATURE_NOTIFICATION_ACCESS is true -->
+    <string name="policy_announce_title">Announce Notifications and call gestures</string>
+    <string name="policy_announce_body">If you allow notification access, Xpods reads new notifications from the apps you choose aloud through your AirPods, and lets you answer or decline ringing calls from other apps with a head gesture. The text is passed to your phone’s text-to-speech engine to be spoken. Xpods holds it in memory only for as long as that takes, and never logs, saves or sends it. Only the list of apps you chose is saved. To build that list, Xpods looks at which apps are installed; this stays on the phone.</string>
+
+    <string name="policy_translation_title">Live Translation</string>
+    <string name="policy_translation_body">Speech recognition and translation run only while the Live Translation screen is open, using the speech, translation and text-to-speech services built into your phone. Xpods uses the on-device recogniser when there is one; otherwise it uses the phone’s default speech service and asks it to work offline. Those services belong to your phone’s maker or to Google and follow their own privacy policies. Xpods does not save audio or text, and the transcript is cleared when you leave the screen.</string>
+
+    <string name="policy_find_title">Find AirPods</string>
+    <string name="policy_find_body">When your AirPods disconnect, Xpods saves the time, their battery levels and whether they were in your ears or in the case. It contains no location. If you turn on the left-behind alert, Xpods shows a notification when they do not reconnect. Forget last seen deletes the record.</string>
+
+    <string name="policy_hearing_check_title">Hearing Check</string>
+    <string name="policy_hearing_check_body">Your answers and results are kept in memory and discarded when you leave the hearing check. A result is stored only when you tap Keep result, and Delete kept result removes it. The hearing check is not a medical test.</string>
+
+    <string name="policy_logs_title">Logs and diagnostics</string>
+    <string name="policy_logs_body">The Diagnostics screen keeps a short log of Bluetooth messages in memory only, with keys, serial numbers, names and addresses removed. It leaves the app only if you copy it. On rooted phones, Troubleshooting can capture system Bluetooth logs to a file in the app. Those files can contain Bluetooth addresses and stay on the phone unless you share them.</string>
+
+    <string name="policy_payments_title">Purchases and donations</string>
+    <string name="policy_payments_body">Xpods has no in-app purchases, subscriptions or paid features. Every feature is free, and Xpods handles no payment data.</string>
+    <!-- Appended to policy_payments_body only while xpods_donate_url is set (not in the Play build) -->
+    <string name="policy_payments_donate">The optional Buy me a coffee link (on the home screen, in Settings and in What\'s new) opens the Buy Me a Coffee website in your browser. Anything you give there is handled by that website under its own privacy policy; Xpods is not involved.</string>
+
+    <string name="policy_contact_dev_title">Contacting the developer</string>
+    <string name="policy_contact_dev_body">Nothing is sent automatically. If you report an issue on GitHub, the form is pre-filled with your phone’s make, model and Android build, and the Xpods version. You can edit or remove anything before sending. What you send is then held by GitHub and is public.</string>
+    <!-- Appended to policy_contact_dev_body only while a contact email is set (Email support shown) -->
+    <string name="policy_contact_dev_email">If you use the contact form, your email app opens with a draft that includes your message and the same details, which you can also edit before sending. What you send by email is held by your email provider.</string>
+
+    <string name="policy_permissions_title">Permissions</string>
+    <string name="policy_permissions_body">Xpods asks for each permission only for the feature that needs it: Bluetooth (your AirPods), notifications (status and alerts), phone (calls), microphone (recorder, Live Translation, video sound), camera (camera remote), display over other apps (connection popup), and, where available, Health Connect and notification access. You can refuse or withdraw any of them in Android settings; only the related feature stops working.</string>
+
+    <string name="policy_children_title">Children</string>
+    <string name="policy_children_body">Xpods is not directed at children and collects no information from anyone.</string>
+
+    <string name="policy_changes_title">Changes</string>
+    <string name="policy_changes_body">If this policy changes, the new version appears here and in the project repository with a new date.</string>
+
+    <string name="policy_about_title">About</string>
+    <string name="policy_about_body">Xpods is independent and is not affiliated with or endorsed by Apple.</string>
+
+    <string name="policy_contact_title">Contact</string>
+    <!-- %1$s: the support email, or the GitHub issues page while no email is set (XpodsLinks.contact) -->
+    <string name="policy_contact_body">Questions about this policy: %1$s</string>
+</resources>

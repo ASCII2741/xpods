@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Xpods branding and credits shown in App Settings > About.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="about_developer">Developer</string>
+    <string name="about_developer_name" translatable="false">ASCII2741</string>
+    <string name="xpods_project_url" translatable="false">https://github.com/ASCII2741/xpods</string>
+    <string name="xpods_license_url" translatable="false">https://github.com/ASCII2741/xpods/blob/main/LICENSE</string>
+    <string name="xpods_copyright" translatable="false">Copyright (C) 2026 ASCII2741 and Xpods contributors.</string>
+
+    <!--
+        Release links and dates. The app reads contact and support links only from here,
+        through utils/XpodsLinks.kt. Keep PRIVACY.md in step (effective date, Contact).
+        - xpods_contact_email: support address. While empty, Email support is hidden and the
+          privacy policy names xpods_issues_url as the contact.
+        - xpods_issues_url: never leave empty; it is the fallback contact.
+        - xpods_donate_url: Buy Me a Coffee page behind the "Buy me a coffee" row in About. While
+          empty, the row is hidden. The play flavor overrides it with "" in src/play/res/values.
+        - xpods_privacy_effective_date: shown at the top of the in-app privacy policy; set for
+          the 1.0.5 release. If it is blank or still a {placeholder}, that line is left out.
+    -->
+    <string name="xpods_contact_email" translatable="false"></string>
+    <string name="xpods_issues_url" translatable="false">https://github.com/ASCII2741/xpods/issues</string>
+    <string name="xpods_donate_url" translatable="false">https://buymeacoffee.com/ascii2741</string>
+    <string name="xpods_privacy_url" translatable="false">https://github.com/ASCII2741/xpods/blob/main/PRIVACY.md</string>
+    <string name="xpods_privacy_effective_date" translatable="false">December 13, 2026</string>
+</resources>

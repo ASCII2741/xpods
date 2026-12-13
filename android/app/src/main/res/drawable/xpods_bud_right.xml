@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Xpods right earbud: original line art (head, tilted ear tip, rounded stem) on a 40x48 grid,
+    from docs/design/chosen-design.json. xpods_bud_left.xml is this drawing mirrored.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="48dp"
+    android:viewportWidth="40"
+    android:viewportHeight="48">
+    <group
+        android:pivotX="11"
+        android:pivotY="15"
+        android:rotation="-18">
+        <path
+            android:fillColor="@color/xpods_surface_top"
+            android:pathData="M5.5,15a5.5,8 0,1 0,11 0a5.5,8 0,1 0,-11 0z"
+            android:strokeColor="@color/xpods_text_tertiary"
+            android:strokeWidth="1.5" />
+    </group>
+    <path
+        android:fillColor="@color/xpods_surface_high"
+        android:pathData="M24.25,16A4.25,4.25 0,0 1,28.5 20.25V39.75A4.25,4.25 0,0 1,24.25 44A4.25,4.25 0,0 1,20 39.75V20.25A4.25,4.25 0,0 1,24.25 16Z"
+        android:strokeColor="@color/xpods_text"
+        android:strokeWidth="1.6" />
+    <path
+        android:fillColor="@color/xpods_surface_high"
+        android:pathData="M13,13.5C13,7.6 17.6,4 22.5,4C28.3,4 32,8.2 32,13.5C32,19.6 27.8,24 22,24C16.6,24 13,19.8 13,13.5Z"
+        android:strokeColor="@color/xpods_text"
+        android:strokeWidth="1.6" />
+    <path
+        android:pathData="M21,9.5h5"
+        android:strokeColor="@color/xpods_accent_start"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+    <path
+        android:pathData="M24.2,38v3"
+        android:strokeColor="@color/xpods_accent_end"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+</vector>

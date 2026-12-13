@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Backup and device-transfer rules for Android 12 (API 31) and higher.
+   See https://developer.android.com/about/versions/12/backup-restore#xml-changes
+   Keep both lists identical to each other and to backup_rules.xml.
+
+   settings.xml holds the AirPods IRK, encryption key, serial numbers and Bluetooth
+   addresses, so it is excluded as a whole until those move to their own file.
+   packet_logs.xml, find.xml, hearing_check.xml and recordings/ hold packet captures,
+   last-seen data, hearing results and microphone recordings; logs/ holds the Troubleshooting
+   log captures (Bluetooth logcat with addresses, and from older builds key material and serial
+   numbers). None of it leaves the device. license.xml held the license key of older builds;
+   XpodsApplication deletes it at startup; it stays excluded so a leftover key is never copied.
+   Excluding paths that do not exist yet is allowed.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="settings.xml" />
+        <exclude domain="sharedpref" path="packet_logs.xml" />
+        <exclude domain="sharedpref" path="find.xml" />
+        <exclude domain="sharedpref" path="hearing_check.xml" />
+        <exclude domain="sharedpref" path="license.xml" />
+        <exclude domain="file" path="recordings/" />
+        <exclude domain="file" path="logs/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="settings.xml" />
+        <exclude domain="sharedpref" path="packet_logs.xml" />
+        <exclude domain="sharedpref" path="find.xml" />
+        <exclude domain="sharedpref" path="hearing_check.xml" />
+        <exclude domain="sharedpref" path="license.xml" />
+        <exclude domain="file" path="recordings/" />
+        <exclude domain="file" path="logs/" />
+    </device-transfer>
+</data-extraction-rules>

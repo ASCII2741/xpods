@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Root module scripts and props run on Android; keep LF on every checkout
+root-module-manual/** text eol=lf

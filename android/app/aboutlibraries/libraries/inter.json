@@ -1,0 +1,18 @@
+{
+  "uniqueId": "me.rsms:inter",
+  "artifactVersion": "4.001",
+  "name": "Inter",
+  "description": "Typeface used for all text in the app and its widgets (res/font/inter.ttf). Copyright (c) 2016 The Inter Project Authors.",
+  "website": "https://rsms.me/inter/",
+  "developers": [
+    {
+      "name": "The Inter Project Authors"
+    }
+  ],
+  "scm": {
+    "url": "https://github.com/rsms/inter"
+  },
+  "licenses": [
+    "OFL-1.1"
+  ]
+}

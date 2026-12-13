@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Activity screens: head tracking, heart rate, workout.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="head_tracking_compat_title">Compatibility mode</string>
+    <string name="head_tracking_compat_description">Sends alternate commands to start and stop head tracking. Change this if head tracking does not start.</string>
+    <string name="activity_live">Live</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">Duration %1$s</string>
+    <string name="head_tracking_velocity">Velocity</string>
+    <string name="head_tracking_axis_horizontal">Horizontal</string>
+    <string name="head_tracking_axis_vertical">Vertical</string>
+    <string name="head_tracking_test_gestures">Test head gestures</string>
+    <string name="head_tracking_gesture_yes">\"Yes\" gesture detected.</string>
+    <string name="head_tracking_gesture_no">\"No\" gesture detected.</string>
+</resources>

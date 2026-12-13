@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Play flavor changes to src/main/AndroidManifest.xml.
+    Removes components behind feature flags that are false in this flavor
+    (FEATURE_HEALTH_CONNECT, FEATURE_NOTIFICATION_ACCESS). The names below must match the main
+    manifest exactly.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Health Connect: no health-apps declaration filed for Play yet. -->
+    <uses-permission
+        android:name="android.permission.health.WRITE_HEART_RATE"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.health.WRITE_EXERCISE"
+        tools:node="remove" />
+
+    <application>
+        <activity
+            android:name=".health.HealthPermissionsRationaleActivity"
+            tools:node="remove" />
+        <activity-alias
+            android:name=".ViewPermissionUsageActivity"
+            tools:node="remove" />
+
+        <!-- Announce Notifications and VoIP call gestures: no notification-access declaration
+             filed for Play yet. -->
+        <service
+            android:name=".services.AnnounceNotificationService"
+            tools:node="remove" />
+    </application>
+
+</manifest>

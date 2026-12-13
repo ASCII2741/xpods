@@ -1,0 +1,119 @@
+name: Android CI
+
+# Manual runs only. Releases are built, signed and uploaded locally (docs/RELEASE_CHECKLIST.md).
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: Branch to build
+        required: true
+        default: main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # Sized for GitHub's standard runners (4 vCPU, 16 GB RAM).
+      GRADLE_OPTS: '-Dorg.gradle.jvmargs="-Xmx6g -XX:MaxMetaspaceSize=1g -XX:+UseParallelGC" -Dkotlin.daemon.jvm.options="-Xmx3g,-XX:+UseParallelGC" -Dorg.gradle.workers.max=4'
+    outputs:
+      short_sha: ${{ steps.vars.outputs.short_sha }}
+      app_version: ${{ steps.version.outputs.app_version }}
+      version_code: ${{ steps.version.outputs.version_code }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: true
+          fetch-depth: 0
+          ref: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.branch || github.ref }}
+      - uses: actions/setup-java@v5
+        with:
+          distribution: zulu
+          java-version: 21
+
+      - name: Mount Gradle Cache
+        uses: actions/cache@v6
+        with:
+          key: ${{ github.repository }}-android-gradle-cache
+          path: ~/.gradle
+
+      - name: Mount Native NDK CXX Cache
+        uses: actions/cache@v6
+        with:
+          key: ${{ github.repository }}-android-cxx-cache
+          path: android/app/.cxx
+
+      - name: Mount Android NDK
+        uses: actions/cache@v6
+        with:
+          key: ${{ github.repository }}-android-ndk
+          path: /usr/local/lib/android/sdk/ndk
+
+      - name: Decode keystore
+        if: github.event_name != 'pull_request'
+        run: echo "${{ secrets.RELEASE_KEYSTORE_FILE }}" | base64 --decode > android/release.keystore
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: platform-tools
+      - name: Accept Licenses
+        run: yes | sdkmanager --licenses
+      - name: Install NDK
+        run: |
+          if [ ! -d "/usr/local/lib/android/sdk/ndk/30.0.14904198" ]; then
+            sdkmanager "ndk;30.0.14904198"
+          else
+            echo "NDK 30.0.14904198 already cached on sticky disk"
+          fi
+
+      - name: Create local.properties
+        if: github.event_name != 'pull_request'
+        run: |
+          cat <<EOF > android/local.properties
+          RELEASE_STORE_FILE=../release.keystore
+          RELEASE_STORE_PASSWORD=${{ secrets.RELEASE_STORE_PASSWORD }}
+          RELEASE_KEY_ALIAS=${{ secrets.RELEASE_KEY_ALIAS }}
+          RELEASE_KEY_PASSWORD=${{ secrets.RELEASE_KEY_PASSWORD }}
+          EOF
+      - name: Build debug APK for PRs
+        if: github.event_name == 'pull_request'
+        run: ./gradlew assembleFossDebug
+        working-directory: android
+      - name: Build release artifacts
+        if: github.event_name != 'pull_request'
+        run: ./gradlew collectReleaseArtifacts
+        working-directory: android
+      - name: Get app version
+        id: version
+        working-directory: android
+        run: |
+          VERSION_OUTPUT=$(./gradlew -q printAppVersion)
+          echo "$VERSION_OUTPUT" | sed -n 's/^VERSION_NAME=/app_version=/p' >> "$GITHUB_OUTPUT"
+          echo "$VERSION_OUTPUT" | sed -n 's/^VERSION_CODE=/version_code=/p' >> "$GITHUB_OUTPUT"
+      - name: Stop Gradle Daemons
+        run: ./gradlew --stop
+        working-directory: android
+      - id: vars
+        run: echo "short_sha=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v7
+        if: github.event_name != 'pull_request'
+        with:
+          name: apk-release
+          path: release/*release.apk
+
+      - uses: actions/upload-artifact@v7
+        if: github.event_name == 'pull_request'
+        with:
+          name: apk-debug
+          path: android/app/build/outputs/apk/foss/debug/app-foss-debug.apk
+
+      - uses: actions/upload-artifact@v7
+        if: github.event_name != 'pull_request'
+        with:
+          name: apk-debug
+          path: release/*debug.apk
+
+      - uses: actions/upload-artifact@v7
+        if: github.event_name != 'pull_request'
+        with:
+          name: release-bundle
+          path: release/*.aab

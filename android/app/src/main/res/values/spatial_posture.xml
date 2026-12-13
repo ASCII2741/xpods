@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Spatial audio status row: what Android's spatializer reports for the current audio output -->
+    <string name="spatial_audio">Spatial audio</string>
+    <string name="spatial_on">On for multichannel media</string>
+    <string name="spatial_on_stereo">On for stereo and multichannel media</string>
+    <string name="spatial_on_other">On</string>
+    <string name="spatial_off">Off</string>
+    <string name="spatial_unavailable">Not available for the current audio output</string>
+    <string name="spatial_unsupported">Not supported on this phone</string>
+    <string name="spatial_unknown">Android did not report a status</string>
+    <string name="spatial_head_tracking_note">Head-tracked spatial audio needs root on Android.</string>
+    <string name="spatial_head_tracker_available">Android reports a head tracker for the current audio output.</string>
+
+    <!-- Posture section on the Head Tracking screen -->
+    <string name="posture_title">Posture</string>
+    <string name="posture_neck_angle">Neck angle</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">Start head tracking to see your neck angle.</string>
+    <string name="posture_calibrate_hint">Sit upright, look straight ahead and tap Calibrate upright.</string>
+    <string name="posture_waiting">Waiting for head tracking data. Keep looking straight ahead.</string>
+    <string name="posture_no_data">No head tracking data. Check that the AirPods are in your ears.</string>
+    <string name="posture_calibrate">Calibrate upright</string>
+    <string name="posture_slouch_warning">Your head has been tilted down more than %1$d° for %2$d seconds. Sit up and lift your head.</string>
+    <string name="posture_note">Positive values mean your head is tilted down from the calibrated position. Measured only while this screen is open; nothing is tracked in the background.</string>
+</resources>

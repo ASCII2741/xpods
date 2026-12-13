@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="recordings_save">Save</string>
+    <string name="recordings_export">Export…</string>
+    <string name="recordings_no_space">Could not keep this recording in the app. Free some storage or delete old recordings, or use Export to save it somewhere else.</string>
+    <string name="recordings_saved">Saved recordings</string>
+    <string name="recordings_empty">No saved recordings yet. Record a clip above and tap Save to keep it here.</string>
+    <string name="recordings_entry">%1$s · %2$s</string>
+    <string name="recordings_playing">%1$s · Playing</string>
+    <string name="recordings_paused">%1$s · Paused</string>
+    <string name="recordings_total_size">Recordings use %1$s on this phone. They stay on this device and are not backed up.</string>
+    <string name="recordings_actions">More actions</string>
+    <string name="recordings_share">Share</string>
+    <string name="recordings_share_title">Share recording</string>
+    <string name="recordings_share_error">No app is available to share this recording.</string>
+    <string name="recordings_rename">Rename</string>
+    <string name="recordings_rename_title">Rename recording</string>
+    <string name="recordings_name_hint">Name</string>
+    <string name="recordings_name_invalid">Enter a name without slashes.</string>
+    <string name="recordings_rename_error">Could not rename this recording.</string>
+    <string name="recordings_delete">Delete</string>
+    <string name="recordings_delete_title">Delete recording?</string>
+    <string name="recordings_delete_message">“%1$s” will be removed from this phone. This cannot be undone.</string>
+    <string name="recordings_delete_error">Could not delete this recording.</string>
+    <string name="recordings_play_error">This recording cannot be played.</string>
+</resources>

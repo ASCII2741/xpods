@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- Play sound -->
+    <string name="find_play_sound_title">Play sound</string>
+    <string name="find_play_both">Play on both AirPods</string>
+    <string name="find_play_left">Play on left AirPod</string>
+    <string name="find_play_right">Play on right AirPod</string>
+    <string name="find_stop">Stop sound</string>
+    <string name="find_play_description">Plays a tone through the AirPods that gets louder over 10 seconds, at the current media volume. Works only while they are connected to this phone.</string>
+    <string name="find_not_connected">AirPods are not connected to this phone, so they cannot play a sound.</string>
+    <string name="find_no_output">The AirPods are not available as an audio output. Check that media audio is on for them in Bluetooth settings.</string>
+    <string name="find_in_ear_title">AirPods in your ears</string>
+    <string name="find_in_ear_warning">At least one AirPod is in an ear. The tone gets loud. Take the AirPods out before playing a sound.</string>
+    <string name="find_play_anyway">Play anyway</string>
+
+    <!-- Last seen -->
+    <string name="find_last_seen_title">Last seen</string>
+    <string name="find_last_seen_description">Saved on this phone when the AirPods disconnect. No location is recorded.</string>
+    <string name="find_last_seen_connected">Connected to this phone now</string>
+    <string name="find_last_seen_none">No record yet</string>
+    <string name="find_last_seen_when">Disconnected</string>
+    <string name="find_last_seen_state">Where they were</string>
+    <string name="find_last_seen_battery">Battery</string>
+    <string name="find_last_seen_clear">Forget last seen</string>
+    <string name="find_just_now">Just now</string>
+    <string name="find_state_wearing">In your ears</string>
+    <string name="find_state_in_case">In the case</string>
+    <string name="find_state_out_of_case">Out of the case</string>
+    <string name="find_battery_left">Left %1$d%%</string>
+    <string name="find_battery_right">Right %1$d%%</string>
+    <string name="find_battery_case">Case %1$d%%</string>
+    <string name="find_battery_unknown">Unknown</string>
+
+    <!-- Left-behind alert -->
+    <string name="find_alerts_title">Alerts</string>
+    <string name="find_left_behind_toggle">Left-behind alert</string>
+    <string name="find_left_behind_description">Notify when the AirPods disconnect while out of the case and do not reconnect within a minute. Not sent when Bluetooth is turned off.</string>
+    <string name="find_notifications_denied">Notifications are off for Xpods, so the alert cannot be shown. Allow notifications in the app settings.</string>
+    <string name="find_alerts_channel">Left-behind alerts</string>
+    <string name="find_alerts_channel_description">Notifies when the AirPods disconnect while out of the case.</string>
+    <string name="find_left_behind_title">AirPods left behind?</string>
+    <string name="find_left_behind_text">Disconnected at %1$s while out of the case.</string>
+
+    <!-- Nearby signal -->
+    <string name="find_nearby_title">Nearby signal</string>
+    <string name="find_nearby_description">Bluetooth signal strength from the AirPods. More bars usually means closer. AirPods in a closed case are not detected.</string>
+    <string name="find_signal_none">Not detected</string>
+    <string name="find_signal_1">Very weak</string>
+    <string name="find_signal_2">Weak</string>
+    <string name="find_signal_3">Fair</string>
+    <string name="find_signal_4">Strong</string>
+    <string name="find_signal_5">Very strong</string>
+    <string name="find_signal_bars">%1$d of %2$d bars</string>
+
+    <string name="find_not_apple">This is not Apple Find My. It works only near this phone.</string>
+</resources>
