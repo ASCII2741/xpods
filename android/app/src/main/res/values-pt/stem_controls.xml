@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stem_controls_title">Controles</string>
+    <string name="stem_press_once">Pressionar uma vez</string>
+    <string name="stem_press_twice">Pressionar duas vezes</string>
+    <string name="stem_press_three">Pressionar três vezes</string>
+    <string name="stem_press_hold">Pressionar e segurar</string>
+    <string name="stem_action_play_pause">Reproduzir/Pausar</string>
+    <string name="stem_action_next">Próxima faixa</string>
+    <string name="stem_action_previous">Faixa anterior</string>
+    <string name="stem_action_cycle">Mudar o modo de audição</string>
+    <string name="stem_action_conversation">Ativar/desativar Detecção de Conversa</string>
+    <string name="stem_action_battery">Dizer o nível da bateria</string>
+    <string name="stem_action_assistant">Assistente digital</string>
+    <string name="stem_action_none">Não fazer nada</string>
+    <string name="stem_once_note">Também atende chamadas</string>
+    <string name="stem_assistant_note">Só abre se o Xpods puder se sobrepor a outros apps ou se Manter conectado em segundo plano estiver ativado em Configurações.</string>
+    <string name="stem_cycle_title">Modos de audição</string>
+    <string name="stem_cycle_note">Ao pressionar, você alterna entre os modos ativados. Pelo menos dois permanecem ativados.</string>
+    <string name="stem_call_note">Durante uma chamada, pressionar a haste serve para atender, silenciar e desligar, como de costume.</string>
+    <string name="stem_reset">Restaurar padrões</string>
+</resources>

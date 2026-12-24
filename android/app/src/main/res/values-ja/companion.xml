@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="companion_title">バックグラウンド接続</string>
+    <string name="companion_toggle">バックグラウンドで接続を維持</string>
+    <string name="companion_description">アプリを閉じた後でも、AirPodsの接続時にAndroidがXpodsを起動できるようにします。また、名前を変更した後、Bluetooth設定に新しい名前を表示できるようにします。Androidから一度だけ許可を求められます。</string>
+    <string name="companion_no_airpods">AirPodsをこのスマートフォンに一度接続してから、オンにしてください。</string>
+    <string name="companion_waiting">Androidの確認を待っています…</string>
+    <string name="companion_failed">AndroidがAirPodsを見つけられませんでした。充電ケースから出して接続したままにし、もう一度お試しください。</string>
+    <string name="companion_other_airpods">別のAirPods用に設定されています。このAirPodsで使用するには、一度オフにしてからもう一度オンにしてください。</string>
+</resources>

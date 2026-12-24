@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_home">홈</string>
+    <string name="privacy_policy_title">개인정보 처리방침</string>
+    <string name="head_tracking_start">머리 추적 시작</string>
+    <string name="head_tracking_stop">머리 추적 일시 정지</string>
+</resources>

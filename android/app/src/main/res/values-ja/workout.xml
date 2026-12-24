@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_type_title">ワークアウトの種類</string>
+    <string name="workout_type_walking">ウォーキング</string>
+    <string name="workout_type_running">ランニング</string>
+    <string name="workout_type_biking">サイクリング</string>
+    <string name="workout_type_strength">筋力トレーニング</string>
+    <string name="workout_type_other">その他のワークアウト</string>
+    <string name="workout_max_hr">最大心拍数</string>
+    <string name="workout_max_hr_description">心拍数ゾーンは%1$d bpmを基準にしています。一般的な目安は、220から年齢を引いた値です。</string>
+    <string name="workout_not_connected">ワークアウトを開始するにはAirPodsを接続してください。</string>
+    <string name="workout_ready">ワークアウト中は、画面がオフのときもAirPodsが心拍数を測定します。</string>
+    <string name="workout_start">ワークアウトを開始</string>
+    <string name="workout_health_connect_on">ワークアウトを終了すると、心拍数とともにHealth Connectに保存されます。</string>
+    <string name="workout_health_connect_off">ワークアウトをHealth Connectに保存するには、「心拍数」画面で「Health Connectに保存」をオンにしてください。</string>
+    <string name="workout_health_connect_permission">ワークアウトをHealth Connectに保存するには、Xpodsにエクササイズデータの書き込みを許可してください。</string>
+    <string name="workout_health_connect_play">このバージョンでは、ワークアウトをHealth Connectに保存できません。</string>
+    <string name="workout_paused">一時停止中</string>
+    <string name="workout_paused_note">一時停止中です。心拍数は引き続き表示されますが、このワークアウトには反映されません。</string>
+    <string name="workout_reconnecting">AirPodsの接続が切れました。ワークアウトは継続中です。再接続されると、心拍数が再び表示されます。</string>
+    <string name="workout_not_measuring">心拍数は測定されていません。</string>
+    <string name="workout_measure">心拍数を測定</string>
+    <string name="workout_pause">一時停止</string>
+    <string name="workout_resume">再開</string>
+    <string name="workout_end">ワークアウトを終了</string>
+    <string name="workout_zone">ゾーン%1$d</string>
+    <string name="workout_zone_below">ゾーン1未満</string>
+    <string name="workout_zone_range">%1$d–%2$d bpm</string>
+    <string name="workout_zone_from">%1$d bpm以上</string>
+    <string name="workout_section_stats">今回のワークアウト</string>
+    <string name="workout_section_zones">心拍数ゾーン別の時間</string>
+    <string name="workout_zone_note">ゾーンは最大心拍数%1$d bpmを基準にしています。</string>
+    <string name="workout_leave_title">ワークアウト画面を離れますか？</string>
+    <string name="workout_leave_message">ワークアウトは継続し、心拍数の測定も続きます。一時停止または終了するには、「心拍数」を開き、「ワークアウトを開始」からこの画面に戻ってください。</string>
+    <string name="workout_leave">離れる</string>
+    <string name="workout_stay">とどまる</string>
+    <string name="workout_summary_title">ワークアウトを終了しました</string>
+    <string name="workout_saving">Health Connectに保存しています…</string>
+    <string name="workout_saved">Health Connectに保存しました。</string>
+    <string name="workout_not_saved">ワークアウトをHealth Connectに保存できませんでした。</string>
+    <string name="workout_health_connect_hint">Health Connectに保存されていません。ワークアウトを保存するには、「心拍数」画面で「Health Connectに保存」をオンにしてください。</string>
+    <string name="workout_health_connect_permission_needed">まだ保存されていません。このワークアウトを保存するには、XpodsにHealth Connectへのエクササイズデータの書き込みを許可してください。</string>
+    <string name="workout_too_short">%1$d秒未満のワークアウトはHealth Connectに保存されません。</string>
+    <string name="workout_done">完了</string>
+</resources>

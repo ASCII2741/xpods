@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="my_airpods_title">AirPods\'larım</string>
+    <string name="my_airpods_in_use">Kullanılıyor</string>
+    <string name="my_airpods_connected">Bağlı</string>
+    <string name="my_airpods_not_connected">Bağlı değil</string>
+    <string name="my_airpods_part">%1$s %%%2$d</string>
+    <string name="my_airpods_last_seen">Son görülme: %1$s</string>
+    <string name="my_airpods_use">Bu AirPods\'u kullan</string>
+    <string name="my_airpods_note">Xpods aynı anda yalnızca bir AirPods\'u kontrol eder. Sesi başka bir AirPods\'a geçirmek için Bluetooth ayarlarından onu seçin.</string>
+    <string name="my_airpods_bluetooth_settings">Bluetooth ayarları</string>
+    <string name="my_airpods_empty">Henüz eşlenmiş AirPods yok.</string>
+</resources>

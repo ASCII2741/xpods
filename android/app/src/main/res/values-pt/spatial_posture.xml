@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spatial_audio">Áudio espacial</string>
+    <string name="spatial_on">Ligado para mídia multicanal</string>
+    <string name="spatial_on_stereo">Ligado para mídia estéreo e multicanal</string>
+    <string name="spatial_on_other">Ligado</string>
+    <string name="spatial_off">Desligado</string>
+    <string name="spatial_unavailable">Não disponível para a saída de áudio atual</string>
+    <string name="spatial_unsupported">Não compatível com este telefone</string>
+    <string name="spatial_unknown">O Android não informou o status</string>
+    <string name="spatial_head_tracking_note">O áudio espacial com rastreamento de cabeça precisa de root no Android.</string>
+    <string name="spatial_head_tracker_available">O Android informa que há um rastreador de cabeça para a saída de áudio atual.</string>
+    <string name="posture_title">Postura</string>
+    <string name="posture_neck_angle">Ângulo do pescoço</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">Inicie o rastreamento de cabeça para ver o ângulo do seu pescoço.</string>
+    <string name="posture_calibrate_hint">Sente-se com a postura ereta, olhe para a frente e toque em Calibrar postura ereta.</string>
+    <string name="posture_waiting">Aguardando dados do rastreamento de cabeça. Continue olhando para a frente.</string>
+    <string name="posture_no_data">Sem dados do rastreamento de cabeça. Verifique se os AirPods estão nos seus ouvidos.</string>
+    <string name="posture_calibrate">Calibrar postura ereta</string>
+    <string name="posture_slouch_warning">Sua cabeça está inclinada mais de %1$d° para baixo há %2$d segundos. Endireite as costas e levante a cabeça.</string>
+    <string name="posture_note">Valores positivos significam que sua cabeça está inclinada para baixo em relação à posição calibrada. A medição só acontece enquanto esta tela está aberta; nada é rastreado em segundo plano.</string>
+</resources>

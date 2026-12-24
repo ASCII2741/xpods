@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="companion_title">Фонове підключення</string>
+    <string name="companion_toggle">Підтримувати підключення у фоні</string>
+    <string name="companion_description">Дає змогу Android запускати Xpods, коли підключаються ваші AirPods, навіть якщо додаток було закрито, і показувати нову назву в налаштуваннях Bluetooth після перейменування. Android один раз попросить вас це дозволити.</string>
+    <string name="companion_no_airpods">Один раз підключіть AirPods до цього телефона, а потім увімкніть цей параметр.</string>
+    <string name="companion_waiting">Очікування підтвердження від Android…</string>
+    <string name="companion_failed">Android не вдалося знайти AirPods. Переконайтеся, що вони підключені й не в кейсі, і спробуйте ще раз.</string>
+    <string name="companion_other_airpods">Налаштовано для інших AirPods. Щоб функція працювала з цими AirPods, вимкніть її та ввімкніть знову.</string>
+</resources>

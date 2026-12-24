@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quick_panel_connected">Підключено</string>
+    <string name="quick_panel_volume">Гучність медіа</string>
+    <string name="widget_mode_selected">%1$s, вибрано</string>
+</resources>

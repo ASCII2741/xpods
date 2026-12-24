@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spatial_audio">空間オーディオ</string>
+    <string name="spatial_on">マルチチャンネルメディアでオン</string>
+    <string name="spatial_on_stereo">ステレオおよびマルチチャンネルメディアでオン</string>
+    <string name="spatial_on_other">オン</string>
+    <string name="spatial_off">オフ</string>
+    <string name="spatial_unavailable">現在のオーディオ出力では利用できません</string>
+    <string name="spatial_unsupported">このスマートフォンは非対応です</string>
+    <string name="spatial_unknown">Androidから状態が報告されませんでした</string>
+    <string name="spatial_head_tracking_note">Androidでヘッドトラッキング対応の空間オーディオを使用するには、rootが必要です。</string>
+    <string name="spatial_head_tracker_available">Androidが、現在のオーディオ出力でヘッドトラッカーを検出しています。</string>
+    <string name="posture_title">姿勢</string>
+    <string name="posture_neck_angle">首の角度</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">首の角度を表示するには、ヘッドトラッキングを開始してください。</string>
+    <string name="posture_calibrate_hint">背筋を伸ばして座り、まっすぐ前を見て「基準姿勢を設定」をタップしてください。</string>
+    <string name="posture_waiting">ヘッドトラッキングのデータを待っています。そのまままっすぐ前を見ていてください。</string>
+    <string name="posture_no_data">ヘッドトラッキングのデータがありません。AirPodsが耳に装着されていることを確認してください。</string>
+    <string name="posture_calibrate">基準姿勢を設定</string>
+    <string name="posture_slouch_warning">頭が%1$d°を超えて下に傾いた状態が%2$d秒続いています。背筋を伸ばして、頭を上げてください。</string>
+    <string name="posture_note">正の値は、設定した基準姿勢よりも頭が下に傾いていることを意味します。この画面を開いている間だけ測定され、バックグラウンドでは何も追跡されません。</string>
+</resources>

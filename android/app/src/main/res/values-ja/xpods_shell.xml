@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_home">ホーム</string>
+    <string name="privacy_policy_title">プライバシーポリシー</string>
+    <string name="head_tracking_start">ヘッドトラッキングを開始</string>
+    <string name="head_tracking_stop">ヘッドトラッキングを一時停止</string>
+</resources>

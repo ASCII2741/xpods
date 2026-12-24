@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_features">Tính năng root</string>
+    <string name="settings_email_support">Hỗ trợ qua email</string>
+    <string name="settings_report_bug">Báo lỗi</string>
+    <string name="settings_close">Đóng</string>
+    <string name="settings_send">Gửi</string>
+    <string name="settings_appearance">Giao diện</string>
+    <string name="settings_theme_system">Hệ thống</string>
+    <string name="settings_theme_light">Sáng</string>
+    <string name="settings_theme_dark">Tối</string>
+</resources>

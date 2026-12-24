@@ -98,7 +98,7 @@ private const val PREFS_NAME = "hearing_check"
 private const val PREF_RESULT = "result"
 private const val PREF_KEPT_AT = "kept_at"
 
-/** Order within each ear, as planned: 500 Hz up to 8 kHz, then 250 Hz. */
+/** Order within each ear: 500 Hz up to 8 kHz, then 250 Hz. */
 private val FREQUENCIES = listOf(500, 1000, 2000, 4000, 8000, 250)
 
 /** Right ear first (true), then the left one. */

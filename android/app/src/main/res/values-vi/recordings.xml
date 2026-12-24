@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recordings_save">Lưu</string>
+    <string name="recordings_export">Xuất…</string>
+    <string name="recordings_no_space">Không thể giữ bản ghi âm này trong ứng dụng. Hãy giải phóng dung lượng hoặc xóa các bản ghi âm cũ, hoặc dùng “Xuất” để lưu ở nơi khác.</string>
+    <string name="recordings_saved">Bản ghi âm đã lưu</string>
+    <string name="recordings_empty">Chưa có bản ghi âm nào được lưu. Hãy ghi âm ở trên rồi nhấn “Lưu” để giữ lại ở đây.</string>
+    <string name="recordings_entry">%1$s · %2$s</string>
+    <string name="recordings_playing">%1$s · Đang phát</string>
+    <string name="recordings_paused">%1$s · Đã tạm dừng</string>
+    <string name="recordings_total_size">Các bản ghi âm chiếm %1$s trên điện thoại này. Chúng chỉ nằm trên thiết bị này và không được sao lưu.</string>
+    <string name="recordings_actions">Thao tác khác</string>
+    <string name="recordings_share">Chia sẻ</string>
+    <string name="recordings_share_title">Chia sẻ bản ghi âm</string>
+    <string name="recordings_share_error">Không có ứng dụng nào để chia sẻ bản ghi âm này.</string>
+    <string name="recordings_rename">Đổi tên</string>
+    <string name="recordings_rename_title">Đổi tên bản ghi âm</string>
+    <string name="recordings_name_hint">Tên</string>
+    <string name="recordings_name_invalid">Hãy nhập tên không có dấu gạch chéo.</string>
+    <string name="recordings_rename_error">Không thể đổi tên bản ghi âm này.</string>
+    <string name="recordings_delete">Xóa</string>
+    <string name="recordings_delete_title">Xóa bản ghi âm?</string>
+    <string name="recordings_delete_message">“%1$s” sẽ bị xóa khỏi điện thoại này. Không thể hoàn tác thao tác này.</string>
+    <string name="recordings_delete_error">Không thể xóa bản ghi âm này.</string>
+    <string name="recordings_play_error">Không thể phát bản ghi âm này.</string>
+</resources>

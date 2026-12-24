@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_connected">Conectado</string>
+    <string name="home_battery_level">%1$s, %2$d por ciento</string>
+    <string name="home_battery_level_charging">%1$s, %2$d por ciento, cargando</string>
+    <string name="home_battery_unknown">%1$s, batería desconocida</string>
+    <string name="home_disconnect_audio_hint">Xpods se desconectó. Para desconectar también el audio, usa los ajustes de Bluetooth de Android.</string>
+    <string name="empty_airpods_tab">Conecta tus AirPods para cambiar sus ajustes.</string>
+    <string name="home_bluetooth_off">El Bluetooth está desactivado.</string>
+    <string name="home_turn_on_bluetooth">Activar Bluetooth</string>
+    <string name="home_permission_missing">Xpods necesita el permiso Dispositivos cercanos para encontrar tus AirPods.</string>
+    <string name="home_open_app_settings">Abrir ajustes de la aplicación</string>
+    <string name="home_connecting">Conectando con tus AirPods…</string>
+</resources>

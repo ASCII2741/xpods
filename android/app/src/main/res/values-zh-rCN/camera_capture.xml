@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permission">允许使用相机，即可在此处用 AirPods 拍照和录像。Xpods 会将照片和视频保存到你的图库。</string>
+    <string name="capture_allow">允许使用相机</string>
+    <string name="capture_unavailable">相机不可用</string>
+    <string name="capture_retry">重试</string>
+    <string name="capture_photo_mode">照片</string>
+    <string name="capture_video_mode">视频</string>
+    <string name="capture_flip">切换摄像头</string>
+    <string name="capture_photo">拍照</string>
+    <string name="capture_record">开始录像</string>
+    <string name="capture_stop">停止录像</string>
+    <string name="capture_elapsed">%1$02d:%2$02d</string>
+    <string name="capture_audio">录制声音</string>
+    <string name="capture_muted">麦克风权限被拒绝。视频将没有声音。</string>
+    <string name="capture_gesture_hint">使用任一耳机柄拍照，或开始和停止录像。离开相机后，所选手势会恢复为平常的操作。</string>
+    <string name="capture_saved">已保存到 DCIM/Xpods</string>
+    <string name="capture_failed">无法保存拍摄内容。请检查相机权限和可用空间。</string>
+    <string name="capture_in_app_note">遥控器可在此应用内相机中使用。视频声音使用手机所选的麦克风。</string>
+    <string name="capture_not_connected">AirPods 未连接。请使用屏幕上的按钮。</string>
+</resources>

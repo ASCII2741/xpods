@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Texts of the background service: notifications, toasts and the battery widget.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="channel_service_name">Background service</string>
+    <string name="channel_service_description">Keeps Xpods connected to your AirPods. You can hide this notification.</string>
+    <string name="channel_status_name">AirPods status</string>
+    <string name="channel_status_description">Battery and listening mode while your AirPods are connected.</string>
+    <string name="service_running_title">Xpods is running</string>
+    <string name="service_running_text">Tap to hide this notification.</string>
+    <!-- One battery level. %1$s is Left, Right or Case. -->
+    <string name="status_part">%1$s %2$d%%</string>
+    <string name="status_part_charging">%1$s %2$d%%, charging</string>
+    <string name="status_separator" translatable="false">" · "</string>
+    <!-- Title on a locked screen, instead of the name of the AirPods. -->
+    <string name="status_public_title">AirPods connected</string>
+    <!-- Button: take the AirPods back after another device took them over. -->
+    <string name="status_reconnect">Reconnect</string>
+    <string name="audio_hint_title">Volume control is paused</string>
+    <string name="audio_hint_text">Android pauses it after a restart until Xpods has been opened once. Tap to open.</string>
+    <string name="toast_connect_failed">Couldn\'t connect to your AirPods.</string>
+    <string name="toast_call_answered">Call answered</string>
+    <string name="toast_call_answer_failed">Couldn\'t answer the call.</string>
+    <string name="toast_call_declined">Call declined</string>
+    <string name="toast_call_decline_failed">Couldn\'t decline the call.</string>
+    <!-- Used in place of the name of a device that took over the AirPods and has no name. -->
+    <string name="other_device">Another device</string>
+    <!-- Spoken by a screen reader. %1$s is Left, Right, Case or Phone. -->
+    <string name="widget_battery_part">%1$s: %2$d%%</string>
+    <string name="widget_phone">Phone</string>
+</resources>

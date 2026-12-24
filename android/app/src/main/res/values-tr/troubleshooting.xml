@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="troubleshooting_step_xposed">Xposed\'da, Xpods modülünün kapsamında Bluetooth\'un bulunduğunu kontrol edin.</string>
+    <string name="troubleshooting_step_disconnect">Bağlantının kesilmesi için AirPods\'unuzu kılıfa koyun ve kapağı kapatın.</string>
+    <string name="troubleshooting_step_preparing">Log toplamaya hazırlanılıyor…</string>
+    <string name="troubleshooting_step_collecting">Kılıfı açın ve AirPods\'unuzu bağlayın. Toplama, AirPods bağlandıktan birkaç saniye sonra durur; isterseniz Durdur\'a dokunun.</string>
+    <string name="troubleshooting_step_done">Loglar toplandı. Kaydedin veya paylaşın.</string>
+    <string name="troubleshooting_open_xposed">Xposed ayarlarını aç</string>
+    <string name="troubleshooting_continue">Devam et</string>
+    <string name="troubleshooting_preparing">Hazırlanıyor…</string>
+    <string name="troubleshooting_collecting">Loglar toplanıyor…</string>
+    <string name="troubleshooting_stop">Durdur</string>
+    <string name="troubleshooting_share">Paylaş</string>
+    <string name="troubleshooting_save">Kaydet</string>
+    <string name="troubleshooting_done">Bitti</string>
+    <string name="troubleshooting_share_log">Logu paylaş</string>
+    <string name="troubleshooting_log_content">Log</string>
+    <string name="troubleshooting_log_saved">Log kaydedildi</string>
+    <string name="troubleshooting_log_saved_named">Log kaydedildi: %1$s</string>
+    <string name="troubleshooting_save_failed">Log kaydedilemedi: %1$s</string>
+    <string name="troubleshooting_collect_failed">Loglar toplanamadı: %1$s</string>
+    <string name="troubleshooting_log_load_failed">Log açılamadı: %1$s</string>
+    <string name="troubleshooting_collection_stopped">Log toplama durduruldu</string>
+    <string name="troubleshooting_delete">Sil</string>
+    <string name="troubleshooting_delete_all">Tümünü sil</string>
+    <string name="troubleshooting_delete_log_title">Bu log silinsin mi?</string>
+    <string name="troubleshooting_delete_all_title">Tüm loglar silinsin mi?</string>
+    <string name="troubleshooting_delete_message">Bu işlem geri alınamaz.</string>
+    <string name="troubleshooting_log_deleted">Log silindi</string>
+    <string name="troubleshooting_delete_failed">Log silinemedi</string>
+    <string name="troubleshooting_delete_all_failed">Loglar silinemedi</string>
+    <plurals name="troubleshooting_logs_deleted">
+        <item quantity="one">%d log silindi</item>
+        <item quantity="other">%d log silindi</item>
+    </plurals>
+</resources>

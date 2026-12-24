@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pro3_heart_rate">Пульс</string>
+    <string name="pro3_not_in_play_build">Недоступно в цій версії</string>
+    <string name="pro3_demo_unavailable">Недоступно в демонстраційному режимі. Щоб скористатися цією функцією, підключіть AirPods.</string>
+    <string name="pro3_not_on_these_airpods">Недоступно на цих AirPods.</string>
+    <string name="pro3_recordings">Записи</string>
+    <string name="pro3_find">Знайти AirPods</string>
+    <string name="pro3_diagnostics">Діагностика</string>
+    <string name="pro3_diagnostics_description">Що повідомляють ваші AirPods і що підтримує цей телефон</string>
+    <string name="pro3_notifications">Сповіщення</string>
+    <string name="pro3_announce">Оголошення сповіщень</string>
+    <string name="pro3_announce_description">Слухайте нові сповіщення з вибраних вами додатків, а потім кивайте або хитайте головою, щоб відреагувати</string>
+    <string name="pro3_live_translation">Переклад наживо</string>
+    <string name="pro3_workout">Тренування</string>
+    <string name="pro3_unsupported_title">Недоступно на Android</string>
+    <string name="pro3_unsupported_body">Для перевірки прилягання насадок, мережі «Локатор» від Apple і функції «Точний пошук», автоматичного перемикання між пристроями та оновлення прошивки потрібен пристрій Apple.</string>
+    <string name="pro3_hearing_check">Перевірка слуху</string>
+</resources>

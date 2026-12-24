@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="head_tracking_compat_title">Chế độ tương thích</string>
+    <string name="head_tracking_compat_description">Gửi các lệnh thay thế để bắt đầu và dừng theo dõi chuyển động đầu. Hãy thay đổi tùy chọn này nếu tính năng theo dõi chuyển động đầu không bắt đầu.</string>
+    <string name="activity_live">Trực tiếp</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">Thời lượng %1$s</string>
+    <string name="head_tracking_velocity">Vận tốc</string>
+    <string name="head_tracking_axis_horizontal">Ngang</string>
+    <string name="head_tracking_axis_vertical">Dọc</string>
+    <string name="head_tracking_test_gestures">Thử cử chỉ đầu</string>
+    <string name="head_tracking_gesture_yes">Đã phát hiện cử chỉ “Có”.</string>
+    <string name="head_tracking_gesture_no">Đã phát hiện cử chỉ “Không”.</string>
+</resources>

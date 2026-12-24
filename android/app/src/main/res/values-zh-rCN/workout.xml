@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_type_title">锻炼类型</string>
+    <string name="workout_type_walking">步行</string>
+    <string name="workout_type_running">跑步</string>
+    <string name="workout_type_biking">骑行</string>
+    <string name="workout_type_strength">力量训练</string>
+    <string name="workout_type_other">其他锻炼</string>
+    <string name="workout_max_hr">最大心率</string>
+    <string name="workout_max_hr_description">心率区间以 %1$d bpm 为基准。常用的估算方法是 220 减去你的年龄。</string>
+    <string name="workout_not_connected">请连接 AirPods 以开始锻炼。</string>
+    <string name="workout_ready">锻炼期间，AirPods 会测量你的心率，屏幕关闭时也会继续。</string>
+    <string name="workout_start">开始锻炼</string>
+    <string name="workout_health_connect_on">结束锻炼后，锻炼记录会连同你的心率一起保存到 Health Connect。</string>
+    <string name="workout_health_connect_off">要将锻炼记录保存到 Health Connect，请在“心率”页面打开“保存到 Health Connect”。</string>
+    <string name="workout_health_connect_permission">要将锻炼记录保存到 Health Connect，请允许 Xpods 写入锻炼数据。</string>
+    <string name="workout_health_connect_play">此版本不提供将锻炼记录保存到 Health Connect 的功能。</string>
+    <string name="workout_paused">已暂停</string>
+    <string name="workout_paused_note">已暂停。你的心率仍会显示，但不计入本次锻炼。</string>
+    <string name="workout_reconnecting">AirPods 已断开连接。锻炼会继续，重新连接后将恢复显示心率。</string>
+    <string name="workout_not_measuring">当前未测量心率。</string>
+    <string name="workout_measure">测量心率</string>
+    <string name="workout_pause">暂停</string>
+    <string name="workout_resume">继续</string>
+    <string name="workout_end">结束锻炼</string>
+    <string name="workout_zone">区间 %1$d</string>
+    <string name="workout_zone_below">低于区间 1</string>
+    <string name="workout_zone_range">%1$d–%2$d bpm</string>
+    <string name="workout_zone_from">%1$d bpm 及以上</string>
+    <string name="workout_section_stats">本次锻炼</string>
+    <string name="workout_section_zones">各心率区间的时长</string>
+    <string name="workout_zone_note">区间以最大心率 %1$d bpm 为基准。</string>
+    <string name="workout_leave_title">要离开锻炼页面吗？</string>
+    <string name="workout_leave_message">锻炼会继续进行，并持续测量你的心率。要暂停或结束锻炼，请依次打开“心率”和“开始锻炼”返回此处。</string>
+    <string name="workout_leave">离开</string>
+    <string name="workout_stay">留下</string>
+    <string name="workout_summary_title">锻炼已结束</string>
+    <string name="workout_saving">正在保存到 Health Connect…</string>
+    <string name="workout_saved">已保存到 Health Connect。</string>
+    <string name="workout_not_saved">无法将本次锻炼记录保存到 Health Connect。</string>
+    <string name="workout_health_connect_hint">未保存到 Health Connect。要保存锻炼记录，请在“心率”页面打开“保存到 Health Connect”。</string>
+    <string name="workout_health_connect_permission_needed">尚未保存。要保存本次锻炼记录，请允许 Xpods 向 Health Connect 写入锻炼数据。</string>
+    <string name="workout_too_short">短于 %1$d 秒的锻炼不会保存到 Health Connect。</string>
+    <string name="workout_done">完成</string>
+</resources>

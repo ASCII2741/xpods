@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="my_airpods_title">マイAirPods</string>
+    <string name="my_airpods_in_use">使用中</string>
+    <string name="my_airpods_connected">接続済み</string>
+    <string name="my_airpods_not_connected">未接続</string>
+    <string name="my_airpods_part">%1$s %2$d%%</string>
+    <string name="my_airpods_last_seen">最後の検出: %1$s</string>
+    <string name="my_airpods_use">このAirPodsを使用</string>
+    <string name="my_airpods_note">Xpodsで操作できるAirPodsは、一度に1組だけです。音声の出力先を別のAirPodsに切り替えるには、Bluetooth設定でそのAirPodsを選択してください。</string>
+    <string name="my_airpods_bluetooth_settings">Bluetooth設定</string>
+    <string name="my_airpods_empty">ペアリング済みのAirPodsはまだありません。</string>
+</resources>

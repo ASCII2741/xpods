@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_connected">Bağlı</string>
+    <string name="home_battery_level">%1$s, yüzde %2$d</string>
+    <string name="home_battery_level_charging">%1$s, yüzde %2$d, şarj oluyor</string>
+    <string name="home_battery_unknown">%1$s, pil bilinmiyor</string>
+    <string name="home_disconnect_audio_hint">Xpods bağlantısı kesildi. Ses bağlantısını da kesmek için Android\'in Bluetooth ayarlarını kullanın.</string>
+    <string name="empty_airpods_tab">Ayarlarını değiştirmek için AirPods\'unuzu bağlayın.</string>
+    <string name="home_bluetooth_off">Bluetooth kapalı.</string>
+    <string name="home_turn_on_bluetooth">Bluetooth\'u aç</string>
+    <string name="home_permission_missing">Xpods\'un AirPods\'unuzu bulabilmesi için Yakındaki cihazlar izni gerekir.</string>
+    <string name="home_open_app_settings">Uygulama ayarlarını aç</string>
+    <string name="home_connecting">AirPods\'unuza bağlanılıyor…</string>
+</resources>

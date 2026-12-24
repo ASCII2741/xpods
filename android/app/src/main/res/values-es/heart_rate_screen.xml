@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hr_not_connected">Conecta tus AirPods para medir la frecuencia cardíaca.</string>
+    <string name="hr_intro">Ponte uno o los dos AirPods y pulsa Iniciar medición.</string>
+    <string name="hr_measuring">Midiendo. No te quites los AirPods.</string>
+    <string name="hr_section_session">Esta medición</string>
+    <string name="hr_stat_lowest">Mínima</string>
+    <string name="hr_stat_average">Promedio</string>
+    <string name="hr_stat_highest">Máxima</string>
+    <string name="hr_stat_duration">Duración</string>
+    <string name="hr_section_measurement">Medición</string>
+    <string name="hr_background">Seguir midiendo al salir de esta pantalla</string>
+    <string name="hr_background_description">Si está activado, la medición continúa hasta que pulses Detener medición o se desconecten los AirPods. Consume más batería. Si está desactivado, se detiene al salir de esta pantalla o al apagarse la pantalla del teléfono.</string>
+    <string name="hr_health_connect_description">Añade tus lecturas a Health Connect, un registro por cada minuto de medición.</string>
+    <string name="hr_health_connect_denied">No se permitió el acceso a Health Connect.</string>
+    <string name="hr_alert_high">Alerta de frecuencia cardíaca alta</string>
+    <string name="hr_alert_low">Alerta de frecuencia cardíaca baja</string>
+    <string name="hr_alert_off">Desactivada</string>
+    <string name="hr_alert_above">Avisar si supera %1$d bpm durante un minuto</string>
+    <string name="hr_alert_below">Avisar si baja de %1$d bpm durante un minuto</string>
+    <string name="hr_alert_note">Las alertas solo se comprueban mientras se mide la frecuencia cardíaca.</string>
+    <string name="hr_notifications_needed">Permite las notificaciones para recibir alertas de frecuencia cardíaca.</string>
+    <string name="hr_allow_notifications">Permitir notificaciones</string>
+    <string name="hr_open_notification_settings">Abrir ajustes de notificaciones</string>
+    <string name="hr_reading_info">Leyendo la información de tus AirPods…</string>
+    <string name="hr_not_supported">Estos AirPods no tienen sensor de frecuencia cardíaca.</string>
+    <string name="hr_medical_note">Solo para uso deportivo. Ni Xpods ni estas lecturas son un dispositivo médico, y no deben usarse para diagnosticar ni tratar ninguna afección.</string>
+    <string name="hr_start_workout">Iniciar un entrenamiento</string>
+    <string name="hr_alert_channel">Alertas de frecuencia cardíaca</string>
+    <string name="hr_alert_channel_description">Mientras Xpods mide tu frecuencia cardíaca, te avisa si se mantiene por encima o por debajo de los límites que elegiste.</string>
+    <string name="hr_alert_high_title">Frecuencia cardíaca alta</string>
+    <string name="hr_alert_low_title">Frecuencia cardíaca baja</string>
+    <string name="hr_alert_body">Tu frecuencia cardíaca lleva un minuto fuera del rango que elegiste.</string>
+</resources>

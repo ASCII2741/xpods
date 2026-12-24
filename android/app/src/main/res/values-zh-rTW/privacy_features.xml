@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_requires_root">需要 Xpods root 模組</string>
+</resources>

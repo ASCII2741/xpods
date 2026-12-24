@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome">歡迎使用 Xpods</string>
+    <string name="onboarding_continue">繼續</string>
+    <string name="onboarding_step">第 %1$d 步，共 %2$d 步</string>
+    <string name="onboarding_this_phone">這支手機：%1$s %2$s，Android %3$s</string>
+    <string name="onboarding_permissions_required">必要</string>
+    <string name="onboarding_permissions_optional">選用</string>
+    <string name="onboarding_permission_bluetooth">Bluetooth</string>
+    <string name="onboarding_permission_bluetooth_description">與你的 AirPods 通訊</string>
+    <string name="onboarding_permission_notifications">通知</string>
+    <string name="onboarding_permission_notifications_description">顯示電池狀態</string>
+    <string name="onboarding_permission_phone">電話</string>
+    <string name="onboarding_permission_phone_description">使用頭部手勢接聽來電</string>
+    <string name="onboarding_permission_overlay">重疊顯示於其他應用程式上方</string>
+    <string name="onboarding_permission_overlay_description">AirPods 在附近或音訊切換至 AirPods 時顯示彈出視窗</string>
+    <string name="onboarding_permission_granted">已授予</string>
+    <string name="onboarding_grant_all">全部授予</string>
+    <string name="release_notes_done">完成</string>
+</resources>

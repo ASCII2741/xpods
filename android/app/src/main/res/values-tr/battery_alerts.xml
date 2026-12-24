@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_alerts_channel">Düşük pil</string>
+    <string name="battery_alerts_channel_description">Bir AirPod\'un veya kılıfın pili azaldığında uyarır.</string>
+    <string name="battery_alerts_toggle">Düşük pil bildirimleri</string>
+    <string name="battery_alerts_toggle_description">Her AirPod ve kılıf için, yüzde 20 ve yüzde 10\'da birer kez bildirir.</string>
+    <string name="battery_alert_title_left">Sol AirPod\'un pili düşük</string>
+    <string name="battery_alert_title_right">Sağ AirPod\'un pili düşük</string>
+    <string name="battery_alert_title_case">Kılıfın pili düşük</string>
+    <string name="battery_alert_text">Kalan pil: %%%1$d</string>
+</resources>

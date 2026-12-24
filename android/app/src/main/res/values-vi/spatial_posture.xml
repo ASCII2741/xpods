@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spatial_audio">Âm thanh không gian</string>
+    <string name="spatial_on">Bật cho Media đa kênh</string>
+    <string name="spatial_on_stereo">Bật cho Media âm thanh nổi và đa kênh</string>
+    <string name="spatial_on_other">Bật</string>
+    <string name="spatial_off">Tắt</string>
+    <string name="spatial_unavailable">Không có cho đầu ra âm thanh hiện tại</string>
+    <string name="spatial_unsupported">Không được hỗ trợ trên điện thoại này</string>
+    <string name="spatial_unknown">Android không báo cáo trạng thái</string>
+    <string name="spatial_head_tracking_note">Âm thanh không gian có theo dõi chuyển động đầu cần quyền root trên Android.</string>
+    <string name="spatial_head_tracker_available">Android báo cáo có bộ theo dõi chuyển động đầu cho đầu ra âm thanh hiện tại.</string>
+    <string name="posture_title">Tư thế</string>
+    <string name="posture_neck_angle">Góc cổ</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">Hãy bắt đầu theo dõi chuyển động đầu để xem góc cổ của bạn.</string>
+    <string name="posture_calibrate_hint">Ngồi thẳng, nhìn thẳng về phía trước và nhấn “Hiệu chỉnh tư thế thẳng”.</string>
+    <string name="posture_waiting">Đang chờ dữ liệu theo dõi chuyển động đầu. Hãy tiếp tục nhìn thẳng về phía trước.</string>
+    <string name="posture_no_data">Không có dữ liệu theo dõi chuyển động đầu. Hãy kiểm tra xem AirPods có đang ở trong tai bạn không.</string>
+    <string name="posture_calibrate">Hiệu chỉnh tư thế thẳng</string>
+    <string name="posture_slouch_warning">Đầu bạn đã cúi xuống quá %1$d° trong %2$d giây. Hãy ngồi thẳng và ngẩng đầu lên.</string>
+    <string name="posture_note">Giá trị dương nghĩa là đầu bạn cúi xuống so với tư thế đã hiệu chỉnh. Chỉ đo trong khi màn hình này đang mở; không có gì được theo dõi trong nền.</string>
+</resources>

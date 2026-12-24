@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    Main AirPods screen: battery gauges and feature tiles.
+    Home and AirPods tabs: battery gauges, feature tiles and what they show without a connection.
     Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
 -->
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
@@ -16,4 +16,11 @@
         <item quantity="other">Updated %d min ago</item>
     </plurals>
     <string name="home_disconnect_audio_hint">Xpods disconnected. To disconnect the audio too, use Android\'s Bluetooth settings.</string>
+    <string name="empty_airpods_tab">Connect your AirPods to change their settings.</string>
+    <!-- Why nothing is connected, each with the button that helps. -->
+    <string name="home_bluetooth_off">Bluetooth is off.</string>
+    <string name="home_turn_on_bluetooth">Turn on Bluetooth</string>
+    <string name="home_permission_missing">Xpods needs the Nearby devices permission to find your AirPods.</string>
+    <string name="home_open_app_settings">Open app settings</string>
+    <string name="home_connecting">Connecting to your AirPods…</string>
 </resources>

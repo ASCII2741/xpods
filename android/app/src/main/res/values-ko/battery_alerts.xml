@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_alerts_channel">배터리 부족</string>
+    <string name="battery_alerts_channel_description">AirPod 또는 케이스의 배터리가 부족해지면 알립니다.</string>
+    <string name="battery_alerts_toggle">배터리 부족 알림</string>
+    <string name="battery_alerts_toggle_description">각 AirPod과 케이스의 배터리가 20퍼센트와 10퍼센트가 되면 한 번씩 알립니다.</string>
+    <string name="battery_alert_title_left">왼쪽 AirPod 배터리 부족</string>
+    <string name="battery_alert_title_right">오른쪽 AirPod 배터리 부족</string>
+    <string name="battery_alert_title_case">케이스 배터리 부족</string>
+    <string name="battery_alert_text">배터리 %1$d%% 남음</string>
+</resources>

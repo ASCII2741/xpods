@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_alerts_channel">バッテリー残量低下</string>
+    <string name="battery_alerts_channel_description">AirPodまたは充電ケースのバッテリー残量が少なくなったときに通知します。</string>
+    <string name="battery_alerts_toggle">バッテリー残量低下の通知</string>
+    <string name="battery_alerts_toggle_description">左右のAirPodと充電ケースのそれぞれについて、残量が20％と10％になったときに1回ずつ通知します。</string>
+    <string name="battery_alert_title_left">左のAirPodのバッテリー残量低下</string>
+    <string name="battery_alert_title_right">右のAirPodのバッテリー残量低下</string>
+    <string name="battery_alert_title_case">充電ケースのバッテリー残量低下</string>
+    <string name="battery_alert_text">バッテリー残量は%1$d%%です</string>
+</resources>

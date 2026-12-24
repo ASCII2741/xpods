@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_connected">Підключено</string>
+    <string name="home_battery_level">%1$s, заряд у відсотках: %2$d</string>
+    <string name="home_battery_level_charging">%1$s, заряд у відсотках: %2$d, заряджається</string>
+    <string name="home_battery_unknown">%1$s, невідомо</string>
+    <string name="home_disconnect_audio_hint">Xpods відʼєднано. Щоб відʼєднати ще й аудіо, скористайтеся налаштуваннями Bluetooth в Android.</string>
+    <string name="empty_airpods_tab">Підключіть AirPods, щоб змінити їхні налаштування.</string>
+    <string name="home_bluetooth_off">Bluetooth вимкнено.</string>
+    <string name="home_turn_on_bluetooth">Увімкнути Bluetooth</string>
+    <string name="home_permission_missing">Щоб знайти ваші AirPods, Xpods потрібен дозвіл «Пристрої поблизу».</string>
+    <string name="home_open_app_settings">Відкрити налаштування додатка</string>
+    <string name="home_connecting">Підключення до ваших AirPods…</string>
+</resources>

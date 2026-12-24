@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pro3_heart_rate">Nhịp tim</string>
+    <string name="pro3_not_in_play_build">Không có trong phiên bản này</string>
+    <string name="pro3_demo_unavailable">Không có trong chế độ demo. Hãy kết nối AirPods để sử dụng.</string>
+    <string name="pro3_not_on_these_airpods">Không có trên AirPods này.</string>
+    <string name="pro3_recordings">Bản ghi âm</string>
+    <string name="pro3_find">Tìm AirPods</string>
+    <string name="pro3_diagnostics">Chẩn đoán</string>
+    <string name="pro3_diagnostics_description">Thông tin AirPods báo cáo và những gì điện thoại này hỗ trợ</string>
+    <string name="pro3_notifications">Thông báo</string>
+    <string name="pro3_announce">Đọc thông báo</string>
+    <string name="pro3_announce_description">Nghe thông báo mới từ các ứng dụng bạn chọn, rồi gật đầu hoặc lắc đầu để phản hồi</string>
+    <string name="pro3_live_translation">Dịch trực tiếp</string>
+    <string name="pro3_workout">Bài tập</string>
+    <string name="pro3_unsupported_title">Không có trên Android</string>
+    <string name="pro3_unsupported_body">Kiểm tra độ vừa vặn của đầu tai nghe, mạng Tìm (Find My) của Apple và tính năng Tìm chính xác, tự động chuyển đổi giữa các thiết bị và cập nhật firmware đều cần có thiết bị Apple.</string>
+    <string name="pro3_hearing_check">Kiểm tra khả năng nghe</string>
+</resources>

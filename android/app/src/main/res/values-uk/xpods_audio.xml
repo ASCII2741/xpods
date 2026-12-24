@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hearing_aid_enable_title">Увімкнути слуховий апарат</string>
+    <string name="hearing_aid_enable_message">Якщо ввімкнути «Слуховий апарат», буде вимкнено «Адаптації навушників» і налаштований режим Проникності.</string>
+    <string name="hearing_aid_enable_confirm">Увімкнути</string>
+    <string name="eq_recommended_description">Ваші AirPods використовують вбудовані налаштування звуку. Виберіть «Власний», щоб регулювати низькі, середні та високі частоти.</string>
+</resources>

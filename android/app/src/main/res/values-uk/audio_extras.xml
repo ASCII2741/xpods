@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eq_preset_bass">Підсилення басів</string>
+    <string name="eq_preset_vocal">Вокал</string>
+    <string name="eq_preset_treble">Підсилення високих</string>
+    <string name="sleep_timer">Таймер сну</string>
+    <string name="sleep_timer_minutes">%1$d хв</string>
+    <string name="sleep_timer_stops_in">Зупинка через %1$d хв</string>
+    <string name="sleep_timer_cancel">Скасувати таймер</string>
+    <string name="sleep_timer_note">Призупиняє будь-яке відтворення, коли час спливає.</string>
+    <string name="sleep_timer_notification">Відтворення призупиниться, коли час спливе.</string>
+</resources>

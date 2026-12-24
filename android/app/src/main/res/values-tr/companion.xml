@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="companion_title">Arka plan bağlantısı</string>
+    <string name="companion_toggle">Arka planda bağlı tut</string>
+    <string name="companion_description">AirPods\'unuz bağlandığında, uygulama kapatılmış olsa bile Android\'in Xpods\'u başlatmasını ve AirPods\'u yeniden adlandırdığınızda yeni adı Bluetooth ayarlarında göstermesini sağlar. Android bunun için bir kez izin vermenizi ister.</string>
+    <string name="companion_no_airpods">AirPods\'unuzu bu telefona bir kez bağlayın, ardından bunu açın.</string>
+    <string name="companion_waiting">Android\'in onayı bekleniyor…</string>
+    <string name="companion_failed">Android, AirPods\'u bulamadı. AirPods\'u bağlı ve kılıfın dışında tutun, ardından tekrar deneyin.</string>
+    <string name="companion_other_airpods">Başka bir AirPods için ayarlanmış. Bu AirPods ile kullanmak için kapatıp yeniden açın.</string>
+</resources>

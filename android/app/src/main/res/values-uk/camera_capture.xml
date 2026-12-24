@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permission">Надайте доступ до камери, щоб знімати тут фото й відео за допомогою AirPods. Xpods зберігає їх у вашій галереї.</string>
+    <string name="capture_allow">Надати доступ до камери</string>
+    <string name="capture_unavailable">Камера недоступна</string>
+    <string name="capture_retry">Спробувати ще раз</string>
+    <string name="capture_photo_mode">Фото</string>
+    <string name="capture_video_mode">Відео</string>
+    <string name="capture_flip">Перемкнути камеру</string>
+    <string name="capture_photo">Зробити фото</string>
+    <string name="capture_record">Почати запис</string>
+    <string name="capture_stop">Зупинити запис</string>
+    <string name="capture_elapsed">%1$02d:%2$02d</string>
+    <string name="capture_audio">Записувати звук</string>
+    <string name="capture_muted">Немає доступу до мікрофона. Відео будуть без звуку.</string>
+    <string name="capture_gesture_hint">Натискайте будь-яку ніжку, щоб зробити фото або почати чи зупинити відео. Коли ви вийдете з камери, вибраний жест знову виконуватиме звичну дію.</string>
+    <string name="capture_saved">Збережено в DCIM/Xpods</string>
+    <string name="capture_failed">Не вдалося зберегти фото або відео. Перевірте доступ до камери й вільне місце.</string>
+    <string name="capture_in_app_note">Пульт працює в камері цього додатка. Звук для відео записується з мікрофона, вибраного на телефоні.</string>
+    <string name="capture_not_connected">AirPods не підключені. Користуйтеся кнопкою на екрані.</string>
+</resources>

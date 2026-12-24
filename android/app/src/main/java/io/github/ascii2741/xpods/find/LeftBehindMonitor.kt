@@ -162,7 +162,7 @@ class LeftBehindMonitor(
         const val PREFS_NAME = "settings"
         const val PREF_LEFT_BEHIND = "find_left_behind"
 
-        /** Same key and value the wave-4 deep link (MainActivity EXTRA_OPEN_SCREEN) reads. */
+        /** Same key and value the deep link (MainActivity EXTRA_OPEN_SCREEN) reads. */
         private const val EXTRA_OPEN_SCREEN = "io.github.ascii2741.xpods.OPEN_SCREEN"
         private const val SCREEN_FIND = "find"
 

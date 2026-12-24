@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spatial_audio">Audio espacial</string>
+    <string name="spatial_on">Activado para contenido multicanal</string>
+    <string name="spatial_on_stereo">Activado para contenido estéreo y multicanal</string>
+    <string name="spatial_on_other">Activado</string>
+    <string name="spatial_off">Desactivado</string>
+    <string name="spatial_unavailable">No disponible para la salida de audio actual</string>
+    <string name="spatial_unsupported">No compatible con este teléfono</string>
+    <string name="spatial_unknown">Android no informó del estado</string>
+    <string name="spatial_head_tracking_note">El audio espacial con seguimiento de cabeza necesita root en Android.</string>
+    <string name="spatial_head_tracker_available">Android indica que hay un sensor de seguimiento de cabeza para la salida de audio actual.</string>
+    <string name="posture_title">Postura</string>
+    <string name="posture_neck_angle">Ángulo del cuello</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">Inicia el seguimiento de cabeza para ver el ángulo de tu cuello.</string>
+    <string name="posture_calibrate_hint">Siéntate con la espalda recta, mira al frente y toca Calibrar postura recta.</string>
+    <string name="posture_waiting">Esperando datos del seguimiento de cabeza. Sigue mirando al frente.</string>
+    <string name="posture_no_data">No hay datos del seguimiento de cabeza. Comprueba que llevas puestos los AirPods.</string>
+    <string name="posture_calibrate">Calibrar postura recta</string>
+    <string name="posture_slouch_warning">Llevas %2$d segundos con la cabeza inclinada más de %1$d° hacia abajo. Siéntate con la espalda recta y levanta la cabeza.</string>
+    <string name="posture_note">Los valores positivos significan que tu cabeza está inclinada hacia abajo respecto a la posición calibrada. Solo se mide mientras esta pantalla está abierta; no se hace ningún seguimiento en segundo plano.</string>
+</resources>

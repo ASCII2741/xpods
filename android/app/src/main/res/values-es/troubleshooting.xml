@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="troubleshooting_step_xposed">Comprueba en Xposed que el módulo Xpods tenga Bluetooth en su ámbito.</string>
+    <string name="troubleshooting_step_disconnect">Guarda tus AirPods en el estuche y cierra la tapa para que se desconecten.</string>
+    <string name="troubleshooting_step_preparing">Preparando la recopilación de registros…</string>
+    <string name="troubleshooting_step_collecting">Abre el estuche y conecta tus AirPods. La recopilación se detiene unos segundos después de que se conecten; también puedes tocar Detener.</string>
+    <string name="troubleshooting_step_done">Registros recopilados. Guárdalos o compártelos.</string>
+    <string name="troubleshooting_open_xposed">Abrir ajustes de Xposed</string>
+    <string name="troubleshooting_continue">Continuar</string>
+    <string name="troubleshooting_preparing">Preparando…</string>
+    <string name="troubleshooting_collecting">Recopilando registros…</string>
+    <string name="troubleshooting_stop">Detener</string>
+    <string name="troubleshooting_share">Compartir</string>
+    <string name="troubleshooting_save">Guardar</string>
+    <string name="troubleshooting_done">Listo</string>
+    <string name="troubleshooting_share_log">Compartir registro</string>
+    <string name="troubleshooting_log_content">Registro</string>
+    <string name="troubleshooting_log_saved">Registro guardado</string>
+    <string name="troubleshooting_log_saved_named">Registro guardado: %1$s</string>
+    <string name="troubleshooting_save_failed">No se pudo guardar el registro: %1$s</string>
+    <string name="troubleshooting_collect_failed">No se pudieron recopilar los registros: %1$s</string>
+    <string name="troubleshooting_log_load_failed">No se pudo abrir el registro: %1$s</string>
+    <string name="troubleshooting_collection_stopped">Recopilación de registros detenida</string>
+    <string name="troubleshooting_delete">Eliminar</string>
+    <string name="troubleshooting_delete_all">Eliminar todo</string>
+    <string name="troubleshooting_delete_log_title">¿Eliminar este registro?</string>
+    <string name="troubleshooting_delete_all_title">¿Eliminar todos los registros?</string>
+    <string name="troubleshooting_delete_message">Esta acción no se puede deshacer.</string>
+    <string name="troubleshooting_log_deleted">Registro eliminado</string>
+    <string name="troubleshooting_delete_failed">No se pudo eliminar el registro</string>
+    <string name="troubleshooting_delete_all_failed">No se pudieron eliminar los registros</string>
+    <plurals name="troubleshooting_logs_deleted">
+        <item quantity="one">%d registro eliminado</item>
+        <item quantity="many">%d de registros eliminados</item>
+        <item quantity="other">%d registros eliminados</item>
+    </plurals>
+</resources>

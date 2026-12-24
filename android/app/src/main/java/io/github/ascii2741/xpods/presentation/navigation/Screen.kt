@@ -20,9 +20,6 @@ sealed interface Screen: NavKey {
     data object Rename: Screen
 
     @Serializable
-    data object AppSettings: Screen
-
-    @Serializable
     data object Troubleshooting: Screen
 
     @Serializable
@@ -65,9 +62,16 @@ sealed interface Screen: NavKey {
     data object Equalizer: Screen
 
     @Serializable
-    data class LongPress(
-        val bud: String
-    ): Screen
+    data object StemControls: Screen
+
+    @Serializable
+    data object Routines: Screen
+
+    @Serializable
+    data object MyAirPods: Screen
+
+    @Serializable
+    data object Insights: Screen
 
     @Serializable
     data class CallControl(

@@ -1,6 +1,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="app_widget_description">AirPods 和手机电量</string>
-    <string name="accessibility">辅助功能</string>
+    <string name="accessibility">无障碍</string>
     <string name="tone_volume">提示声音量</string>
     <string name="tone_volume_description">调整 AirPods 播放声音效果的提示声音量。</string>
     <string name="audio">音频</string>
@@ -15,7 +15,6 @@
     <string name="adaptive">自适应</string>
     <string name="noise_cancellation">降噪</string>
     <string name="press_and_hold_airpods">按住 AirPods</string>
-    <string name="press_and_hold_listening_mode_description">按住耳机柄在所选聆听模式之间切换。</string>
     <string name="head_gestures">头部动作</string>
     <string name="left">左</string>
     <string name="right">右</string>
@@ -67,7 +66,7 @@
     <string name="loud_sound_reduction">降低高音量</string>
     <string name="call_controls">通话控制</string>
     <string name="automatically_connect">自动连接到此设备</string>
-    <string name="automatically_connect_description">启用后，AirPods 将尝试自动连接到此设备。否则，它们仅会在上次连接过时尝试自动连接。</string>
+    <string name="automatically_connect_description">启用后，AirPods 将尝试自动连接到此设备。否则，仅当 AirPods 上次连接的就是此设备时，才会尝试自动连接。</string>
     <string name="sleep_detection">入睡时暂停媒体</string>
     <string name="off_listening_mode">关闭聆听模式</string>
     <string name="off_listening_mode_description">打开时，AirPods 聆听模式将包含关闭选项。聆听模式设为关闭时，高音量不会降低。</string>
@@ -82,8 +81,8 @@
     <string name="press_twice">按两下</string>
     <string name="hearing_aid">助听</string>
     <string name="adjustments">调整</string>
-    <string name="swipe_to_control_amplification">轻扫控制放大</string>
-    <string name="swipe_amplification_description">在通透模式下且没有媒体播放时，上下轻扫 AirPods Pro 的触控操作区域，以增强或减弱环境声的放大效果。</string>
+    <string name="swipe_to_control_amplification">轻扫控制增音</string>
+    <string name="swipe_amplification_description">在通透模式下且没有媒体播放时，上下轻扫 AirPods Pro 的触控操作区域，以提高或降低环境声的增音。</string>
     <string name="transparency_mode">通透模式</string>
     <string name="customize_transparency_mode">自定义通透模式</string>
     <string name="press_speed">按下速度</string>
@@ -103,15 +102,13 @@
     <string name="brighter">更亮</string>
     <string name="less">更少</string>
     <string name="more">更多</string>
-    <string name="amplification">放大</string>
+    <string name="amplification">增音</string>
     <string name="balance">平衡</string>
     <string name="tone">音调</string>
-    <string name="ambient_noise_reduction">环境降噪</string>
+    <string name="ambient_noise_reduction">降低环境噪声</string>
     <string name="conversation_boost">对话增强</string>
     <string name="conversation_boost_description">对话增强功能可将你的 AirPods Pro 聚焦于正前方的讲话者，让你在面对面交谈时听得更清楚。</string>
-    <string name="hearing_aid_description">AirPods 可以使用听力测试的结果进行调整，以提高你周围语音和声音的清晰度。
-
-助听功能仅适用于有轻度至中度听力损失感知的人群。</string>
+    <string name="hearing_aid_description">AirPods 可以使用听力测试的结果进行调整，以提高你周围语音和声音的清晰度。\n\n助听功能仅适用于自觉有轻度至中度听力损失的人群。</string>
     <string name="widget">小组件</string>
     <string name="show_phone_battery_in_widget">在小组件中显示手机电量</string>
     <string name="show_phone_battery_in_widget_description">在小组件中与 AirPods 电量一同显示手机电量。</string>
@@ -124,10 +121,9 @@
     <string name="disconnect_when_not_wearing">未佩戴时断开 AirPods</string>
     <string name="disconnect_when_not_wearing_description">你仍然可以通过应用控制它们 - 这只是断开音频连接。</string>
     <string name="act_as_an_apple_device">模拟为 Apple 设备</string>
-    <string name="act_as_an_apple_device_description">启用多设备连接和辅助功能，例如自定义通透模式（放大、音调、环境降噪、对话增强和均衡器）</string>
+    <string name="act_as_an_apple_device_description">启用多设备连接和无障碍功能，例如自定义通透模式（增音、音调、降低环境噪声、对话增强和均衡器）</string>
     <string name="reset">重置</string>
-    <string name="found_offset_restart_bluetooth">找到偏移量，请重启蓝牙进程</string>
-    <string name="digital_assistant">数字助理</string>
+    <string name="found_offset_restart_bluetooth">请重启蓝牙进程</string>
     <string name="on">打开</string>
     <string name="camera_remote">相机遥控器</string>
     <string name="camera_control">相机控制</string>
@@ -184,4 +180,11 @@
     <string name="about_donate_description">Xpods 是免费的。打赏让它持续更新。</string>
     <string name="about_license">许可证</string>
     <string name="about_license_description">GPL-3.0-or-later。自由软件，不提供任何担保。%1$s</string>
+    <string name="app_description">AirPods Pro 3 的每项功能，尽在 Android。</string>
+    <string name="compatibility_check_bypassed">已跳过兼容性检查。你确定自己的设备兼容吗？</string>
+    <string name="not_compatible_update">你的设备目前不兼容。请更新设备以继续。</string>
+    <string name="not_compatitble_description">由于 Android 的限制，需要较新版本的 Android 才能使用 Xpods。\n• Google Pixel 设备需要 Android 16 三月更新或更高版本，并安装最新的 Google Play 系统更新\n• 一加和 OPPO 设备需要 Android 16\n• 所有其他设备需要 Android 17（OneUI 9、MagicOS 11、Nothing OS 5.0 等）</string>
+    <string name="eq_low">低频</string>
+    <string name="eq_mid">中频</string>
+    <string name="eq_high">高频</string>
 </resources>

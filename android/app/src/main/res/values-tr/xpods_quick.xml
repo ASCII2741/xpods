@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quick_panel_connected">Bağlı</string>
+    <string name="quick_panel_volume">Medya ses düzeyi</string>
+    <string name="widget_mode_selected">%1$s, seçili</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="troubleshooting_step_xposed">Xposedで、Xpodsモジュールのスコープに「Bluetooth」が含まれていることを確認してください。</string>
+    <string name="troubleshooting_step_disconnect">AirPodsを充電ケースに入れてふたを閉じ、接続を解除してください。</string>
+    <string name="troubleshooting_step_preparing">ログ収集の準備をしています…</string>
+    <string name="troubleshooting_step_collecting">充電ケースを開けて、AirPodsを接続してください。接続の数秒後に収集が停止します。「停止」をタップして停止することもできます。</string>
+    <string name="troubleshooting_step_done">ログを収集しました。保存または共有してください。</string>
+    <string name="troubleshooting_open_xposed">Xposedの設定を開く</string>
+    <string name="troubleshooting_continue">続行</string>
+    <string name="troubleshooting_preparing">準備中…</string>
+    <string name="troubleshooting_collecting">ログを収集中…</string>
+    <string name="troubleshooting_stop">停止</string>
+    <string name="troubleshooting_share">共有</string>
+    <string name="troubleshooting_save">保存</string>
+    <string name="troubleshooting_done">完了</string>
+    <string name="troubleshooting_share_log">ログを共有</string>
+    <string name="troubleshooting_log_content">ログ</string>
+    <string name="troubleshooting_log_saved">ログを保存しました</string>
+    <string name="troubleshooting_log_saved_named">ログを保存しました: %1$s</string>
+    <string name="troubleshooting_save_failed">ログを保存できませんでした: %1$s</string>
+    <string name="troubleshooting_collect_failed">ログを収集できませんでした: %1$s</string>
+    <string name="troubleshooting_log_load_failed">ログを開けませんでした: %1$s</string>
+    <string name="troubleshooting_collection_stopped">ログの収集を停止しました</string>
+    <string name="troubleshooting_delete">削除</string>
+    <string name="troubleshooting_delete_all">すべて削除</string>
+    <string name="troubleshooting_delete_log_title">このログを削除しますか？</string>
+    <string name="troubleshooting_delete_all_title">すべてのログを削除しますか？</string>
+    <string name="troubleshooting_delete_message">この操作は元に戻せません。</string>
+    <string name="troubleshooting_log_deleted">ログを削除しました</string>
+    <string name="troubleshooting_delete_failed">ログを削除できませんでした</string>
+    <string name="troubleshooting_delete_all_failed">ログを削除できませんでした</string>
+    <plurals name="troubleshooting_logs_deleted">
+        <item quantity="other">%d件のログを削除しました</item>
+    </plurals>
+</resources>

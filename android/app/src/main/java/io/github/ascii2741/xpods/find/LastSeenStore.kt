@@ -37,41 +37,63 @@ data class LastSeen(
     val inCase: Boolean
 )
 
+/** The key that holds [base] for the pair at [address]. */
+internal fun lastSeenKey(base: String, address: String): String = "$base:${address.uppercase()}"
+
 /**
- * Keeps only the latest [LastSeen], as individual keys in the private `find` preferences file.
- * That file is excluded from cloud backup and device transfer (res/xml/backup_rules.xml).
+ * Keeps only the latest [LastSeen] of all, and the latest one of each pair, as individual keys in
+ * the private `find` preferences file; a pair's own keys end in its address. That file is excluded
+ * from cloud backup and device transfer (res/xml/backup_rules.xml).
  */
 class LastSeenStore(context: Context) {
     private val preferences: SharedPreferences =
         context.applicationContext.getSharedPreferences(FILE_NAME, Context.MODE_PRIVATE)
 
-    fun record(value: LastSeen) {
+    fun record(value: LastSeen) = write(value) { it }
+
+    /** Keeps [value] for the pair at [address] only; [load] without an address does not return it. */
+    fun recordFor(address: String, value: LastSeen) = write(value) { lastSeenKey(it, address) }
+
+    fun load(): LastSeen? = read { it }
+
+    /** What [recordFor] kept for the pair at [address]. */
+    fun load(address: String): LastSeen? = read { lastSeenKey(it, address) }
+
+    /** Removes what [recordFor] kept for the pair at [address]. */
+    fun forget(address: String) {
         preferences.edit {
-            putLong(KEY_AT, value.atMillis)
-            putLevel(KEY_LEFT, value.left)
-            putLevel(KEY_RIGHT, value.right)
-            putLevel(KEY_CASE, value.case)
-            putBoolean(KEY_WEARING, value.wasWearing)
-            putBoolean(KEY_IN_CASE, value.inCase)
+            for (key in ALL_KEYS) remove(lastSeenKey(key, address))
         }
     }
 
-    fun load(): LastSeen? {
-        if (!preferences.contains(KEY_AT)) return null
-        return LastSeen(
-            atMillis = preferences.getLong(KEY_AT, 0L),
-            left = level(KEY_LEFT),
-            right = level(KEY_RIGHT),
-            case = level(KEY_CASE),
-            wasWearing = preferences.getBoolean(KEY_WEARING, false),
-            inCase = preferences.getBoolean(KEY_IN_CASE, false)
-        )
-    }
-
+    /** Removes the records of every pair. */
     fun clear() {
         preferences.edit {
-            for (key in ALL_KEYS) remove(key)
+            for (key in preferences.all.keys) if (key.startsWith("last_seen_")) remove(key)
         }
+    }
+
+    private fun write(value: LastSeen, keyOf: (String) -> String) {
+        preferences.edit {
+            putLong(keyOf(KEY_AT), value.atMillis)
+            putLevel(keyOf(KEY_LEFT), value.left)
+            putLevel(keyOf(KEY_RIGHT), value.right)
+            putLevel(keyOf(KEY_CASE), value.case)
+            putBoolean(keyOf(KEY_WEARING), value.wasWearing)
+            putBoolean(keyOf(KEY_IN_CASE), value.inCase)
+        }
+    }
+
+    private fun read(keyOf: (String) -> String): LastSeen? {
+        if (!preferences.contains(keyOf(KEY_AT))) return null
+        return LastSeen(
+            atMillis = preferences.getLong(keyOf(KEY_AT), 0L),
+            left = level(keyOf(KEY_LEFT)),
+            right = level(keyOf(KEY_RIGHT)),
+            case = level(keyOf(KEY_CASE)),
+            wasWearing = preferences.getBoolean(keyOf(KEY_WEARING), false),
+            inCase = preferences.getBoolean(keyOf(KEY_IN_CASE), false)
+        )
     }
 
     private fun SharedPreferences.Editor.putLevel(key: String, level: Int?) {

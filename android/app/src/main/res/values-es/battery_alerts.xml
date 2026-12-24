@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_alerts_channel">Batería baja</string>
+    <string name="battery_alerts_channel_description">Avisa cuando a un AirPod o al estuche le queda poca batería.</string>
+    <string name="battery_alerts_toggle">Notificaciones de batería baja</string>
+    <string name="battery_alerts_toggle_description">Avisa una vez al 20 y al 10 por ciento, por cada AirPod y por el estuche.</string>
+    <string name="battery_alert_title_left">Batería baja en el AirPod izquierdo</string>
+    <string name="battery_alert_title_right">Batería baja en el AirPod derecho</string>
+    <string name="battery_alert_title_case">Batería baja en el estuche</string>
+    <string name="battery_alert_text">Queda un %1$d%% de batería</string>
+</resources>

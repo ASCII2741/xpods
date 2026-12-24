@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spatial_audio">Spatial Audio</string>
+    <string name="spatial_on">An für Mehrkanal-Medien</string>
+    <string name="spatial_on_stereo">An für Stereo- und Mehrkanal-Medien</string>
+    <string name="spatial_on_other">An</string>
+    <string name="spatial_off">Aus</string>
+    <string name="spatial_unavailable">Für die aktuelle Audioausgabe nicht verfügbar</string>
+    <string name="spatial_unsupported">Auf diesem Telefon nicht unterstützt</string>
+    <string name="spatial_unknown">Android hat keinen Status gemeldet</string>
+    <string name="spatial_head_tracking_note">Spatial Audio mit Kopf-Tracking erfordert auf Android Root-Zugriff.</string>
+    <string name="spatial_head_tracker_available">Android meldet einen Kopf-Tracker für die aktuelle Audioausgabe.</string>
+    <string name="posture_title">Körperhaltung</string>
+    <string name="posture_neck_angle">Nackenwinkel</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">Starte das Kopf-Tracking, um deinen Nackenwinkel zu sehen.</string>
+    <string name="posture_calibrate_hint">Setz dich aufrecht hin, schau geradeaus und tippe auf „Aufrecht kalibrieren“.</string>
+    <string name="posture_waiting">Warten auf Kopf-Tracking-Daten. Schau weiter geradeaus.</string>
+    <string name="posture_no_data">Keine Kopf-Tracking-Daten. Prüfe, ob die AirPods in deinen Ohren stecken.</string>
+    <string name="posture_calibrate">Aufrecht kalibrieren</string>
+    <string name="posture_slouch_warning">Dein Kopf ist seit %2$d Sekunden um mehr als %1$d° nach unten geneigt. Setz dich aufrecht hin und heb den Kopf.</string>
+    <string name="posture_note">Positive Werte bedeuten, dass dein Kopf gegenüber der kalibrierten Position nach unten geneigt ist. Gemessen wird nur, solange dieser Bildschirm geöffnet ist; im Hintergrund wird nichts erfasst.</string>
+</resources>

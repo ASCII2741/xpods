@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="routines_title">루틴</string>
+    <string name="routine_when_call">통화 중</string>
+    <string name="routine_when_one_out">한쪽을 뺄 때</string>
+    <string name="routine_when_in_ear">귀에 착용할 때</string>
+    <string name="routine_mode_off">듣기 모드 끔</string>
+    <string name="routine_ca_on">대화 인지 켬</string>
+    <string name="routine_ca_off">대화 인지 끔</string>
+    <string name="routine_both">%1$s, %2$s</string>
+    <string name="routine_then_back">%1$s, 이후 원래대로</string>
+    <string name="routine_no_change">변경 안 함</string>
+    <string name="routine_change_back">끝나면 원래대로 되돌리기</string>
+    <string name="routine_not_available">이 AirPods에서는 사용할 수 없음</string>
+    <string name="routines_note">루틴은 AirPods가 연결되어 있고 귀에 착용되어 있는 동안 실행됩니다. 다른 앱의 통화도 포함됩니다. 설정을 직접 변경하면 다음에 같은 조건이 다시 충족될 때까지 변경한 설정이 유지됩니다.</string>
+    <string name="routines_unsupported">이 AirPods에는 루틴으로 변경할 수 있는 설정이 없습니다.</string>
+    <string name="routines_tile_on">%1$d개 켜짐</string>
+</resources>

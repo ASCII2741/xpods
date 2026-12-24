@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="my_airpods_title">AirPods của tôi</string>
+    <string name="my_airpods_in_use">Đang dùng</string>
+    <string name="my_airpods_connected">Đã kết nối</string>
+    <string name="my_airpods_not_connected">Chưa kết nối</string>
+    <string name="my_airpods_part">%1$s %2$d%%</string>
+    <string name="my_airpods_last_seen">Phát hiện gần nhất: %1$s</string>
+    <string name="my_airpods_use">Dùng AirPods này</string>
+    <string name="my_airpods_note">Xpods chỉ điều khiển một bộ AirPods tại một thời điểm. Để chuyển âm thanh sang bộ khác, hãy chọn bộ đó trong phần cài đặt Bluetooth.</string>
+    <string name="my_airpods_bluetooth_settings">Cài đặt Bluetooth</string>
+    <string name="my_airpods_empty">Chưa có AirPods nào được ghép nối.</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="troubleshooting_step_xposed">Verifica in Xposed che il modulo Xpods includa Bluetooth nel suo ambito.</string>
+    <string name="troubleshooting_step_disconnect">Metti gli AirPods nella custodia e chiudi il coperchio per farli disconnettere.</string>
+    <string name="troubleshooting_step_preparing">Preparazione della raccolta dei log…</string>
+    <string name="troubleshooting_step_collecting">Apri la custodia e connetti gli AirPods. La raccolta si interrompe pochi secondi dopo la connessione, oppure tocca \"Interrompi\".</string>
+    <string name="troubleshooting_step_done">Log raccolti. Salvali o condividili.</string>
+    <string name="troubleshooting_open_xposed">Apri impostazioni di Xposed</string>
+    <string name="troubleshooting_continue">Continua</string>
+    <string name="troubleshooting_preparing">Preparazione…</string>
+    <string name="troubleshooting_collecting">Raccolta dei log…</string>
+    <string name="troubleshooting_stop">Interrompi</string>
+    <string name="troubleshooting_share">Condividi</string>
+    <string name="troubleshooting_save">Salva</string>
+    <string name="troubleshooting_done">Fine</string>
+    <string name="troubleshooting_share_log">Condividi log</string>
+    <string name="troubleshooting_log_content">Log</string>
+    <string name="troubleshooting_log_saved">Log salvato</string>
+    <string name="troubleshooting_log_saved_named">Log salvato: %1$s</string>
+    <string name="troubleshooting_save_failed">Impossibile salvare il log: %1$s</string>
+    <string name="troubleshooting_collect_failed">Impossibile raccogliere i log: %1$s</string>
+    <string name="troubleshooting_log_load_failed">Impossibile aprire il log: %1$s</string>
+    <string name="troubleshooting_collection_stopped">Raccolta dei log interrotta</string>
+    <string name="troubleshooting_delete">Elimina</string>
+    <string name="troubleshooting_delete_all">Elimina tutti</string>
+    <string name="troubleshooting_delete_log_title">Eliminare questo log?</string>
+    <string name="troubleshooting_delete_all_title">Eliminare tutti i log?</string>
+    <string name="troubleshooting_delete_message">Questa operazione non può essere annullata.</string>
+    <string name="troubleshooting_log_deleted">Log eliminato</string>
+    <string name="troubleshooting_delete_failed">Impossibile eliminare il log</string>
+    <string name="troubleshooting_delete_all_failed">Impossibile eliminare i log</string>
+    <plurals name="troubleshooting_logs_deleted">
+        <item quantity="one">%d log eliminato</item>
+        <item quantity="many">%d di log eliminati</item>
+        <item quantity="other">%d log eliminati</item>
+    </plurals>
+</resources>

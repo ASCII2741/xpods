@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spatial_audio">Audio spaziale</string>
+    <string name="spatial_on">Attivo per contenuti multicanale</string>
+    <string name="spatial_on_stereo">Attivo per contenuti stereo e multicanale</string>
+    <string name="spatial_on_other">Attivo</string>
+    <string name="spatial_off">Disattivato</string>
+    <string name="spatial_unavailable">Non disponibile per l\'uscita audio attuale</string>
+    <string name="spatial_unsupported">Non supportato su questo telefono</string>
+    <string name="spatial_unknown">Android non ha segnalato alcuno stato</string>
+    <string name="spatial_head_tracking_note">L\'audio spaziale con tracciamento della testa richiede l\'accesso root su Android.</string>
+    <string name="spatial_head_tracker_available">Android segnala un sensore di tracciamento della testa per l\'uscita audio attuale.</string>
+    <string name="posture_title">Postura</string>
+    <string name="posture_neck_angle">Angolo del collo</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">Avvia il tracciamento della testa per vedere l\'angolo del collo.</string>
+    <string name="posture_calibrate_hint">Siediti con la schiena dritta, guarda dritto davanti a te e tocca \"Calibra a schiena dritta\".</string>
+    <string name="posture_waiting">In attesa dei dati di tracciamento della testa. Continua a guardare dritto davanti a te.</string>
+    <string name="posture_no_data">Nessun dato di tracciamento della testa. Verifica che gli AirPods siano nelle orecchie.</string>
+    <string name="posture_calibrate">Calibra a schiena dritta</string>
+    <string name="posture_slouch_warning">Hai la testa inclinata verso il basso di oltre %1$d° da %2$d secondi. Raddrizza la schiena e solleva la testa.</string>
+    <string name="posture_note">I valori positivi indicano che la testa è inclinata verso il basso rispetto alla posizione calibrata. La misurazione avviene solo mentre questa schermata è aperta; nulla viene monitorato in background.</string>
+</resources>

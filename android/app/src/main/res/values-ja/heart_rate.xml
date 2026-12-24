@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="heart_rate">心拍数</string>
+    <string name="heart_rate_live">リアルタイムBPM · 試験運用版</string>
+    <string name="heart_rate_start">測定を開始</string>
+    <string name="heart_rate_stop">測定を停止</string>
+    <string name="heart_rate_intro">AirPodsを片方または両方装着してください。測定値はこのダイアログ内にのみ残り、閉じると消去されます。フィットネス専用です。</string>
+    <string name="heart_rate_waiting">信頼できる測定値を待っています… AirPodsの装着状態を確認してください。</string>
+    <string name="heart_rate_measuring">このダイアログが表示されている間、測定します。フィットネス専用です。</string>
+    <string name="heart_rate_unavailable">信号がありません。装着状態とBluetooth接続を確認してから、もう一度お試しください。一部のファームウェアバージョンには対応していない場合があります。</string>
+    <string name="heart_rate_bpm">%1$d bpm</string>
+    <string name="heart_rate_summary">最低 %1$d · 平均 %2$d · 最高 %3$d bpm</string>
+    <string name="heart_rate_put_in_ear">心拍数を測定するには、少なくとも片方のAirPodを耳に装着してください。</string>
+    <string name="heart_rate_sensor_off">このAirPodsでは心拍数の測定がオフになっています。</string>
+    <string name="heart_rate_enable_sensor">オンにする</string>
+    <string name="heart_rate_starting">センサーを起動しています…</string>
+    <string name="heart_rate_retry">再試行</string>
+</resources>

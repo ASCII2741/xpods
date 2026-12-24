@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_policy_title">Chính sách quyền riêng tư</string>
+    <string name="head_tracking_start">Bắt đầu theo dõi chuyển động đầu</string>
+    <string name="head_tracking_stop">Tạm dừng theo dõi chuyển động đầu</string>
+    <string name="tab_home">Trang chủ</string>
+</resources>

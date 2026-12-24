@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_home">Início</string>
+    <string name="privacy_policy_title">Política de privacidade</string>
+    <string name="head_tracking_start">Iniciar rastreamento de cabeça</string>
+    <string name="head_tracking_stop">Pausar rastreamento de cabeça</string>
+</resources>

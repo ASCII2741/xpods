@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="routines_title">Quy trình</string>
+    <string name="routine_when_call">Trong cuộc gọi</string>
+    <string name="routine_when_one_out">Khi tôi tháo một bên</string>
+    <string name="routine_when_in_ear">Khi tôi đeo AirPods</string>
+    <string name="routine_mode_off">Tắt chế độ nghe</string>
+    <string name="routine_ca_on">Bật Nhận biết cuộc hội thoại</string>
+    <string name="routine_ca_off">Tắt Nhận biết cuộc hội thoại</string>
+    <string name="routine_both">%1$s, %2$s</string>
+    <string name="routine_then_back">%1$s, sau đó trở lại như cũ</string>
+    <string name="routine_no_change">Không thay đổi</string>
+    <string name="routine_change_back">Trở lại như cũ sau đó</string>
+    <string name="routine_not_available">Không có trên AirPods này</string>
+    <string name="routines_note">Quy trình chạy khi AirPods đang kết nối và ở trong tai bạn. Cuộc gọi trong các ứng dụng khác cũng được tính. Nếu bạn tự thay đổi cài đặt, lựa chọn của bạn sẽ được giữ nguyên cho đến khi điều kiện kích hoạt xảy ra lần nữa.</string>
+    <string name="routines_unsupported">AirPods này không có cài đặt nào mà quy trình có thể thay đổi.</string>
+    <string name="routines_tile_on">Bật: %1$d</string>
+</resources>

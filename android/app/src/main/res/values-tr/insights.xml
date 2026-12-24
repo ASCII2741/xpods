@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="insights_title">Pil ve kullanım</string>
+    <string name="insights_time_left">Kalan süre</string>
+    <string name="insights_about_left">Yaklaşık %1$s kaldı</string>
+    <string name="insights_per_charge">Şarj başına</string>
+    <string name="insights_about">Yaklaşık %1$s</string>
+    <string name="insights_needs_session">Xpods\'un kalan süreyi tahmin edebilmesi için bir dinleme oturumu gerekir.</string>
+    <string name="insights_today">Bugün kulağınızda</string>
+    <string name="insights_chart_title">Kulağınızda geçen süre, son 7 gün</string>
+    <string name="insights_chart_description">Son 7 gün: %1$s. Toplam %2$s.</string>
+    <string name="insights_day_value">%1$s %2$s</string>
+    <string name="insights_modes_title">Dinleme modları, son 7 gün</string>
+    <string name="insights_mode_value">%1$s · %%%2$d</string>
+    <string name="insights_empty">AirPods\'unuzu bir süre taktığınızda kullanım verileriniz burada görünür.</string>
+    <string name="insights_note">AirPods\'unuz bağlı ve kulağınızdayken bu telefonda ölçülür. Ölçüm her zaman yapılır; verileri istediğiniz zaman silebilirsiniz. Ne dinlediğinize dair hiçbir şey kaydedilmez.</string>
+    <string name="insights_clear">Kullanım geçmişini sil</string>
+    <string name="insights_clear_message">Bu işlem, kullanım geçmişini ve ölçülen pil süresini bu telefondan siler.</string>
+    <string name="insights_clear_confirm">Sil</string>
+    <string name="insights_duration_h_min">%1$d sa %2$d dk</string>
+    <string name="insights_duration_min">%1$d dk</string>
+</resources>

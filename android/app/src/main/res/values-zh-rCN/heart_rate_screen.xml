@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hr_not_connected">请连接 AirPods 以测量心率。</string>
+    <string name="hr_intro">请佩戴一只或两只 AirPods，然后按“开始测量”。</string>
+    <string name="hr_measuring">正在测量。请将 AirPods 一直戴在耳中。</string>
+    <string name="hr_section_session">本次测量</string>
+    <string name="hr_stat_lowest">最低</string>
+    <string name="hr_stat_average">平均</string>
+    <string name="hr_stat_highest">最高</string>
+    <string name="hr_stat_duration">时长</string>
+    <string name="hr_section_measurement">测量</string>
+    <string name="hr_background">离开此页面后继续测量</string>
+    <string name="hr_background_description">打开时，测量会持续到你按“停止测量”或 AirPods 断开连接为止，耗电会增加。关闭时，离开此页面或屏幕熄灭后测量即停止。</string>
+    <string name="hr_health_connect_description">将你的读数添加到 Health Connect，每测量一分钟保存一条记录。</string>
+    <string name="hr_health_connect_denied">未获得 Health Connect 的访问权限。</string>
+    <string name="hr_alert_high">心率过高提醒</string>
+    <string name="hr_alert_low">心率过低提醒</string>
+    <string name="hr_alert_off">关闭</string>
+    <string name="hr_alert_above">高于 %1$d bpm 持续一分钟时通知</string>
+    <string name="hr_alert_below">低于 %1$d bpm 持续一分钟时通知</string>
+    <string name="hr_alert_note">仅在测量心率期间才会检查并提醒。</string>
+    <string name="hr_notifications_needed">请允许通知以接收心率提醒。</string>
+    <string name="hr_allow_notifications">允许通知</string>
+    <string name="hr_open_notification_settings">打开通知设置</string>
+    <string name="hr_reading_info">正在从 AirPods 读取信息…</string>
+    <string name="hr_not_supported">这副 AirPods 没有心率传感器。</string>
+    <string name="hr_medical_note">仅供健身用途。Xpods 及这些读数不是医疗器械，不得用于诊断或治疗任何疾病。</string>
+    <string name="hr_start_workout">开始锻炼</string>
+    <string name="hr_alert_channel">心率提醒</string>
+    <string name="hr_alert_channel_description">在 Xpods 测量心率期间，当你的心率持续高于或低于你选择的限值时通知你。</string>
+    <string name="hr_alert_high_title">心率过高</string>
+    <string name="hr_alert_low_title">心率过低</string>
+    <string name="hr_alert_body">你的心率已有一分钟超出你选择的范围。</string>
+</resources>

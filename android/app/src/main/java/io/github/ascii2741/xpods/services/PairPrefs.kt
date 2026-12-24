@@ -53,7 +53,9 @@ internal object PairPrefs {
         "right_triple_press_action",
         "left_long_press_action",
         "right_long_press_action",
-        "camera_remote_gesture"
+        "camera_remote_gesture",
+        "routine_pending",
+        "drain_min_per_pct"
     ) + AACPManager.Companion.ProximityKeyType.entries.map { it.name }
 
     fun slot(address: String, key: String) = "pair:${address.uppercase()}:$key"

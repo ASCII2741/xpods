@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Equalizer presets and the sleep timer.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="eq_preset_bass">Bass boost</string>
+    <string name="eq_preset_vocal">Vocal</string>
+    <string name="eq_preset_treble">Treble boost</string>
+
+    <!-- Title of the sheet, its tile on the home screen, the countdown notification and its channel. -->
+    <string name="sleep_timer">Sleep Timer</string>
+    <string name="sleep_timer_minutes">%1$d min</string>
+    <string name="sleep_timer_stops_in">Stops in %1$d min</string>
+    <string name="sleep_timer_cancel">Cancel timer</string>
+    <string name="sleep_timer_note">Pauses whatever is playing when the time is up.</string>
+    <!-- Text of the notification that shows the running countdown. -->
+    <string name="sleep_timer_notification">Pauses playback when the time is up.</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recordings_save">保存</string>
+    <string name="recordings_export">导出…</string>
+    <string name="recordings_no_space">无法将此录音保留在应用中。请释放一些存储空间或删除旧录音，也可以使用“导出”将其保存到其他位置。</string>
+    <string name="recordings_saved">已保存的录音</string>
+    <string name="recordings_empty">尚无已保存的录音。请在上方录制一段，然后点按“保存”将其保留在此处。</string>
+    <string name="recordings_entry">%1$s · %2$s</string>
+    <string name="recordings_playing">%1$s · 正在播放</string>
+    <string name="recordings_paused">%1$s · 已暂停</string>
+    <string name="recordings_total_size">录音在这部手机上占用 %1$s。它们仅保留在此设备上，不会备份。</string>
+    <string name="recordings_actions">更多操作</string>
+    <string name="recordings_share">分享</string>
+    <string name="recordings_share_title">分享录音</string>
+    <string name="recordings_share_error">没有可用于分享此录音的应用。</string>
+    <string name="recordings_rename">重命名</string>
+    <string name="recordings_rename_title">重命名录音</string>
+    <string name="recordings_name_hint">名称</string>
+    <string name="recordings_name_invalid">请输入不含斜杠的名称。</string>
+    <string name="recordings_rename_error">无法重命名此录音。</string>
+    <string name="recordings_delete">删除</string>
+    <string name="recordings_delete_title">要删除录音吗？</string>
+    <string name="recordings_delete_message">“%1$s”将从这部手机中移除。此操作无法撤销。</string>
+    <string name="recordings_delete_error">无法删除此录音。</string>
+    <string name="recordings_play_error">无法播放此录音。</string>
+</resources>

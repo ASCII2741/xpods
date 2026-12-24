@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="airpods_recorder">AirPodsレコーダー</string>
+    <string name="airpods_recorder_experimental">試験運用版</string>
+    <string name="airpods_recorder_intro">音楽を聴きながら、AirPodsのマイクで録音できます。このダイアログは開いたままにしてください。アプリを離れると録音は停止します。ダイアログを閉じる前に、WAVファイルを保存してください。</string>
+    <string name="airpods_recorder_permission">マイクを許可</string>
+    <string name="airpods_recorder_start">録音</string>
+    <string name="airpods_recorder_stop">停止</string>
+    <string name="airpods_recorder_discard">破棄</string>
+    <string name="airpods_recorder_save">WAVを保存</string>
+    <string name="airpods_recorder_waiting">AirPodsからの音声を待っています…</string>
+    <string name="airpods_recorder_active">録音中 · %1$02d:%2$02d</string>
+    <string name="airpods_recorder_ready">録音を停止しました。%1$d秒の録音を保存するか、破棄してください。</string>
+    <string name="airpods_recorder_saving">録音を保存しています…</string>
+    <string name="airpods_recorder_permission_error">録音する前に、Androidの設定でマイクへのアクセスを許可し、マイクの消音を解除してください。通話中の場合は、通話を終了してください。</string>
+    <string name="airpods_recorder_no_audio">音声を受信できませんでした。AirPodsが接続され、耳に装着されていることを確認してから、もう一度お試しください。</string>
+    <string name="airpods_recorder_failed">録音できませんでした。接続状態、ストレージの空き容量、スマートフォンのAAC-ELD対応を確認してください。</string>
+    <string name="airpods_recorder_save_error">このファイルを保存できませんでした。別の保存先を選択するか、もう一度お試しください。</string>
+    <string name="airpods_recorder_ended_early">録音が途中で終了しました。それまでに録音した音声は保持されています。</string>
+    <string name="airpods_recorder_no_space">録音に必要なストレージの空き容量がありません。</string>
+</resources>

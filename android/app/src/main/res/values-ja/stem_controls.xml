@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stem_controls_title">コントロール</string>
+    <string name="stem_press_once">1回押す</string>
+    <string name="stem_press_twice">2回押す</string>
+    <string name="stem_press_three">3回押す</string>
+    <string name="stem_press_hold">長押し</string>
+    <string name="stem_action_play_pause">再生/一時停止</string>
+    <string name="stem_action_next">次のトラック</string>
+    <string name="stem_action_previous">前のトラック</string>
+    <string name="stem_action_cycle">リスニングモードを切り替え</string>
+    <string name="stem_action_conversation">会話感知のオン/オフ</string>
+    <string name="stem_action_battery">バッテリー残量を読み上げ</string>
+    <string name="stem_action_assistant">デジタルアシスタント</string>
+    <string name="stem_action_none">何もしない</string>
+    <string name="stem_once_note">着信への応答にも使用します</string>
+    <string name="stem_assistant_note">Xpodsに「他のアプリの上に重ねて表示」が許可されているか、「設定」で「バックグラウンドで接続を維持」がオンになっている場合にのみ開きます。</string>
+    <string name="stem_cycle_title">リスニングモード</string>
+    <string name="stem_cycle_note">押すたびに、オンにしたモードの間で切り替わります。少なくとも2つのモードはオンのままになります。</string>
+    <string name="stem_call_note">通話時は、通常どおり、押す操作で応答、消音、通話の終了ができます。</string>
+    <string name="stem_reset">デフォルトに戻す</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hearing_aid_enable_title">İşitme Cihazını Etkinleştir</string>
+    <string name="hearing_aid_enable_message">İşitme Cihazı etkinleştirildiğinde Kulaklık Kolaylıkları ve Özelleştirilmiş Şeffaflık Modu devre dışı bırakılır.</string>
+    <string name="hearing_aid_enable_confirm">Etkinleştir</string>
+    <string name="eq_recommended_description">AirPods\'unuz yerleşik ses ayarını kullanıyor. Bas, orta ve tiz sesleri ayarlamak için Özel\'i seçin.</string>
+</resources>

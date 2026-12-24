@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_policy_title">Політика конфіденційності</string>
+    <string name="head_tracking_start">Запустити відстеження голови</string>
+    <string name="head_tracking_stop">Призупинити відстеження голови</string>
+    <string name="tab_home">Головна</string>
+</resources>

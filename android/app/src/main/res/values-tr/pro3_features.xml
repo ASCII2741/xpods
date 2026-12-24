@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pro3_heart_rate">Nabız</string>
+    <string name="pro3_not_in_play_build">Bu sürümde kullanılamıyor</string>
+    <string name="pro3_demo_unavailable">Demo modunda kullanılamıyor. Bunu kullanmak için AirPods\'unuzu bağlayın.</string>
+    <string name="pro3_not_on_these_airpods">Bu AirPods\'ta kullanılamıyor.</string>
+    <string name="pro3_recordings">Kayıtlar</string>
+    <string name="pro3_find">AirPods\'u Bul</string>
+    <string name="pro3_diagnostics">Tanılama</string>
+    <string name="pro3_diagnostics_description">AirPods\'unuzun bildirdikleri ve bu telefonun destekledikleri</string>
+    <string name="pro3_notifications">Bildirimler</string>
+    <string name="pro3_announce">Bildirimleri Seslendir</string>
+    <string name="pro3_announce_description">Seçtiğiniz uygulamalardan gelen yeni bildirimleri dinleyin, ardından başınızı yukarı aşağı veya iki yana sallayarak yanıt verin</string>
+    <string name="pro3_live_translation">Canlı Çeviri</string>
+    <string name="pro3_workout">Antrenman</string>
+    <string name="pro3_unsupported_title">Android\'de kullanılamıyor</string>
+    <string name="pro3_unsupported_body">Kulaklık ucu uyum testi, Apple\'ın Bul (Find My) ağı ve Tam Konum Bulma, cihazlar arasında otomatik geçiş ve donanım yazılımı güncellemeleri için bir Apple cihazı gerekir.</string>
+    <string name="pro3_hearing_check">İşitme kontrolü</string>
+</resources>

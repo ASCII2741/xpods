@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_requires_root">Richiede il modulo root di Xpods</string>
+</resources>

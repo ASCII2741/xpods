@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="whats_new_1_title">Trang chủ mới</string>
+    <string name="whats_new_1_body">Pin, thời gian còn lại, chế độ nghe và các công cụ của bạn trên cùng một màn hình. Cài đặt AirPods và cài đặt ứng dụng có thẻ riêng.</string>
+    <string name="whats_new_2_title">Quy trình</string>
+    <string name="whats_new_2_body">Cho phép Xpods thay đổi chế độ nghe hoặc Nhận biết cuộc hội thoại trong cuộc gọi, khi bạn tháo một bên AirPod hoặc khi bạn đeo AirPods.</string>
+    <string name="whats_new_3_title">Điều khiển theo ý bạn</string>
+    <string name="whats_new_3_body">Chọn tác vụ khi nhấn hai lần, nhấn ba lần cũng như nhấn và giữ trên từng AirPod.</string>
+    <string name="whats_new_4_title">Thời gian còn lại</string>
+    <string name="whats_new_4_body">Sau một lần nghe, Xpods cho biết pin còn dùng được bao lâu và bạn sử dụng AirPods như thế nào.</string>
+    <string name="whats_new_5_title">Duy trì kết nối</string>
+    <string name="whats_new_5_body">Xpods sẽ thử lại khi AirPods không phản hồi. Thông báo hiển thị chế độ nghe cùng các nút để thay đổi chế độ.</string>
+    <string name="whats_new_6_title">Những điểm mới khác</string>
+    <string name="whats_new_6_body">Hẹn giờ ngủ, các chế độ đặt sẵn của bộ chỉnh âm và danh sách tất cả AirPods của bạn.</string>
+    <string name="whats_new_7_title">Vẫn miễn phí</string>
+    <string name="whats_new_7_body">Không quảng cáo, không cần tài khoản, không truy cập Internet.</string>
+</resources>

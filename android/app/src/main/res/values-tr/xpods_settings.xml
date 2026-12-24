@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_features">Root özellikleri</string>
+    <string name="settings_email_support">E-posta ile destek</string>
+    <string name="settings_report_bug">Hata bildir</string>
+    <string name="settings_close">Kapat</string>
+    <string name="settings_send">Gönder</string>
+    <string name="settings_appearance">Görünüm</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Açık</string>
+    <string name="settings_theme_dark">Koyu</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="troubleshooting_step_xposed">Trong Xposed, hãy kiểm tra xem phạm vi của mô-đun Xpods có bao gồm Bluetooth không.</string>
+    <string name="troubleshooting_step_disconnect">Đặt AirPods vào hộp sạc và đóng nắp để AirPods ngắt kết nối.</string>
+    <string name="troubleshooting_step_preparing">Đang chuẩn bị thu thập nhật ký…</string>
+    <string name="troubleshooting_step_collecting">Mở hộp sạc và kết nối AirPods. Quá trình thu thập sẽ dừng vài giây sau khi AirPods kết nối, hoặc bạn có thể nhấn “Dừng”.</string>
+    <string name="troubleshooting_step_done">Đã thu thập nhật ký. Hãy lưu hoặc chia sẻ.</string>
+    <string name="troubleshooting_open_xposed">Mở cài đặt Xposed</string>
+    <string name="troubleshooting_continue">Tiếp tục</string>
+    <string name="troubleshooting_preparing">Đang chuẩn bị…</string>
+    <string name="troubleshooting_collecting">Đang thu thập nhật ký…</string>
+    <string name="troubleshooting_stop">Dừng</string>
+    <string name="troubleshooting_share">Chia sẻ</string>
+    <string name="troubleshooting_save">Lưu</string>
+    <string name="troubleshooting_done">Xong</string>
+    <string name="troubleshooting_share_log">Chia sẻ nhật ký</string>
+    <string name="troubleshooting_log_content">Nhật ký</string>
+    <string name="troubleshooting_log_saved">Đã lưu nhật ký</string>
+    <string name="troubleshooting_log_saved_named">Đã lưu nhật ký: %1$s</string>
+    <string name="troubleshooting_save_failed">Không thể lưu nhật ký: %1$s</string>
+    <string name="troubleshooting_collect_failed">Không thể thu thập nhật ký: %1$s</string>
+    <string name="troubleshooting_log_load_failed">Không thể mở nhật ký: %1$s</string>
+    <string name="troubleshooting_collection_stopped">Đã dừng thu thập nhật ký</string>
+    <string name="troubleshooting_delete">Xóa</string>
+    <string name="troubleshooting_delete_all">Xóa tất cả</string>
+    <string name="troubleshooting_delete_log_title">Xóa nhật ký này?</string>
+    <string name="troubleshooting_delete_all_title">Xóa tất cả nhật ký?</string>
+    <string name="troubleshooting_delete_message">Không thể hoàn tác thao tác này.</string>
+    <string name="troubleshooting_log_deleted">Đã xóa nhật ký</string>
+    <string name="troubleshooting_delete_failed">Không thể xóa nhật ký</string>
+    <string name="troubleshooting_delete_all_failed">Không thể xóa các nhật ký</string>
+    <plurals name="troubleshooting_logs_deleted">
+        <item quantity="other">Đã xóa %d nhật ký</item>
+    </plurals>
+</resources>

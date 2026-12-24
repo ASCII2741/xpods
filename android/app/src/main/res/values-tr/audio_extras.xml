@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eq_preset_bass">Bas güçlendirme</string>
+    <string name="eq_preset_vocal">Vokal</string>
+    <string name="eq_preset_treble">Tiz güçlendirme</string>
+    <string name="sleep_timer">Uyku zamanlayıcısı</string>
+    <string name="sleep_timer_minutes">%1$d dk</string>
+    <string name="sleep_timer_stops_in">%1$d dk sonra durur</string>
+    <string name="sleep_timer_cancel">Zamanlayıcıyı iptal et</string>
+    <string name="sleep_timer_note">Süre dolduğunda çalan içeriği duraklatır.</string>
+    <string name="sleep_timer_notification">Süre dolduğunda oynatma duraklatılır.</string>
+</resources>

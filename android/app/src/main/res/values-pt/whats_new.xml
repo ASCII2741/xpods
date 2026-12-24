@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="whats_new_1_title">Nova tela de início</string>
+    <string name="whats_new_1_body">Bateria, tempo restante, modo de audição e suas ferramentas em uma só tela. As configurações dos AirPods e as do aplicativo têm suas próprias abas.</string>
+    <string name="whats_new_2_title">Rotinas</string>
+    <string name="whats_new_2_body">Deixe o Xpods mudar o modo de audição ou a Detecção de Conversa durante chamadas, quando você tirar um AirPod ou quando colocar os AirPods.</string>
+    <string name="whats_new_3_title">Seus controles</string>
+    <string name="whats_new_3_body">Escolha o que acontece em cada AirPod ao pressionar duas vezes, três vezes ou ao pressionar e segurar.</string>
+    <string name="whats_new_4_title">Tempo restante</string>
+    <string name="whats_new_4_body">Depois de uma sessão de uso, o Xpods mostra quanto tempo a bateria vai durar e como você usa seus AirPods.</string>
+    <string name="whats_new_5_title">Continua conectado</string>
+    <string name="whats_new_5_body">O Xpods tenta novamente quando seus AirPods não respondem, e a notificação mostra o modo de audição com botões para mudá-lo.</string>
+    <string name="whats_new_6_title">Mais novidades</string>
+    <string name="whats_new_6_body">Um timer de suspensão, predefinições do equalizador e uma lista de todos os seus AirPods.</string>
+    <string name="whats_new_7_title">Continua gratuito</string>
+    <string name="whats_new_7_body">Sem anúncios, sem conta, sem acesso à internet.</string>
+</resources>

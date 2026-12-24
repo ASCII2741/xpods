@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Release notes shown once after an update.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="whats_new_1_title">A new home</string>
+    <string name="whats_new_1_body">Battery, time left, listening mode and your tools on one screen. AirPods settings and app settings have their own tabs.</string>
+    <string name="whats_new_2_title">Routines</string>
+    <string name="whats_new_2_body">Let Xpods change the listening mode or Conversation Awareness during calls, when you take one AirPod out or when you put them in.</string>
+    <string name="whats_new_3_title">Your controls</string>
+    <string name="whats_new_3_body">Choose what a double press, a triple press and press-and-hold do on each AirPod.</string>
+    <string name="whats_new_4_title">Time left</string>
+    <string name="whats_new_4_body">After one listening session, Xpods shows how long the battery will last and how you use your AirPods.</string>
+    <string name="whats_new_5_title">Stays connected</string>
+    <string name="whats_new_5_body">Xpods tries again when your AirPods do not answer, and the notification shows the listening mode with buttons to change it.</string>
+    <string name="whats_new_6_title">Also new</string>
+    <string name="whats_new_6_body">A sleep timer, equalizer presets and a list of all your AirPods.</string>
+    <string name="whats_new_7_title">Still free</string>
+    <string name="whats_new_7_body">No ads, no account, no internet access.</string>
+</resources>

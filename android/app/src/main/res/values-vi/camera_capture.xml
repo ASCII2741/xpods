@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permission">Hãy cho phép truy cập máy ảnh để chụp ảnh và quay video tại đây bằng AirPods. Xpods lưu ảnh và video vào thư viện của bạn.</string>
+    <string name="capture_allow">Cho phép truy cập máy ảnh</string>
+    <string name="capture_unavailable">Không thể dùng máy ảnh</string>
+    <string name="capture_retry">Thử lại</string>
+    <string name="capture_photo_mode">Ảnh</string>
+    <string name="capture_video_mode">Video</string>
+    <string name="capture_flip">Đổi máy ảnh</string>
+    <string name="capture_photo">Chụp ảnh</string>
+    <string name="capture_record">Bắt đầu quay</string>
+    <string name="capture_stop">Dừng quay</string>
+    <string name="capture_elapsed">%1$02d:%2$02d</string>
+    <string name="capture_audio">Thu âm thanh</string>
+    <string name="capture_muted">Quyền truy cập micro bị từ chối. Video sẽ không có tiếng.</string>
+    <string name="capture_gesture_hint">Dùng thân tai nghe bên trái hoặc bên phải để chụp ảnh hoặc bắt đầu và dừng quay video. Cử chỉ đã chọn sẽ trở lại thao tác thông thường khi bạn thoát khỏi máy ảnh.</string>
+    <string name="capture_saved">Đã lưu vào DCIM/Xpods</string>
+    <string name="capture_failed">Không thể lưu ảnh hoặc video. Hãy kiểm tra quyền truy cập máy ảnh và dung lượng trống.</string>
+    <string name="capture_in_app_note">Tính năng điều khiển từ xa hoạt động trong máy ảnh tích hợp của ứng dụng này. Âm thanh của video được thu bằng micro đã chọn trên điện thoại.</string>
+    <string name="capture_not_connected">AirPods chưa được kết nối. Hãy dùng nút trên màn hình.</string>
+</resources>

@@ -22,6 +22,8 @@
 package io.github.ascii2741.xpods.utils
 
 import android.content.SharedPreferences
+import android.media.AudioAttributes
+import android.media.AudioDeviceInfo
 import android.media.AudioManager
 import android.media.AudioPlaybackConfiguration
 import android.os.Build
@@ -37,6 +39,12 @@ import kotlin.io.encoding.ExperimentalEncodingApi
 object MediaController {
     private var initialVolume: Int? = null
     private lateinit var audioManager: AudioManager
+
+    /** Runs on the main thread when Android has silently ignored a volume change. */
+    var onVolumeIgnored: (() -> Unit)? = null
+
+    /** The volume change in progress; a newer one, or null, ends it. Guarded by this object. */
+    private var transition: Runnable? = null
     var iPausedTheMedia = false
     var userPlayedTheMedia = false
     private lateinit var sharedPreferences: SharedPreferences
@@ -345,20 +353,44 @@ object MediaController {
         }
     }
 
+    /**
+     * The control connection closed, so the end of speech is never reported: puts the volume back, but
+     * starts no playback. Not once media has left the headset: this would then set the phone's speaker.
+     */
+    @Synchronized
+    fun onConnectionClosed() {
+        val volume = initialVolume ?: return
+        initialVolume = null
+        transition = null
+        val media = AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA).build()
+        val onHeadset = audioManager.getAudioDevicesForAttributes(media).any {
+            it.type == AudioDeviceInfo.TYPE_BLUETOOTH_A2DP || it.type == AudioDeviceInfo.TYPE_BLE_HEADSET
+        }
+        if (onHeadset) audioManager.setStreamVolume(AudioManager.STREAM_MUSIC, volume, 0)
+    }
+
     private fun smoothVolumeTransition(fromVolume: Int, toVolume: Int) {
         Log.d("MediaController", "Smooth volume transition from $fromVolume to $toVolume")
         val step = if (fromVolume < toVolume) 1 else -1
         val delay = 50L
         var currentVolume = fromVolume
 
-        handler.post(object : Runnable {
+        transition = object : Runnable {
             override fun run() {
-                if (currentVolume != toVolume) {
-                    currentVolume += step
-                    audioManager.setStreamVolume(AudioManager.STREAM_MUSIC, currentVolume, 0)
-                    handler.postDelayed(this, delay)
+                synchronized(MediaController) {
+                    if (transition !== this) return
+                    // Read back once: after a start in the background Android takes the call but changes nothing.
+                    if (currentVolume == fromVolume + step && audioManager.getStreamVolume(AudioManager.STREAM_MUSIC) == fromVolume) {
+                        onVolumeIgnored?.invoke()
+                        return
+                    }
+                    if (currentVolume != toVolume) {
+                        currentVolume += step
+                        audioManager.setStreamVolume(AudioManager.STREAM_MUSIC, currentVolume, 0)
+                        handler.postDelayed(this, delay)
+                    }
                 }
             }
-        })
+        }.also { handler.post(it) }
     }
 }

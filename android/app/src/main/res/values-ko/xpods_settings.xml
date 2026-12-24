@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_features">루트 기능</string>
+    <string name="settings_email_support">이메일로 지원 문의</string>
+    <string name="settings_report_bug">버그 신고</string>
+    <string name="settings_close">닫기</string>
+    <string name="settings_send">보내기</string>
+    <string name="settings_appearance">화면 모드</string>
+    <string name="settings_theme_system">시스템</string>
+    <string name="settings_theme_light">라이트</string>
+    <string name="settings_theme_dark">다크</string>
+</resources>

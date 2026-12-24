@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stem_controls_title">Controles</string>
+    <string name="stem_press_once">Pulsar una vez</string>
+    <string name="stem_press_twice">Pulsar dos veces</string>
+    <string name="stem_press_three">Pulsar tres veces</string>
+    <string name="stem_press_hold">Mantener pulsado</string>
+    <string name="stem_action_play_pause">Reproducir/Pausar</string>
+    <string name="stem_action_next">Pista siguiente</string>
+    <string name="stem_action_previous">Pista anterior</string>
+    <string name="stem_action_cycle">Cambiar el modo de escucha</string>
+    <string name="stem_action_conversation">Activar/desactivar Detección de Conversación</string>
+    <string name="stem_action_battery">Decir el nivel de batería</string>
+    <string name="stem_action_assistant">Asistente digital</string>
+    <string name="stem_action_none">No hacer nada</string>
+    <string name="stem_once_note">También contesta llamadas</string>
+    <string name="stem_assistant_note">Solo se abre si Xpods puede mostrarse sobre otras aplicaciones o si Mantener la conexión en segundo plano está activado en Ajustes.</string>
+    <string name="stem_cycle_title">Modos de escucha</string>
+    <string name="stem_cycle_note">Cada pulsación cambia entre los modos activados. Siempre quedan al menos dos activados.</string>
+    <string name="stem_call_note">Durante una llamada, las pulsaciones sirven para contestar, silenciar y colgar, como siempre.</string>
+    <string name="stem_reset">Restablecer valores predeterminados</string>
+</resources>

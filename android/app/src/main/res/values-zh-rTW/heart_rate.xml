@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="heart_rate">心率</string>
+    <string name="heart_rate_live">即時 BPM · 實驗性功能</string>
+    <string name="heart_rate_start">開始測量</string>
+    <string name="heart_rate_stop">停止測量</string>
+    <string name="heart_rate_intro">請配戴一只或兩只 AirPods。讀數只會留在這個對話方塊中，關閉時即清除。僅供健身用途。</string>
+    <string name="heart_rate_waiting">正在等待可靠的讀數…請檢查 AirPods 是否配戴服貼。</string>
+    <string name="heart_rate_measuring">顯示這個對話方塊時會持續測量。僅供健身用途。</string>
+    <string name="heart_rate_unavailable">沒有訊號。請檢查配戴是否服貼以及 Bluetooth 連線，然後再試一次。部分韌體版本可能不受支援。</string>
+    <string name="heart_rate_bpm">%1$d bpm</string>
+    <string name="heart_rate_summary">最低 %1$d · 平均 %2$d · 最高 %3$d bpm</string>
+    <string name="heart_rate_put_in_ear">請至少將一只 AirPod 戴入耳中，以測量心率。</string>
+    <string name="heart_rate_sensor_off">這副 AirPods 的心率功能已關閉。</string>
+    <string name="heart_rate_enable_sensor">開啟</string>
+    <string name="heart_rate_starting">正在啟動感測器…</string>
+    <string name="heart_rate_retry">再試一次</string>
+</resources>

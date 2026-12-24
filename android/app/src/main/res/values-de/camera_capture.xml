@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permission">Erlaube den Kamerazugriff, um hier mit deinen AirPods Fotos und Videos aufzunehmen. Xpods speichert sie in deiner Galerie.</string>
+    <string name="capture_allow">Kamerazugriff erlauben</string>
+    <string name="capture_unavailable">Kamera nicht verfügbar</string>
+    <string name="capture_retry">Erneut versuchen</string>
+    <string name="capture_photo_mode">Foto</string>
+    <string name="capture_video_mode">Video</string>
+    <string name="capture_flip">Kamera wechseln</string>
+    <string name="capture_photo">Foto aufnehmen</string>
+    <string name="capture_record">Aufnahme starten</string>
+    <string name="capture_stop">Aufnahme stoppen</string>
+    <string name="capture_elapsed">%1$02d:%2$02d</string>
+    <string name="capture_audio">Ton aufnehmen</string>
+    <string name="capture_muted">Mikrofonzugriff verweigert. Videos haben keinen Ton.</string>
+    <string name="capture_gesture_hint">Mit jedem der beiden Stiele kannst du ein Foto aufnehmen oder ein Video starten und stoppen. Wenn du die Kamera verlässt, hat die ausgewählte Geste wieder ihre übliche Funktion.</string>
+    <string name="capture_saved">In DCIM/Xpods gespeichert</string>
+    <string name="capture_failed">Die Aufnahme konnte nicht gespeichert werden. Prüfe den Kamerazugriff und den freien Speicherplatz.</string>
+    <string name="capture_in_app_note">Der Kamera-Auslöser funktioniert in dieser App-Kamera. Der Ton von Videos kommt vom ausgewählten Mikrofon des Telefons.</string>
+    <string name="capture_not_connected">Die AirPods sind nicht verbunden. Nutze die Taste auf dem Bildschirm.</string>
+</resources>

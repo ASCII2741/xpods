@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="my_airpods_title">Mes AirPods</string>
+    <string name="my_airpods_in_use">En cours d\'utilisation</string>
+    <string name="my_airpods_connected">Connectés</string>
+    <string name="my_airpods_not_connected">Non connectés</string>
+    <string name="my_airpods_part">%1$s %2$d %%</string>
+    <string name="my_airpods_last_seen">Dernière détection : %1$s</string>
+    <string name="my_airpods_use">Utiliser ces AirPods</string>
+    <string name="my_airpods_note">Xpods ne contrôle qu\'une paire d\'AirPods à la fois. Pour transférer le son vers une autre paire, choisissez-la dans les paramètres Bluetooth.</string>
+    <string name="my_airpods_bluetooth_settings">Paramètres Bluetooth</string>
+    <string name="my_airpods_empty">Pas encore d\'AirPods associés.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="whats_new_1_title">Neue Startseite</string>
+    <string name="whats_new_1_body">Akkustand, Restlaufzeit, Hörmodus und deine Tools auf einem Bildschirm. AirPods-Einstellungen und App-Einstellungen haben eigene Tabs.</string>
+    <string name="whats_new_2_title">Routinen</string>
+    <string name="whats_new_2_body">Lass Xpods den Hörmodus oder die Konversationserkennung ändern: bei Anrufen, wenn du einen AirPod herausnimmst oder wenn du deine AirPods einsetzt.</string>
+    <string name="whats_new_3_title">Deine Steuerung</string>
+    <string name="whats_new_3_body">Lege für jeden AirPod fest, was beim zwei- oder dreimaligen Drücken und beim Drücken und Halten passiert.</string>
+    <string name="whats_new_4_title">Restlaufzeit</string>
+    <string name="whats_new_4_body">Sobald du einmal eine Weile gehört hast, zeigt Xpods, wie lange der Akku noch hält und wie du deine AirPods nutzt.</string>
+    <string name="whats_new_5_title">Bleibt verbunden</string>
+    <string name="whats_new_5_body">Xpods versucht es erneut, wenn deine AirPods nicht antworten. Die Benachrichtigung zeigt den Hörmodus und hat Tasten, um ihn zu wechseln.</string>
+    <string name="whats_new_6_title">Außerdem neu</string>
+    <string name="whats_new_6_body">Ein Sleep-Timer, Equalizer-Voreinstellungen und eine Liste all deiner AirPods.</string>
+    <string name="whats_new_7_title">Weiterhin kostenlos</string>
+    <string name="whats_new_7_body">Keine Werbung, kein Konto, kein Internetzugriff.</string>
+</resources>

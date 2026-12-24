@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_alerts_channel">Batteria in esaurimento</string>
+    <string name="battery_alerts_channel_description">Avvisi quando la batteria di un AirPod o della custodia sta per esaurirsi.</string>
+    <string name="battery_alerts_toggle">Notifiche di batteria in esaurimento</string>
+    <string name="battery_alerts_toggle_description">Avvisa una volta al 20 e una volta al 10 percento, per ogni AirPod e per la custodia.</string>
+    <string name="battery_alert_title_left">AirPod sinistro: batteria in esaurimento</string>
+    <string name="battery_alert_title_right">AirPod destro: batteria in esaurimento</string>
+    <string name="battery_alert_title_case">Custodia: batteria in esaurimento</string>
+    <string name="battery_alert_text">Batteria rimanente: %1$d%%</string>
+</resources>

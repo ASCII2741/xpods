@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="announce_unavailable_play">Anunciar notificaciones no está disponible en esta versión.</string>
+    <string name="announce_toggle">Anunciar notificaciones</string>
+    <string name="announce_toggle_description">Mientras llevas puestos los AirPods, lee en voz alta a través de ellos las notificaciones nuevas de las aplicaciones que elijas.</string>
+    <string name="announce_access_title">Acceso a las notificaciones</string>
+    <string name="announce_access_allowed">Permitido</string>
+    <string name="announce_disclosure">Para leer las notificaciones en voz alta, Xpods necesita acceso a las notificaciones, que le permite ver las notificaciones de este teléfono. Xpods solo lee en voz alta las notificaciones de las aplicaciones que marques, solo a través de tus AirPods, y después no conserva nada. Con este acceso, Xpods también detecta las llamadas entrantes de otras aplicaciones, como WhatsApp o Telegram, para que puedas contestarlas o rechazarlas asintiendo o negando con la cabeza mientras llevas puestos los AirPods; puedes desactivarlo en esta pantalla. El contenido de las notificaciones nunca se registra, guarda ni envía a ningún sitio; permanece en este teléfono.</string>
+    <string name="announce_grant_access">Permitir acceso a las notificaciones</string>
+    <string name="announce_restricted_settings_hint">Si el interruptor de Xpods aparece en gris, abre Información de aplicación, toca el menú de la esquina superior, elige Permitir ajustes restringidos e inténtalo de nuevo.</string>
+    <string name="announce_open_app_info">Información de aplicación</string>
+    <string name="announce_settings_unavailable">No se pudieron abrir los ajustes del sistema.</string>
+    <string name="announce_options_title">Opciones</string>
+    <string name="announce_sender_only">Anunciar solo el remitente</string>
+    <string name="announce_sender_only_description">Lee la aplicación y el remitente, no el mensaje.</string>
+    <string name="announce_only_locked">Solo con el teléfono bloqueado</string>
+    <string name="announce_only_locked_description">Se mantiene en silencio mientras usas el teléfono.</string>
+    <string name="announce_gestures">Gestos de Cabeza</string>
+    <string name="announce_gestures_mark_read">Niega con la cabeza para descartar. Asiente para marcar como leída.</string>
+    <string name="announce_gestures_open">Niega con la cabeza para descartar. Asiente para abrir la aplicación.</string>
+    <string name="announce_gestures_dismiss_only">Niega con la cabeza para descartar.</string>
+    <string name="announce_nod_title">Al asentir</string>
+    <string name="announce_nod_mark_read">Marcar como leída</string>
+    <string name="announce_nod_open">Abrir la aplicación</string>
+    <string name="announce_nod_none">No hacer nada</string>
+    <string name="announce_nod_description">Marcar como leída solo funciona con las aplicaciones que ofrecen esa opción en sus notificaciones. Es posible que Android no permita abrir una aplicación mientras el teléfono está bloqueado o Xpods está en segundo plano.</string>
+    <string name="announce_calls_title">Llamadas de otras aplicaciones</string>
+    <string name="announce_call_gestures">Contestar con gestos de cabeza</string>
+    <string name="announce_call_gestures_description">Cuando suene una llamada de otra aplicación, como WhatsApp o Telegram, mientras llevas puestos los AirPods, asiente para contestar o niega con la cabeza para rechazar. Funciona aunque Anunciar notificaciones esté desactivado. Necesita el acceso a las notificaciones y los Gestos de Cabeza activados.</string>
+    <string name="announce_apps_title">Aplicaciones</string>
+    <string name="announce_apps_description">Solo se leen en voz alta las notificaciones de las aplicaciones que marques. Primero aparecen las que te enviaron notificaciones hace poco.</string>
+    <string name="announce_apps_loading">Cargando aplicaciones…</string>
+    <string name="announce_apps_empty">No se encontraron aplicaciones.</string>
+    <string name="announce_apps_none_ticked">Marca al menos una aplicación. Hasta entonces no se leerá nada en voz alta.</string>
+    <string name="announce_conditions_note">Las notificaciones solo se leen mientras tus AirPods están conectados a Xpods, llevas puesto al menos un AirPod y el sonido sale por tus AirPods. Se omiten las notificaciones silenciosas y ocultas, las repeticiones de una notificación ya leída, las notificaciones en curso, las llamadas y las alarmas, y se respeta el modo No molestar.</string>
+    <string name="announce_background_note">Después de reiniciar el teléfono o de actualizar Xpods, es posible que Android bloquee la lectura de notificaciones hasta que abras Xpods una vez.</string>
+    <string name="announce_unknown_app">Notificación</string>
+</resources>

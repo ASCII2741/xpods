@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permission">Permite el acceso a la cámara para tomar fotos y grabar videos aquí con tus AirPods. Xpods los guarda en tu galería.</string>
+    <string name="capture_allow">Permitir acceso a la cámara</string>
+    <string name="capture_unavailable">Cámara no disponible</string>
+    <string name="capture_retry">Reintentar</string>
+    <string name="capture_photo_mode">Foto</string>
+    <string name="capture_video_mode">Video</string>
+    <string name="capture_flip">Cambiar de cámara</string>
+    <string name="capture_photo">Tomar foto</string>
+    <string name="capture_record">Iniciar grabación</string>
+    <string name="capture_stop">Detener grabación</string>
+    <string name="capture_elapsed">%1$02d:%2$02d</string>
+    <string name="capture_audio">Grabar sonido</string>
+    <string name="capture_muted">Acceso al micrófono denegado. Los videos no tendrán sonido.</string>
+    <string name="capture_gesture_hint">Usa el vástago de cualquiera de los AirPods para tomar una foto o para iniciar y detener un video. El gesto seleccionado recupera su acción habitual al salir de la cámara.</string>
+    <string name="capture_saved">Guardado en DCIM/Xpods</string>
+    <string name="capture_failed">No se pudo guardar la captura. Comprueba el acceso a la cámara y el espacio libre.</string>
+    <string name="capture_in_app_note">El control remoto funciona en esta cámara integrada en la aplicación. El sonido de los videos se graba con el micrófono seleccionado en el teléfono.</string>
+    <string name="capture_not_connected">Los AirPods no están conectados. Usa el botón de la pantalla.</string>
+</resources>

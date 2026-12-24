@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Routines screen: what the AirPods change by themselves during calls and when they go in or come out.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="routines_title">Routines</string>
+    <!-- The three triggers, each the name of one routine. -->
+    <string name="routine_when_call">During calls</string>
+    <string name="routine_when_one_out">When I take one out</string>
+    <string name="routine_when_in_ear">When I put them in</string>
+    <!-- What a routine does. "Transparency", "Adaptive" and "Noise Cancellation" are the existing mode names. -->
+    <string name="routine_mode_off">Listening Mode off</string>
+    <string name="routine_ca_on">Conversation Awareness on</string>
+    <string name="routine_ca_off">Conversation Awareness off</string>
+    <!-- Two actions of one routine, for example "Transparency, Conversation Awareness off". -->
+    <string name="routine_both">%1$s, %2$s</string>
+    <!-- The action is undone when the trigger is over, for example "Transparency, then back". -->
+    <string name="routine_then_back">%1$s, then back</string>
+    <string name="routine_no_change">No change</string>
+    <string name="routine_change_back">Change back afterwards</string>
+    <string name="routine_not_available">Not available on these AirPods</string>
+    <string name="routines_note">Routines run while your AirPods are connected and in your ears. Calls in other apps count too. If you change something yourself, your choice stays until the trigger happens again.</string>
+    <string name="routines_unsupported">These AirPods have no settings a routine can change.</string>
+    <!-- On the Routines tile: how many routines are on. -->
+    <string name="routines_tile_on">%1$d on</string>
+</resources>

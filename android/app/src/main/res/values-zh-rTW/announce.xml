@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="announce_unavailable_play">這個版本不提供「播報通知」。</string>
+    <string name="announce_toggle">播報通知</string>
+    <string name="announce_toggle_description">配戴 AirPods 時，透過 AirPods 朗讀你所選應用程式的新通知。</string>
+    <string name="announce_access_title">通知存取權</string>
+    <string name="announce_access_allowed">已允許</string>
+    <string name="announce_disclosure">為了朗讀通知，Xpods 需要通知存取權；取得後，Xpods 就能看到這支手機上的通知。Xpods 只會朗讀你勾選的應用程式通知，只透過你的 AirPods 朗讀，之後不會保留任何內容。有了這項權限，Xpods 也會偵測其他應用程式（例如 WhatsApp 或 Telegram）的來電，讓你在配戴 AirPods 時點頭接聽或搖頭拒接；你可以在這個畫面關閉這項功能。通知內容絕不會被記錄、儲存或傳送到任何地方，只會留在這支手機上。</string>
+    <string name="announce_grant_access">授予通知存取權</string>
+    <string name="announce_restricted_settings_hint">如果 Xpods 的開關呈現灰色，請開啟「應用程式資訊」，輕觸右上角的選單，選擇「解除受限制的設定」，然後再試一次。</string>
+    <string name="announce_open_app_info">開啟應用程式資訊</string>
+    <string name="announce_settings_unavailable">無法開啟系統設定。</string>
+    <string name="announce_options_title">選項</string>
+    <string name="announce_sender_only">只播報傳送者</string>
+    <string name="announce_sender_only_description">只朗讀應用程式名稱和傳送者，不朗讀訊息內容。</string>
+    <string name="announce_only_locked">僅在手機鎖定時播報</string>
+    <string name="announce_only_locked_description">你使用手機時不會播報。</string>
+    <string name="announce_gestures">頭部手勢</string>
+    <string name="announce_gestures_mark_read">搖頭可關閉通知，點頭可標示為已讀。</string>
+    <string name="announce_gestures_open">搖頭可關閉通知，點頭可開啟應用程式。</string>
+    <string name="announce_gestures_dismiss_only">搖頭可關閉通知。</string>
+    <string name="announce_nod_title">點頭時</string>
+    <string name="announce_nod_mark_read">標示為已讀</string>
+    <string name="announce_nod_open">開啟應用程式</string>
+    <string name="announce_nod_none">不執行任何動作</string>
+    <string name="announce_nod_description">「標示為已讀」僅適用於通知中提供這個選項的應用程式。手機鎖定或 Xpods 在背景時，Android 可能不允許開啟應用程式。</string>
+    <string name="announce_calls_title">其他應用程式的來電</string>
+    <string name="announce_call_gestures">使用頭部手勢接聽</string>
+    <string name="announce_call_gestures_description">配戴 AirPods 時，如果其他應用程式（例如 WhatsApp 或 Telegram）有來電，點頭即可接聽，搖頭即可拒接。即使「播報通知」已關閉也能使用。需要通知存取權，並開啟「頭部手勢」。</string>
+    <string name="announce_apps_title">應用程式</string>
+    <string name="announce_apps_description">只會朗讀你勾選的應用程式通知。最近通知過你的應用程式會列在最前面。</string>
+    <string name="announce_apps_loading">正在載入應用程式…</string>
+    <string name="announce_apps_empty">找不到應用程式。</string>
+    <string name="announce_apps_none_ticked">請至少勾選一個應用程式。在那之前不會朗讀任何內容。</string>
+    <string name="announce_conditions_note">只有在 AirPods 已連線至 Xpods、至少一只 AirPod 戴在耳中，且聲音輸出至 AirPods 時，才會朗讀通知。靜音與隱藏的通知、已朗讀過的重複通知、持續顯示的通知、來電和鬧鐘都會略過，並遵循「零打擾」模式。</string>
+    <string name="announce_background_note">手機重新啟動或 Xpods 更新後，Android 可能會封鎖播報，直到你開啟一次 Xpods 為止。</string>
+    <string name="announce_unknown_app">通知</string>
+</resources>

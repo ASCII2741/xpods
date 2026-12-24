@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quick_panel_connected">已连接</string>
+    <string name="quick_panel_volume">媒体音量</string>
+    <string name="widget_mode_selected">%1$s，已选中</string>
+</resources>

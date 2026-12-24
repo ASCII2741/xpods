@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="airpods_recorder">Máy ghi âm AirPods</string>
+    <string name="airpods_recorder_experimental">Thử nghiệm</string>
+    <string name="airpods_recorder_intro">Ghi âm bằng micro của AirPods trong khi nghe nhạc. Hãy giữ hộp thoại này mở. Quá trình ghi âm sẽ dừng khi bạn rời khỏi ứng dụng. Hãy lưu tệp WAV trước khi đóng hộp thoại.</string>
+    <string name="airpods_recorder_permission">Cho phép dùng micro</string>
+    <string name="airpods_recorder_start">Ghi âm</string>
+    <string name="airpods_recorder_stop">Dừng</string>
+    <string name="airpods_recorder_discard">Bỏ</string>
+    <string name="airpods_recorder_save">Lưu WAV</string>
+    <string name="airpods_recorder_waiting">Đang chờ âm thanh từ AirPods…</string>
+    <string name="airpods_recorder_active">Đang ghi âm · %1$02d:%2$02d</string>
+    <string name="airpods_recorder_ready">Đã dừng ghi âm. Hãy lưu đoạn ghi âm dài %1$d giây hoặc bỏ đi.</string>
+    <string name="airpods_recorder_saving">Đang lưu bản ghi âm…</string>
+    <string name="airpods_recorder_permission_error">Trước khi ghi âm, hãy cho phép truy cập micro trong phần cài đặt Android, bật tiếng micro và kết thúc cuộc gọi đang diễn ra.</string>
+    <string name="airpods_recorder_no_audio">Không nhận được âm thanh. Hãy kiểm tra xem AirPods đã kết nối và bạn đã đeo vào tai chưa, sau đó thử lại.</string>
+    <string name="airpods_recorder_failed">Ghi âm không thành công. Hãy kiểm tra kết nối, dung lượng lưu trữ còn trống và khả năng hỗ trợ AAC-ELD trên điện thoại của bạn.</string>
+    <string name="airpods_recorder_save_error">Không thể lưu tệp này. Hãy chọn vị trí khác hoặc thử lại.</string>
+    <string name="airpods_recorder_ended_early">Quá trình ghi âm đã kết thúc sớm. Phần âm thanh đã ghi được vẫn được giữ lại.</string>
+    <string name="airpods_recorder_no_space">Không đủ dung lượng trống để ghi âm.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stem_controls_title">Controlli</string>
+    <string name="stem_press_once">Premi una volta</string>
+    <string name="stem_press_twice">Premi due volte</string>
+    <string name="stem_press_three">Premi tre volte</string>
+    <string name="stem_press_hold">Tieni premuto</string>
+    <string name="stem_action_play_pause">Play/Pausa</string>
+    <string name="stem_action_next">Traccia successiva</string>
+    <string name="stem_action_previous">Traccia precedente</string>
+    <string name="stem_action_cycle">Cambia modalità di ascolto</string>
+    <string name="stem_action_conversation">Attiva/disattiva Rilevamento conversazione</string>
+    <string name="stem_action_battery">Annuncia il livello della batteria</string>
+    <string name="stem_action_assistant">Assistente digitale</string>
+    <string name="stem_action_none">Nessuna azione</string>
+    <string name="stem_once_note">Risponde anche alle chiamate</string>
+    <string name="stem_assistant_note">Si apre solo se Xpods ha l\'autorizzazione \"Mostra sopra altre app\" o se \"Resta connesso in background\" è attivo nelle impostazioni.</string>
+    <string name="stem_cycle_title">Modalità di ascolto</string>
+    <string name="stem_cycle_note">Ogni pressione passa da una modalità attiva all\'altra. Almeno due restano attive.</string>
+    <string name="stem_call_note">Durante una chiamata, le pressioni servono come sempre per rispondere, disattivare il microfono e riagganciare.</string>
+    <string name="stem_reset">Ripristina impostazioni predefinite</string>
+</resources>

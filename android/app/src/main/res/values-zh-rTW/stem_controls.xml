@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stem_controls_title">按壓控制</string>
+    <string name="stem_press_once">按一下</string>
+    <string name="stem_press_twice">按兩下</string>
+    <string name="stem_press_three">按三下</string>
+    <string name="stem_press_hold">按住</string>
+    <string name="stem_action_play_pause">播放/暫停</string>
+    <string name="stem_action_next">下一首</string>
+    <string name="stem_action_previous">上一首</string>
+    <string name="stem_action_cycle">切換聆聽模式</string>
+    <string name="stem_action_conversation">開啟/關閉對話感知</string>
+    <string name="stem_action_battery">播報電量</string>
+    <string name="stem_action_assistant">數位助理</string>
+    <string name="stem_action_none">不執行任何動作</string>
+    <string name="stem_once_note">也可接聽來電</string>
+    <string name="stem_assistant_note">必須允許 Xpods 重疊顯示於其他應用程式上方，或在「設定」中開啟「在背景保持連線」，才能開啟。</string>
+    <string name="stem_cycle_title">聆聽模式</string>
+    <string name="stem_cycle_note">按壓時會在已開啟的模式之間切換。至少要保留兩種模式。</string>
+    <string name="stem_call_note">通話時，按壓操作仍照常用於接聽、靜音和掛斷。</string>
+    <string name="stem_reset">恢復預設值</string>
+</resources>

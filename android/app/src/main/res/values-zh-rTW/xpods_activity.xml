@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="head_tracking_compat_title">相容模式</string>
+    <string name="head_tracking_compat_description">傳送替代指令來開始和停止頭部追蹤。如果頭部追蹤無法啟動，請變更這項設定。</string>
+    <string name="activity_live">即時</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">時間長度 %1$s</string>
+    <string name="head_tracking_velocity">速度</string>
+    <string name="head_tracking_axis_horizontal">水平</string>
+    <string name="head_tracking_axis_vertical">垂直</string>
+    <string name="head_tracking_test_gestures">測試頭部手勢</string>
+    <string name="head_tracking_gesture_yes">偵測到「是」的手勢。</string>
+    <string name="head_tracking_gesture_no">偵測到「否」的手勢。</string>
+</resources>

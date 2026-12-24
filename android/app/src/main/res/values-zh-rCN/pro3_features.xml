@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pro3_heart_rate">心率</string>
+    <string name="pro3_not_in_play_build">此版本不提供</string>
+    <string name="pro3_demo_unavailable">演示模式下不可用。请连接 AirPods 以使用此功能。</string>
+    <string name="pro3_not_on_these_airpods">这副 AirPods 不支持此功能。</string>
+    <string name="pro3_recordings">录音</string>
+    <string name="pro3_find">查找 AirPods</string>
+    <string name="pro3_diagnostics">诊断</string>
+    <string name="pro3_diagnostics_description">AirPods 报告的信息以及这部手机支持的功能</string>
+    <string name="pro3_notifications">通知</string>
+    <string name="pro3_announce">播报通知</string>
+    <string name="pro3_announce_description">聆听所选应用的新通知，然后点头或摇头回应</string>
+    <string name="pro3_live_translation">实时翻译</string>
+    <string name="pro3_workout">锻炼</string>
+    <string name="pro3_unsupported_title">在 Android 上不可用</string>
+    <string name="pro3_unsupported_body">耳塞套贴合度测试、Apple“查找”网络和精确查找、设备间自动切换以及固件更新都需要 Apple 设备。</string>
+    <string name="pro3_hearing_check">听力自测</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="head_tracking_compat_title">Kompatibilitätsmodus</string>
+    <string name="head_tracking_compat_description">Sendet alternative Befehle zum Starten und Stoppen des Kopf-Trackings. Ändere dies, wenn das Kopf-Tracking nicht startet.</string>
+    <string name="activity_live">Live</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">Dauer %1$s</string>
+    <string name="head_tracking_velocity">Geschwindigkeit</string>
+    <string name="head_tracking_axis_horizontal">Horizontal</string>
+    <string name="head_tracking_axis_vertical">Vertikal</string>
+    <string name="head_tracking_test_gestures">Kopfgesten testen</string>
+    <string name="head_tracking_gesture_yes">„Ja“-Geste erkannt.</string>
+    <string name="head_tracking_gesture_no">„Nein“-Geste erkannt.</string>
+</resources>

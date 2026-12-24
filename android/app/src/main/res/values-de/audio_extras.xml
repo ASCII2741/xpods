@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eq_preset_bass">Mehr Bass</string>
+    <string name="eq_preset_vocal">Stimme</string>
+    <string name="eq_preset_treble">Mehr Höhen</string>
+    <string name="sleep_timer">Sleep-Timer</string>
+    <string name="sleep_timer_minutes">%1$d Min.</string>
+    <string name="sleep_timer_stops_in">Stoppt in %1$d Min.</string>
+    <string name="sleep_timer_cancel">Timer abbrechen</string>
+    <string name="sleep_timer_note">Pausiert die laufende Wiedergabe, wenn die Zeit abgelaufen ist.</string>
+    <string name="sleep_timer_notification">Pausiert die Wiedergabe, wenn die Zeit abgelaufen ist.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="companion_title">背景連線</string>
+    <string name="companion_toggle">在背景保持連線</string>
+    <string name="companion_description">讓 Android 在 AirPods 連線時啟動 Xpods（即使應用程式已關閉），並在重新命名後於 Bluetooth 設定中顯示新名稱。Android 會請你允許一次。</string>
+    <string name="companion_no_airpods">請先將 AirPods 連接至這支手機一次，再開啟這個選項。</string>
+    <string name="companion_waiting">正在等待 Android 確認…</string>
+    <string name="companion_failed">Android 找不到 AirPods。請將 AirPods 從充電盒取出並保持連線，然後再試一次。</string>
+    <string name="companion_other_airpods">已針對其他 AirPods 設定。若要用於這副 AirPods，請關閉這個選項再重新開啟。</string>
+</resources>

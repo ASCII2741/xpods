@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="troubleshooting_step_xposed">Vérifiez dans Xposed que Bluetooth fait partie du champ d\'application du module Xpods.</string>
+    <string name="troubleshooting_step_disconnect">Mettez vos AirPods dans le boîtier et fermez le couvercle pour qu\'ils se déconnectent.</string>
+    <string name="troubleshooting_step_preparing">Préparation de la collecte des journaux…</string>
+    <string name="troubleshooting_step_collecting">Ouvrez le boîtier et connectez vos AirPods. La collecte s\'arrête quelques secondes après leur connexion, ou appuyez sur « Arrêter ».</string>
+    <string name="troubleshooting_step_done">Journaux collectés. Enregistrez-les ou partagez-les.</string>
+    <string name="troubleshooting_open_xposed">Ouvrir les paramètres Xposed</string>
+    <string name="troubleshooting_continue">Continuer</string>
+    <string name="troubleshooting_preparing">Préparation…</string>
+    <string name="troubleshooting_collecting">Collecte des journaux…</string>
+    <string name="troubleshooting_stop">Arrêter</string>
+    <string name="troubleshooting_share">Partager</string>
+    <string name="troubleshooting_save">Enregistrer</string>
+    <string name="troubleshooting_done">Terminé</string>
+    <string name="troubleshooting_share_log">Partager le journal</string>
+    <string name="troubleshooting_log_content">Journal</string>
+    <string name="troubleshooting_log_saved">Journal enregistré</string>
+    <string name="troubleshooting_log_saved_named">Journal enregistré : %1$s</string>
+    <string name="troubleshooting_save_failed">Impossible d\'enregistrer le journal : %1$s</string>
+    <string name="troubleshooting_collect_failed">Impossible de collecter les journaux : %1$s</string>
+    <string name="troubleshooting_log_load_failed">Impossible d\'ouvrir le journal : %1$s</string>
+    <string name="troubleshooting_collection_stopped">Collecte des journaux arrêtée</string>
+    <string name="troubleshooting_delete">Supprimer</string>
+    <string name="troubleshooting_delete_all">Tout supprimer</string>
+    <string name="troubleshooting_delete_log_title">Supprimer ce journal ?</string>
+    <string name="troubleshooting_delete_all_title">Supprimer tous les journaux ?</string>
+    <string name="troubleshooting_delete_message">Cette action est irréversible.</string>
+    <string name="troubleshooting_log_deleted">Journal supprimé</string>
+    <string name="troubleshooting_delete_failed">Impossible de supprimer le journal</string>
+    <string name="troubleshooting_delete_all_failed">Impossible de supprimer les journaux</string>
+    <plurals name="troubleshooting_logs_deleted">
+        <item quantity="one">%d journal supprimé</item>
+        <item quantity="many">%d de journaux supprimés</item>
+        <item quantity="other">%d journaux supprimés</item>
+    </plurals>
+</resources>

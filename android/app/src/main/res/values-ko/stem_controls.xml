@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stem_controls_title">제어 항목</string>
+    <string name="stem_press_once">한 번 누르기</string>
+    <string name="stem_press_twice">두 번 누르기</string>
+    <string name="stem_press_three">세 번 누르기</string>
+    <string name="stem_press_hold">길게 누르기</string>
+    <string name="stem_action_play_pause">재생/일시 정지</string>
+    <string name="stem_action_next">다음 트랙</string>
+    <string name="stem_action_previous">이전 트랙</string>
+    <string name="stem_action_cycle">듣기 모드 변경</string>
+    <string name="stem_action_conversation">대화 인지 켜기/끄기</string>
+    <string name="stem_action_battery">배터리 잔량 읽어주기</string>
+    <string name="stem_action_assistant">디지털 어시스턴트</string>
+    <string name="stem_action_none">아무 동작 안 함</string>
+    <string name="stem_once_note">전화도 받을 수 있습니다</string>
+    <string name="stem_assistant_note">Xpods에 ‘다른 앱 위에 표시’ 권한이 있거나 설정에서 ‘백그라운드에서 연결 유지’가 켜져 있을 때만 열립니다.</string>
+    <string name="stem_cycle_title">듣기 모드</string>
+    <string name="stem_cycle_note">누를 때마다 켜져 있는 모드가 차례로 전환됩니다. 최소 두 개는 켜진 상태로 유지됩니다.</string>
+    <string name="stem_call_note">전화가 오거나 통화하는 동안에는 누르기 동작이 평소처럼 전화 받기, 음소거, 통화 종료로 작동합니다.</string>
+    <string name="stem_reset">기본값으로 초기화</string>
+</resources>

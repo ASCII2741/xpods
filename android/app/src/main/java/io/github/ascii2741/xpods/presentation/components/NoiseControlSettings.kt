@@ -79,6 +79,7 @@ private val ThumbShape = RoundedCornerShape(18.dp)
 @Composable
 fun NoiseControlSettings(
     showOffListeningMode: Boolean,
+    showAdaptive: Boolean,
     noiseControlModeValue: Int,
     onNoiseControlModeChanged: (Int) -> Unit
 ) {
@@ -86,7 +87,7 @@ fun NoiseControlSettings(
     val modes = buildList {
         if (showOffListeningMode) add(ModeOption(NoiseControlMode.OFF, R.string.off, XpodsIcons.ModeOff))
         add(ModeOption(NoiseControlMode.TRANSPARENCY, R.string.transparency, XpodsIcons.ModeTransparency))
-        add(ModeOption(NoiseControlMode.ADAPTIVE, R.string.adaptive, XpodsIcons.ModeAdaptive))
+        if (showAdaptive) add(ModeOption(NoiseControlMode.ADAPTIVE, R.string.adaptive, XpodsIcons.ModeAdaptive))
         add(ModeOption(NoiseControlMode.NOISE_CANCELLATION, R.string.noise_cancellation, XpodsIcons.ModeNoiseCancellation))
     }
     val selectedMode =
@@ -127,7 +128,7 @@ fun NoiseControlSettings(
 
         ModeGrid(
             modes = modes,
-            // -1 when Off is the current mode but hidden: no chip is selected then.
+            // -1 when the current mode is one that is not offered: no chip is selected then.
             selectedIndex = modes.indexOfFirst { it.mode == selectedMode },
             onSelect = { onNoiseControlModeChanged(it.ordinal + 1) }
         )
@@ -258,6 +259,7 @@ fun NoiseControlSettingsPreview() {
         ) {
             NoiseControlSettings(
                 showOffListeningMode = true,
+                showAdaptive = true,
                 noiseControlModeValue = 4,
                 onNoiseControlModeChanged = { }
             )

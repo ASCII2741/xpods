@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="head_tracking_compat_title">Modo de compatibilidad</string>
+    <string name="head_tracking_compat_description">Envía comandos alternativos para iniciar y detener el seguimiento de cabeza. Cambia esta opción si el seguimiento de cabeza no se inicia.</string>
+    <string name="activity_live">En vivo</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">Duración %1$s</string>
+    <string name="head_tracking_velocity">Velocidad</string>
+    <string name="head_tracking_axis_horizontal">Horizontal</string>
+    <string name="head_tracking_axis_vertical">Vertical</string>
+    <string name="head_tracking_test_gestures">Probar gestos de cabeza</string>
+    <string name="head_tracking_gesture_yes">Gesto de \"sí\" detectado.</string>
+    <string name="head_tracking_gesture_no">Gesto de \"no\" detectado.</string>
+</resources>

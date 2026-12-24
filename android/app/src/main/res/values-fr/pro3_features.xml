@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pro3_heart_rate">Fréquence cardiaque</string>
+    <string name="pro3_not_in_play_build">Non disponible dans cette version</string>
+    <string name="pro3_demo_unavailable">Non disponible en mode démo. Connectez vos AirPods pour utiliser cette fonctionnalité.</string>
+    <string name="pro3_not_on_these_airpods">Non disponible sur ces AirPods.</string>
+    <string name="pro3_recordings">Enregistrements</string>
+    <string name="pro3_find">Localiser les AirPods</string>
+    <string name="pro3_diagnostics">Diagnostic</string>
+    <string name="pro3_diagnostics_description">Ce que vos AirPods signalent et ce que ce téléphone prend en charge</string>
+    <string name="pro3_notifications">Notifications</string>
+    <string name="pro3_announce">Annoncer les notifications</string>
+    <string name="pro3_announce_description">Écoutez les nouvelles notifications des apps de votre choix, puis hochez ou secouez la tête pour répondre</string>
+    <string name="pro3_live_translation">Traduction en direct</string>
+    <string name="pro3_workout">Entraînement</string>
+    <string name="pro3_unsupported_title">Non disponible sur Android</string>
+    <string name="pro3_unsupported_body">Le test d\'ajustement des embouts, le réseau Localiser d\'Apple et la Localisation précise, le changement automatique d\'appareil et les mises à jour du firmware nécessitent un appareil Apple.</string>
+    <string name="pro3_hearing_check">Vérification auditive</string>
+</resources>

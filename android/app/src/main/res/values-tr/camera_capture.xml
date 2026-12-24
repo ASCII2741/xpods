@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permission">AirPods\'unuzla burada fotoğraf ve video çekmek için kamera erişimine izin verin. Xpods bunları galerinize kaydeder.</string>
+    <string name="capture_allow">Kamera erişimine izin ver</string>
+    <string name="capture_unavailable">Kamera kullanılamıyor</string>
+    <string name="capture_retry">Tekrar dene</string>
+    <string name="capture_photo_mode">Fotoğraf</string>
+    <string name="capture_video_mode">Video</string>
+    <string name="capture_flip">Kamerayı çevir</string>
+    <string name="capture_photo">Fotoğraf çek</string>
+    <string name="capture_record">Kaydı başlat</string>
+    <string name="capture_stop">Kaydı durdur</string>
+    <string name="capture_elapsed">%1$02d:%2$02d</string>
+    <string name="capture_audio">Ses kaydı</string>
+    <string name="capture_muted">Mikrofon erişimi reddedildi. Videolar sessiz olacak.</string>
+    <string name="capture_gesture_hint">Fotoğraf çekmek veya videoyu başlatıp durdurmak için iki AirPod\'dan herhangi birinin sapını kullanın. Seçilen hareket, kameradan çıktığınızda her zamanki işlevine döner.</string>
+    <string name="capture_saved">DCIM/Xpods klasörüne kaydedildi</string>
+    <string name="capture_failed">Çekim kaydedilemedi. Kamera erişimini ve boş alanı kontrol edin.</string>
+    <string name="capture_in_app_note">Uzaktan kumanda, uygulama içindeki bu kamerada çalışır. Video sesi için telefonda seçili olan mikrofon kullanılır.</string>
+    <string name="capture_not_connected">AirPods bağlı değil. Ekrandaki düğmeyi kullanın.</string>
+</resources>

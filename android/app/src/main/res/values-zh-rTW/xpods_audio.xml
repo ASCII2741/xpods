@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hearing_aid_enable_title">啟用助聽器</string>
+    <string name="hearing_aid_enable_message">啟用「助聽器」會停用「耳機調節」和「自訂通透模式」。</string>
+    <string name="hearing_aid_enable_confirm">啟用</string>
+    <string name="eq_recommended_description">你的 AirPods 使用內建的調音。選擇「自訂」即可調整低頻、中頻和高頻。</string>
+</resources>

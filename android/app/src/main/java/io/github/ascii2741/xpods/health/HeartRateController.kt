@@ -286,7 +286,7 @@ internal class HeartRateController(
         private const val ID_ALERT_LOW = 33
         private const val RETRY_DELAY_MS = 15_000L
 
-        // Read by MainActivity from wave 4 on; ignored before that.
+        // Read by MainActivity as a deep link.
         private const val EXTRA_OPEN_SCREEN = "io.github.ascii2741.xpods.OPEN_SCREEN"
         private const val SCREEN_HEART_RATE = "heart_rate"
     }

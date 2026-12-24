@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_type_title">Antrenman türü</string>
+    <string name="workout_type_walking">Yürüyüş</string>
+    <string name="workout_type_running">Koşu</string>
+    <string name="workout_type_biking">Bisiklet</string>
+    <string name="workout_type_strength">Kuvvet antrenmanı</string>
+    <string name="workout_type_other">Diğer antrenman</string>
+    <string name="workout_max_hr">Maksimum nabız</string>
+    <string name="workout_max_hr_description">Nabız bölgeleri %1$d bpm değerine göre belirlenir. Yaygın bir tahmin, 220 eksi yaşınızdır.</string>
+    <string name="workout_not_connected">Antrenman başlatmak için AirPods\'unuzu bağlayın.</string>
+    <string name="workout_ready">AirPods\'unuz antrenman boyunca, ekran kapalıyken de nabzınızı ölçer.</string>
+    <string name="workout_start">Antrenmanı başlat</string>
+    <string name="workout_health_connect_on">Bir antrenmanı bitirdiğinizde, nabzınızla birlikte Health Connect\'e kaydedilir.</string>
+    <string name="workout_health_connect_off">Antrenmanları Health Connect\'e kaydetmek için Nabız ekranında Health Connect\'e kaydet seçeneğini açın.</string>
+    <string name="workout_health_connect_permission">Antrenmanları Health Connect\'e kaydetmek için Xpods\'un egzersiz verisi yazmasına izin verin.</string>
+    <string name="workout_health_connect_play">Antrenmanları Health Connect\'e kaydetme bu sürümde kullanılamıyor.</string>
+    <string name="workout_paused">Duraklatıldı</string>
+    <string name="workout_paused_note">Duraklatıldı. Nabzınız gösterilmeye devam eder ancak bu antrenmana dahil edilmez.</string>
+    <string name="workout_reconnecting">AirPods\'un bağlantısı kesildi. Antrenman devam ediyor; AirPods yeniden bağlandığında nabız ölçümü de sürecek.</string>
+    <string name="workout_not_measuring">Nabız ölçülmüyor.</string>
+    <string name="workout_measure">Nabzı ölç</string>
+    <string name="workout_pause">Duraklat</string>
+    <string name="workout_resume">Devam et</string>
+    <string name="workout_end">Antrenmanı bitir</string>
+    <string name="workout_zone">Bölge %1$d</string>
+    <string name="workout_zone_below">Bölge 1\'in altında</string>
+    <string name="workout_zone_range">%1$d–%2$d bpm</string>
+    <string name="workout_zone_from">%1$d bpm ve üzeri</string>
+    <string name="workout_section_stats">Bu antrenman</string>
+    <string name="workout_section_zones">Nabız bölgelerinde geçen süre</string>
+    <string name="workout_zone_note">Bölgeler, %1$d bpm maksimum nabız değerine göre belirlenir.</string>
+    <string name="workout_leave_title">Antrenman ekranından çıkılsın mı?</string>
+    <string name="workout_leave_message">Antrenman sürer ve nabzınız ölçülmeye devam eder. Duraklatmak veya bitirmek için önce Nabız\'ı, ardından Antrenman başlat\'ı açın.</string>
+    <string name="workout_leave">Çık</string>
+    <string name="workout_stay">Kal</string>
+    <string name="workout_summary_title">Antrenman bitti</string>
+    <string name="workout_saving">Health Connect\'e kaydediliyor…</string>
+    <string name="workout_saved">Health Connect\'e kaydedildi.</string>
+    <string name="workout_not_saved">Antrenman Health Connect\'e kaydedilemedi.</string>
+    <string name="workout_health_connect_hint">Health Connect\'e kaydedilmedi. Antrenmanları kaydetmek için Nabız ekranında Health Connect\'e kaydet seçeneğini açın.</string>
+    <string name="workout_health_connect_permission_needed">Henüz kaydedilmedi. Bu antrenmanı kaydetmek için Xpods\'un Health Connect\'e egzersiz verisi yazmasına izin verin.</string>
+    <string name="workout_too_short">%1$d saniyeden kısa antrenmanlar Health Connect\'e kaydedilmez.</string>
+    <string name="workout_done">Bitti</string>
+</resources>

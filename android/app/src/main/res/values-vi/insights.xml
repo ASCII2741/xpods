@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="insights_title">Pin và mức sử dụng</string>
+    <string name="insights_time_left">Thời gian còn lại</string>
+    <string name="insights_about_left">Còn khoảng %1$s</string>
+    <string name="insights_per_charge">Mỗi lần sạc</string>
+    <string name="insights_about">Khoảng %1$s</string>
+    <string name="insights_needs_session">Hãy nghe bằng AirPods một lần để Xpods có thể ước tính thời gian còn lại.</string>
+    <string name="insights_today">Thời gian đeo hôm nay</string>
+    <string name="insights_chart_title">Thời gian đeo trong 7 ngày qua</string>
+    <string name="insights_chart_description">7 ngày qua: %1$s. Tổng cộng %2$s.</string>
+    <string name="insights_day_value">%1$s %2$s</string>
+    <string name="insights_modes_title">Chế độ nghe trong 7 ngày qua</string>
+    <string name="insights_mode_value">%1$s · %2$d%%</string>
+    <string name="insights_empty">Hãy đeo AirPods một lúc, mức sử dụng của bạn sẽ hiển thị ở đây.</string>
+    <string name="insights_note">Dữ liệu được đo trên điện thoại này khi AirPods đang kết nối và ở trong tai bạn. Việc đo luôn diễn ra; bạn có thể xóa dữ liệu bất cứ lúc nào. Xpods không ghi lại bất cứ điều gì về nội dung bạn nghe.</string>
+    <string name="insights_clear">Xóa lịch sử sử dụng</string>
+    <string name="insights_clear_message">Thao tác này sẽ xóa lịch sử sử dụng và thời lượng pin đã đo khỏi điện thoại này.</string>
+    <string name="insights_clear_confirm">Xóa</string>
+    <string name="insights_duration_h_min">%1$d giờ %2$d phút</string>
+    <string name="insights_duration_min">%1$d phút</string>
+</resources>

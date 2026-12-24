@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eq_preset_bass">저음 강조</string>
+    <string name="eq_preset_vocal">보컬</string>
+    <string name="eq_preset_treble">고음 강조</string>
+    <string name="sleep_timer">취침 타이머</string>
+    <string name="sleep_timer_minutes">%1$d분</string>
+    <string name="sleep_timer_stops_in">%1$d분 후 재생 중지</string>
+    <string name="sleep_timer_cancel">타이머 취소</string>
+    <string name="sleep_timer_note">시간이 되면 재생 중인 미디어를 일시 정지합니다.</string>
+    <string name="sleep_timer_notification">시간이 되면 재생을 일시 정지합니다.</string>
+</resources>

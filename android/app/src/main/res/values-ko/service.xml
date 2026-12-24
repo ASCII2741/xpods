@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_service_name">백그라운드 서비스</string>
+    <string name="channel_service_description">Xpods와 AirPods의 연결을 유지합니다. 이 알림은 숨길 수 있습니다.</string>
+    <string name="channel_status_name">AirPods 상태</string>
+    <string name="channel_status_description">AirPods가 연결되어 있는 동안 배터리와 듣기 모드를 표시합니다.</string>
+    <string name="service_running_title">Xpods 실행 중</string>
+    <string name="service_running_text">이 알림을 숨기려면 탭하세요.</string>
+    <string name="status_part">%1$s %2$d%%</string>
+    <string name="status_part_charging">%1$s %2$d%%, 충전 중</string>
+    <string name="status_public_title">AirPods 연결됨</string>
+    <string name="status_reconnect">다시 연결</string>
+    <string name="audio_hint_title">음량 조절이 일시 중지됨</string>
+    <string name="audio_hint_text">휴대전화를 다시 시작하면 Xpods를 한 번 열 때까지 Android에서 음량 조절을 일시 중지합니다. 열려면 탭하세요.</string>
+    <string name="toast_connect_failed">AirPods에 연결하지 못했습니다.</string>
+    <string name="toast_call_answered">전화를 받았습니다</string>
+    <string name="toast_call_answer_failed">전화를 받지 못했습니다.</string>
+    <string name="toast_call_declined">전화를 거절했습니다</string>
+    <string name="toast_call_decline_failed">전화를 거절하지 못했습니다.</string>
+    <string name="other_device">다른 기기</string>
+    <string name="widget_battery_part">%1$s: %2$d%%</string>
+    <string name="widget_phone">휴대전화</string>
+</resources>

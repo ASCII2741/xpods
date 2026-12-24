@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_policy_title">Gizlilik politikası</string>
+    <string name="head_tracking_start">Kafa takibini başlat</string>
+    <string name="head_tracking_stop">Kafa takibini duraklat</string>
+    <string name="tab_home">Ana sayfa</string>
+</resources>

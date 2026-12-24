@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="health_rationale_title">Xpods가 Health Connect를 사용하는 방법</string>
+    <string name="health_rationale_body">Xpods는 심박수 화면에서 ‘Health Connect에 저장’을 켠 후에만 Health Connect에 데이터를 기록합니다.\n\n기록되는 내용: AirPods로 측정한 심박수(측정 1분당 기록 1개로 저장)와 Xpods에서 기록한 운동(시작 시간, 종료 시간, 유형). 각 기록에는 측정 기기로 사용자의 AirPods 모델이 표시됩니다.\n\nXpods는 쓰기 권한만 요청합니다. Health Connect에서 어떤 데이터도 읽지 않으며, Xpods 자체는 아무것도 업로드하지 않습니다. 다른 어떤 앱이 이 데이터를 읽을 수 있는지는 Health Connect에서 직접 결정할 수 있습니다.\n\n중지하려면 ‘Health Connect에 저장’을 끄거나 Health Connect에서 Xpods의 권한을 삭제하세요. 이미 기록된 데이터는 Health Connect에서 삭제할 때까지 그대로 남아 있습니다.\n\nXpods의 심박수 측정값은 피트니스 전용이며 의료용 측정값이 아닙니다.</string>
+    <string name="health_connect_toggle">Health Connect에 저장</string>
+    <string name="health_connect_unavailable">이 기기에서는 Health Connect를 사용할 수 없습니다. Android 14 이상이 필요합니다.</string>
+    <string name="health_connect_grant">Health Connect에서 액세스 허용</string>
+</resources>

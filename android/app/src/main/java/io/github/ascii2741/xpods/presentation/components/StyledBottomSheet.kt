@@ -52,7 +52,8 @@ fun StyledBottomSheet(
     // border there would not move with the sheet. The drag handle and scrim mark the edge instead.
     ModalBottomSheet(
         onDismissRequest = onDismiss,
-        sheetState = rememberModalBottomSheetState(),
+        // Half open would hide the last rows of a long list.
+        sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
         shape = XpodsShapes.sheet,
         containerColor = colors.surface,
         contentColor = colors.text,

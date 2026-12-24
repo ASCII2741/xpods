@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_anc_label">Modo de Escuta</string>
+    <string name="tile_conversation_awareness">Consciência Conversacional</string>
+    <string name="tile_camera">Controle Remoto da Câmera</string>
+    <string name="tile_mode_off">Desligado</string>
+    <string name="tile_mode_transparency">Transparência</string>
+    <string name="tile_mode_adaptive">Adaptativo</string>
+    <string name="tile_mode_noise_cancellation">Cancelamento de Ruído</string>
+    <string name="tile_disconnected">Desconectado</string>
+    <string name="tile_not_supported">Não compatível</string>
+    <string name="shortcut_camera_short">Câmera</string>
+    <string name="shortcut_camera_long">Controle Remoto da Câmera</string>
+    <string name="shortcut_heart_rate_short">Batimentos</string>
+    <string name="shortcut_heart_rate_long">Medir frequência cardíaca</string>
+    <string name="shortcut_find_short">Buscar</string>
+    <string name="shortcut_find_long">Buscar AirPods</string>
+</resources>

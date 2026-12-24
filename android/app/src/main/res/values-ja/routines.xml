@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="routines_title">ルーティン</string>
+    <string name="routine_when_call">通話中</string>
+    <string name="routine_when_one_out">片方を外したとき</string>
+    <string name="routine_when_in_ear">耳に装着したとき</string>
+    <string name="routine_mode_off">リスニングモードをオフ</string>
+    <string name="routine_ca_on">会話感知をオン</string>
+    <string name="routine_ca_off">会話感知をオフ</string>
+    <string name="routine_both">%1$s、%2$s</string>
+    <string name="routine_then_back">%1$s、終了後に元に戻す</string>
+    <string name="routine_no_change">変更しない</string>
+    <string name="routine_change_back">終了後に元に戻す</string>
+    <string name="routine_not_available">このAirPodsでは利用できません</string>
+    <string name="routines_note">ルーティンは、AirPodsが接続され、耳に装着されている間に実行されます。他のアプリでの通話も対象です。自分で設定を変更した場合は、次に同じ条件が満たされるまで、その設定が維持されます。</string>
+    <string name="routines_unsupported">このAirPodsには、ルーティンで変更できる設定がありません。</string>
+    <string name="routines_tile_on">%1$d件オン</string>
+</resources>

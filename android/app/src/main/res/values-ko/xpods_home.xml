@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_connected">연결됨</string>
+    <string name="home_battery_level">%1$s, %2$d퍼센트</string>
+    <string name="home_battery_level_charging">%1$s, %2$d퍼센트, 충전 중</string>
+    <string name="home_battery_unknown">%1$s, 알 수 없음</string>
+    <string name="home_disconnect_audio_hint">Xpods 연결이 해제되었습니다. 오디오 연결도 해제하려면 Android의 Bluetooth 설정을 사용하세요.</string>
+    <string name="empty_airpods_tab">설정을 변경하려면 AirPods를 연결하세요.</string>
+    <string name="home_bluetooth_off">블루투스가 꺼져 있습니다.</string>
+    <string name="home_turn_on_bluetooth">블루투스 켜기</string>
+    <string name="home_permission_missing">AirPods를 찾으려면 Xpods에 ‘근처 기기’ 권한이 필요합니다.</string>
+    <string name="home_open_app_settings">앱 설정 열기</string>
+    <string name="home_connecting">AirPods에 연결 중…</string>
+</resources>

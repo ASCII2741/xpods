@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_home">首頁</string>
+    <string name="privacy_policy_title">隱私權政策</string>
+    <string name="head_tracking_start">開始頭部追蹤</string>
+    <string name="head_tracking_stop">暫停頭部追蹤</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="root_features">Root-Funktionen</string>
+    <string name="settings_email_support">Support per E-Mail</string>
+    <string name="settings_report_bug">Fehler melden</string>
+    <string name="settings_close">Schließen</string>
+    <string name="settings_send">Senden</string>
+    <string name="settings_appearance">Darstellung</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Hell</string>
+    <string name="settings_theme_dark">Dunkel</string>
+</resources>

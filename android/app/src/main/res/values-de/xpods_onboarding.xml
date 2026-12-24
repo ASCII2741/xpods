@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome">Willkommen bei Xpods</string>
+    <string name="onboarding_continue">Weiter</string>
+    <string name="onboarding_step">Schritt %1$d von %2$d</string>
+    <string name="onboarding_this_phone">Dieses Telefon: %1$s %2$s, Android %3$s</string>
+    <string name="onboarding_permissions_required">Erforderlich</string>
+    <string name="onboarding_permissions_optional">Optional</string>
+    <string name="onboarding_permission_bluetooth">Bluetooth</string>
+    <string name="onboarding_permission_bluetooth_description">Mit deinen AirPods kommunizieren</string>
+    <string name="onboarding_permission_notifications">Benachrichtigungen</string>
+    <string name="onboarding_permission_notifications_description">Akkustand anzeigen</string>
+    <string name="onboarding_permission_phone">Telefon</string>
+    <string name="onboarding_permission_phone_description">Anrufe mit Kopfgesten annehmen</string>
+    <string name="onboarding_permission_overlay">Über anderen Apps einblenden</string>
+    <string name="onboarding_permission_overlay_description">Pop-ups anzeigen, wenn AirPods in der Nähe sind oder der Ton zu ihnen wechselt</string>
+    <string name="onboarding_permission_granted">Erteilt</string>
+    <string name="onboarding_grant_all">Alle erteilen</string>
+    <string name="release_notes_done">Fertig</string>
+</resources>

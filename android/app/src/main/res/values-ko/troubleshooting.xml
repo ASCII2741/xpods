@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="troubleshooting_step_xposed">Xposed에서 Xpods 모듈의 적용 범위에 Bluetooth가 포함되어 있는지 확인하세요.</string>
+    <string name="troubleshooting_step_disconnect">AirPods를 케이스에 넣고 덮개를 닫아 연결을 해제하세요.</string>
+    <string name="troubleshooting_step_preparing">로그 수집 준비 중…</string>
+    <string name="troubleshooting_step_collecting">케이스를 열고 AirPods를 연결하세요. 연결되고 몇 초 후에 수집이 중지됩니다. ‘중지’를 탭해 직접 중지할 수도 있습니다.</string>
+    <string name="troubleshooting_step_done">로그가 수집되었습니다. 저장하거나 공유하세요.</string>
+    <string name="troubleshooting_open_xposed">Xposed 설정 열기</string>
+    <string name="troubleshooting_continue">계속</string>
+    <string name="troubleshooting_preparing">준비 중…</string>
+    <string name="troubleshooting_collecting">로그 수집 중…</string>
+    <string name="troubleshooting_stop">중지</string>
+    <string name="troubleshooting_share">공유</string>
+    <string name="troubleshooting_save">저장</string>
+    <string name="troubleshooting_done">완료</string>
+    <string name="troubleshooting_share_log">로그 공유</string>
+    <string name="troubleshooting_log_content">로그</string>
+    <string name="troubleshooting_log_saved">로그 저장됨</string>
+    <string name="troubleshooting_log_saved_named">로그 저장됨: %1$s</string>
+    <string name="troubleshooting_save_failed">로그를 저장하지 못했습니다: %1$s</string>
+    <string name="troubleshooting_collect_failed">로그를 수집하지 못했습니다: %1$s</string>
+    <string name="troubleshooting_log_load_failed">로그를 열지 못했습니다: %1$s</string>
+    <string name="troubleshooting_collection_stopped">로그 수집 중지됨</string>
+    <string name="troubleshooting_delete">삭제</string>
+    <string name="troubleshooting_delete_all">모두 삭제</string>
+    <string name="troubleshooting_delete_log_title">이 로그를 삭제하시겠습니까?</string>
+    <string name="troubleshooting_delete_all_title">모든 로그를 삭제하시겠습니까?</string>
+    <string name="troubleshooting_delete_message">이 작업은 되돌릴 수 없습니다.</string>
+    <string name="troubleshooting_log_deleted">로그 삭제됨</string>
+    <string name="troubleshooting_delete_failed">로그를 삭제하지 못했습니다</string>
+    <string name="troubleshooting_delete_all_failed">로그를 삭제하지 못했습니다</string>
+    <plurals name="troubleshooting_logs_deleted">
+        <item quantity="other">로그 %d개를 삭제했습니다</item>
+    </plurals>
+</resources>

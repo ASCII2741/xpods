@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="heart_rate">Nabız</string>
+    <string name="heart_rate_live">Canlı BPM · Deneysel</string>
+    <string name="heart_rate_start">Ölçümü başlat</string>
+    <string name="heart_rate_stop">Ölçümü durdur</string>
+    <string name="heart_rate_intro">AirPods\'un birini veya her ikisini takın. Ölçümler bu pencerede kalır ve pencereyi kapattığınızda silinir. Yalnızca fitness amaçlıdır.</string>
+    <string name="heart_rate_waiting">Güvenilir bir ölçüm bekleniyor… AirPods\'unuzun kulağınıza iyi oturduğunu kontrol edin.</string>
+    <string name="heart_rate_measuring">Bu pencere görünür olduğu sürece ölçülüyor. Yalnızca fitness amaçlıdır.</string>
+    <string name="heart_rate_unavailable">Sinyal yok. AirPods\'un kulağınıza iyi oturduğunu ve Bluetooth bağlantısını kontrol edip tekrar deneyin. Bazı donanım yazılımı sürümleri desteklenmiyor olabilir.</string>
+    <string name="heart_rate_bpm">%1$d bpm</string>
+    <string name="heart_rate_summary">En düşük %1$d · Ortalama %2$d · En yüksek %3$d bpm</string>
+    <string name="heart_rate_put_in_ear">Nabzınızı ölçmek için en az bir AirPod\'u kulağınıza takın.</string>
+    <string name="heart_rate_sensor_off">Bu AirPods\'ta nabız ölçümü kapalı.</string>
+    <string name="heart_rate_enable_sensor">Aç</string>
+    <string name="heart_rate_starting">Sensör başlatılıyor…</string>
+    <string name="heart_rate_retry">Tekrar dene</string>
+</resources>

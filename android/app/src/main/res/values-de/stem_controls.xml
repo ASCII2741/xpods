@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stem_controls_title">Steuerung</string>
+    <string name="stem_press_once">Einmal drücken</string>
+    <string name="stem_press_twice">Zweimal drücken</string>
+    <string name="stem_press_three">Dreimal drücken</string>
+    <string name="stem_press_hold">Drücken und halten</string>
+    <string name="stem_action_play_pause">Wiedergabe/Pause</string>
+    <string name="stem_action_next">Nächster Titel</string>
+    <string name="stem_action_previous">Vorheriger Titel</string>
+    <string name="stem_action_cycle">Hörmodus wechseln</string>
+    <string name="stem_action_conversation">Konversationserkennung an/aus</string>
+    <string name="stem_action_battery">Akkustand ansagen</string>
+    <string name="stem_action_assistant">Digitaler Assistent</string>
+    <string name="stem_action_none">Nichts tun</string>
+    <string name="stem_once_note">Nimmt auch Anrufe an</string>
+    <string name="stem_assistant_note">Öffnet sich nur, wenn Xpods über anderen Apps eingeblendet werden darf oder „Im Hintergrund verbunden bleiben“ in den Einstellungen an ist.</string>
+    <string name="stem_cycle_title">Hörmodi</string>
+    <string name="stem_cycle_note">Durch Drücken wechselst du zwischen den eingeschalteten Modi. Mindestens zwei bleiben eingeschaltet.</string>
+    <string name="stem_call_note">Während eines Anrufs kannst du durch Drücken wie gewohnt annehmen, stummschalten und auflegen.</string>
+    <string name="stem_reset">Auf Standard zurücksetzen</string>
+</resources>

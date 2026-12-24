@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="health_rationale_title">Xpods 如何使用 Health Connect</string>
+    <string name="health_rationale_body">只有當你在「心率」畫面開啟「儲存到 Health Connect」後，Xpods 才會將資料寫入 Health Connect。\n\n寫入的內容：由你的 AirPods 測得的心率，每測量一分鐘儲存為一筆記錄；以及你在 Xpods 中記錄的運動，包括開始時間、結束時間和類型。每筆記錄都會將你的 AirPods 型號標示為來源裝置。\n\nXpods 只會要求寫入權限，不會從 Health Connect 讀取任何資料，Xpods 本身也不會上傳任何內容。其他哪些應用程式可以讀取這些資料，由你在 Health Connect 中決定。\n\n如要停止，請關閉「儲存到 Health Connect」，或在 Health Connect 中移除 Xpods 的權限。已寫入的資料會保留在 Health Connect 中，直到你在該處刪除為止。\n\nXpods 的心率讀數僅供健身用途，並非醫療測量結果。</string>
+    <string name="health_connect_toggle">儲存到 Health Connect</string>
+    <string name="health_connect_unavailable">這部裝置無法使用 Health Connect。需要 Android 14 以上版本。</string>
+    <string name="health_connect_grant">在 Health Connect 中允許存取</string>
+</resources>

@@ -16,7 +16,6 @@
     <string name="adaptive">適応型</string>
     <string name="noise_cancellation">ノイズキャンセリング</string>
     <string name="press_and_hold_airpods">AirPodsを長押し</string>
-    <string name="press_and_hold_listening_mode_description">ステム（軸部分）を長押しして、選択したリスニングモードを切り替えます。</string>
     <string name="head_gestures">頭のジェスチャ</string>
     <string name="left">左</string>
     <string name="right">右</string>
@@ -26,7 +25,7 @@
     <string name="personalized_volume_description">周囲の環境に応じてメディアの音量を調整します。</string>
     <string name="noise_cancellation_single_airpod">AirPodsを1つだけ装着時にノイズキャンセリング</string>
     <string name="noise_cancellation_single_airpod_description">片方のAirPodだけを耳に装着しているときでも、ノイズキャンセリングモードにできるようにします。</string>
-    <string name="volume_control">音量調整</string>
+    <string name="volume_control">音量コントロール</string>
     <string name="volume_control_description">AirPods Proのステム（軸部分）にあるセンサーを上下にスワイプして音量を調整します。</string>
     <string name="airpods_not_connected">AirPodsが接続されていません</string>
     <string name="airpods_not_connected_description">設定にアクセスするにはAirPodsを接続してください。</string>
@@ -69,7 +68,7 @@
     <string name="call_controls">通話コントロール</string>
     <string name="automatically_connect">このデバイスに自動的に接続</string>
     <string name="automatically_connect_description">有効にすると、AirPodsはこのデバイスに自動的に接続しようとします。無効の場合、最後に接続していたのがこのデバイスのときのみ自動接続します。</string>
-    <string name="sleep_detection">入眠時にメディアを一時停止</string>
+    <string name="sleep_detection">眠りについたらメディアを一時停止</string>
     <string name="off_listening_mode">“オフ”のリスニングモード</string>
     <string name="off_listening_mode_description">オンにすると、AirPodsのリスニングモードに「オフ」の選択肢が追加されます。リスニングモードが「オフ」に設定されている場合、大きな音のレベルは低減されません。</string>
     <string name="microphone_mode">マイクモード</string>
@@ -87,7 +86,7 @@
     <string name="swipe_amplification_description">外部音取り込みモードでメディアを再生していないときに、AirPods Proのタッチコントロールを上下にスワイプして環境音の増幅レベルを上げ下げできます。</string>
     <string name="transparency_mode">外部音取り込みモード</string>
     <string name="customize_transparency_mode">外部音取り込みモードをカスタマイズ</string>
-    <string name="press_speed">押す速度</string>
+    <string name="press_speed">押すときの間隔</string>
     <string name="press_speed_description">AirPodsを2回または3回押すときに必要な速度を調整します。</string>
     <string name="press_and_hold_duration">長押しの間隔</string>
     <string name="press_and_hold_duration_description">AirPodsを長押しするときに必要な時間を調整します。</string>
@@ -107,10 +106,10 @@
     <string name="amplification">増幅</string>
     <string name="balance">バランス</string>
     <string name="tone">トーン</string>
-    <string name="ambient_noise_reduction">環境ノイズ除去</string>
+    <string name="ambient_noise_reduction">環境雑音除去</string>
     <string name="conversation_boost">会話を強調</string>
     <string name="conversation_boost_description">「会話を強調」は、目の前で話している人の声にAirPods Proを集中させ、対面での会話を聞き取りやすくします。</string>
-    <string name="hearing_aid_description">AirPodsはヒアリングチェックの結果を使用して、周囲の声や音の明瞭度を向上させる調整を行うことができます。\n\nヒアリング補助は、軽度から中程度の難聴が認められる方を対象としています。</string>
+    <string name="hearing_aid_description">AirPodsはヒアリングチェックの結果を使用して、周囲の声や音の明瞭度を向上させる調整を行うことができます。\n\nヒアリング補助は、軽度から中程度の難聴が認められる方のみを対象としています。</string>
     <string name="widget">ウィジェット</string>
     <string name="show_phone_battery_in_widget">ウィジェットにスマートフォンのバッテリーを表示</string>
     <string name="show_phone_battery_in_widget_description">AirPodsのバッテリーと並べて、スマートフォンのバッテリー残量をウィジェットに表示します</string>
@@ -123,10 +122,9 @@
     <string name="disconnect_when_not_wearing">未装着時にAirPodsを切断</string>
     <string name="disconnect_when_not_wearing_description">アプリからの操作は引き続き可能で、オーディオ接続のみを切断します。</string>
     <string name="act_as_an_apple_device">Appleデバイスとして振る舞う</string>
-    <string name="act_as_an_apple_device_description">マルチデバイス接続や、外部音取り込みモードのカスタマイズ（増幅、トーン、環境ノイズ除去、会話を強調、イコライザ）などのアクセシビリティ機能を有効にします。</string>
+    <string name="act_as_an_apple_device_description">マルチデバイス接続や、外部音取り込みモードのカスタマイズ（増幅、トーン、環境雑音除去、会話を強調、イコライザ）などのアクセシビリティ機能を有効にします。</string>
     <string name="reset">リセット</string>
     <string name="found_offset_restart_bluetooth">Bluetoothプロセスを再起動してください</string>
-    <string name="digital_assistant">デジタルアシスタント</string>
     <string name="on">オン</string>
     <string name="camera_remote">カメラリモート</string>
     <string name="camera_control">カメラコントロール</string>
@@ -167,7 +165,7 @@
     <string name="app_enabled_in_xposed">Xposedでアプリが有効</string>
     <string name="subject">件名</string>
     <string name="describe_your_issue">問題の詳細を入力してください</string>
-    <string name="optimized_charging">最適化された充電上限</string>
+    <string name="optimized_charging">充電上限の最適化</string>
     <string name="optimized_charging_description">AirPodsが毎日の使用状況を学習し、最適化された上限まで充電するタイミングと、フル充電を許可するタイミングを判断します。この上限は日々の使用状況に適応し、長期的にバッテリーの寿命を延ばします。\n非対応のAirPodsや古いファームウェアバージョンのAirPodsでは、この設定が反映されない場合があります。</string>
     <string name="custom">カスタム</string>
     <string name="recommended">推奨</string>
@@ -194,4 +192,5 @@
     <string name="about_donate_description">Xpodsは無料です。チップが開発を支えます。</string>
     <string name="about_license">ライセンス</string>
     <string name="about_license_description">GPL-3.0-or-later。無保証のフリーソフトウェアです。%1$s</string>
+    <string name="app_description">AirPods Pro 3のすべての機能を、Androidで。</string>
 </resources>

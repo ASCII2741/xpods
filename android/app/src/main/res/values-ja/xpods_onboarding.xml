@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome">Xpodsへようこそ</string>
+    <string name="onboarding_continue">続行</string>
+    <string name="onboarding_step">%2$dステップ中%1$dステップ目</string>
+    <string name="onboarding_this_phone">このスマートフォン: %1$s %2$s、Android %3$s</string>
+    <string name="onboarding_permissions_required">必須</string>
+    <string name="onboarding_permissions_optional">任意</string>
+    <string name="onboarding_permission_bluetooth">Bluetooth</string>
+    <string name="onboarding_permission_bluetooth_description">AirPodsと通信します</string>
+    <string name="onboarding_permission_notifications">通知</string>
+    <string name="onboarding_permission_notifications_description">バッテリーの状態を表示します</string>
+    <string name="onboarding_permission_phone">電話</string>
+    <string name="onboarding_permission_phone_description">頭のジェスチャで電話に出られるようにします</string>
+    <string name="onboarding_permission_overlay">他のアプリの上に重ねて表示</string>
+    <string name="onboarding_permission_overlay_description">AirPodsが近くにあるときや、オーディオがAirPodsに切り替わったときにポップアップを表示します</string>
+    <string name="onboarding_permission_granted">許可済み</string>
+    <string name="onboarding_grant_all">すべて許可</string>
+    <string name="release_notes_done">完了</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="insights_title">Akku und Nutzung</string>
+    <string name="insights_time_left">Restlaufzeit</string>
+    <string name="insights_about_left">Noch etwa %1$s</string>
+    <string name="insights_per_charge">Pro Ladung</string>
+    <string name="insights_about">Etwa %1$s</string>
+    <string name="insights_needs_session">Nutze deine AirPods einmal eine Weile, damit Xpods die Restlaufzeit schätzen kann.</string>
+    <string name="insights_today">Tragezeit heute</string>
+    <string name="insights_chart_title">Tragezeit, letzte 7 Tage</string>
+    <string name="insights_chart_description">Letzte 7 Tage: %1$s; insgesamt %2$s</string>
+    <string name="insights_day_value">%1$s %2$s</string>
+    <string name="insights_modes_title">Hörmodi, letzte 7 Tage</string>
+    <string name="insights_mode_value">%1$s · %2$d %%</string>
+    <string name="insights_empty">Trage deine AirPods eine Weile, dann erscheint hier deine Nutzung.</string>
+    <string name="insights_note">Wird auf diesem Telefon gemessen, während deine AirPods verbunden sind und in deinen Ohren stecken. Die Messung läuft immer; du kannst die Daten jederzeit löschen. Es wird nichts darüber aufgezeichnet, was du hörst.</string>
+    <string name="insights_clear">Nutzungsverlauf löschen</string>
+    <string name="insights_clear_message">Damit werden der Nutzungsverlauf und die gemessene Akkulaufzeit von diesem Telefon entfernt.</string>
+    <string name="insights_clear_confirm">Löschen</string>
+    <string name="insights_duration_h_min">%1$d Std. %2$d Min.</string>
+    <string name="insights_duration_min">%1$d Min.</string>
+</resources>

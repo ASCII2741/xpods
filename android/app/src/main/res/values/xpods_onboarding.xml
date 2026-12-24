@@ -26,6 +26,4 @@
     <string name="onboarding_grant_all">Grant all</string>
 
     <string name="release_notes_done">Done</string>
-    <string name="update_new_design_title">A new look</string>
-    <string name="update_new_design_description">Xpods has its own design now; dynamic color and the Material 3 Expressive option are gone.</string>
 </resources>

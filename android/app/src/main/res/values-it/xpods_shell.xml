@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy_policy_title">Informativa sulla privacy</string>
+    <string name="head_tracking_start">Avvia il tracciamento della testa</string>
+    <string name="head_tracking_stop">Sospendi il tracciamento della testa</string>
+    <string name="tab_home">Home</string>
+</resources>

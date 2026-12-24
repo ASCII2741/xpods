@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="insights_title">バッテリーと使用状況</string>
+    <string name="insights_time_left">残り時間</string>
+    <string name="insights_about_left">残り約%1$s</string>
+    <string name="insights_per_charge">1回の充電あたり</string>
+    <string name="insights_about">約%1$s</string>
+    <string name="insights_needs_session">Xpodsが残り時間を推定するには、一度AirPodsで音楽などを聴く必要があります。</string>
+    <string name="insights_today">今日の装着時間</string>
+    <string name="insights_chart_title">過去7日間の装着時間</string>
+    <string name="insights_chart_description">過去7日間: %1$s。合計%2$s。</string>
+    <string name="insights_day_value">%1$s %2$s</string>
+    <string name="insights_modes_title">過去7日間のリスニングモード</string>
+    <string name="insights_mode_value">%1$s · %2$d%%</string>
+    <string name="insights_empty">AirPodsをしばらく装着すると、ここに使用状況が表示されます。</string>
+    <string name="insights_note">AirPodsが接続され、耳に装着されている間、このスマートフォンで測定されます。測定は常に行われますが、データはいつでも消去できます。何を聴いているかについては一切記録されません。</string>
+    <string name="insights_clear">使用履歴を消去</string>
+    <string name="insights_clear_message">使用履歴と、測定されたバッテリー駆動時間が、このスマートフォンから削除されます。</string>
+    <string name="insights_clear_confirm">消去</string>
+    <string name="insights_duration_h_min">%1$d時間%2$d分</string>
+    <string name="insights_duration_min">%1$d分</string>
+</resources>

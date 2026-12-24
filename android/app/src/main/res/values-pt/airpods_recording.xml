@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="airpods_recorder">Gravador dos AirPods</string>
+    <string name="airpods_recorder_experimental">Experimental</string>
+    <string name="airpods_recorder_intro">Grave com o microfone dos seus AirPods enquanto ouve música. Mantenha esta janela aberta. A gravação é interrompida quando você sai do aplicativo. Salve o arquivo WAV antes de fechar a janela.</string>
+    <string name="airpods_recorder_permission">Permitir microfone</string>
+    <string name="airpods_recorder_start">Gravar</string>
+    <string name="airpods_recorder_stop">Parar</string>
+    <string name="airpods_recorder_discard">Descartar</string>
+    <string name="airpods_recorder_save">Salvar WAV</string>
+    <string name="airpods_recorder_waiting">Aguardando áudio dos seus AirPods…</string>
+    <string name="airpods_recorder_active">Gravando · %1$02d:%2$02d</string>
+    <string name="airpods_recorder_ready">Gravação encerrada. Salve seu clipe de %1$d s ou descarte-o.</string>
+    <string name="airpods_recorder_saving">Salvando sua gravação…</string>
+    <string name="airpods_recorder_permission_error">Permita o acesso ao microfone nas configurações do Android, reative o microfone e encerre qualquer chamada em andamento antes de gravar.</string>
+    <string name="airpods_recorder_no_audio">Nenhum áudio recebido. Verifique se seus AirPods estão conectados e nos seus ouvidos e tente novamente.</string>
+    <string name="airpods_recorder_failed">A gravação falhou. Verifique a conexão, o armazenamento disponível e se o seu telefone é compatível com AAC-ELD.</string>
+    <string name="airpods_recorder_save_error">Não foi possível salvar este arquivo. Escolha outro local ou tente novamente.</string>
+    <string name="airpods_recorder_ended_early">A gravação terminou antes do previsto. O áudio captado até então foi mantido.</string>
+    <string name="airpods_recorder_no_space">Não há armazenamento livre suficiente para gravar.</string>
+</resources>

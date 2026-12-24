@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spatial_audio">공간 음향</string>
+    <string name="spatial_on">멀티채널 미디어에서 켜짐</string>
+    <string name="spatial_on_stereo">스테레오 및 멀티채널 미디어에서 켜짐</string>
+    <string name="spatial_on_other">켬</string>
+    <string name="spatial_off">끔</string>
+    <string name="spatial_unavailable">현재 오디오 출력에서는 사용할 수 없음</string>
+    <string name="spatial_unsupported">이 휴대전화에서 지원되지 않음</string>
+    <string name="spatial_unknown">Android가 상태를 보고하지 않음</string>
+    <string name="spatial_head_tracking_note">Android에서 머리 추적 공간 음향을 사용하려면 루트 권한이 필요합니다.</string>
+    <string name="spatial_head_tracker_available">Android에서 현재 오디오 출력에 머리 추적 센서가 있다고 보고합니다.</string>
+    <string name="posture_title">자세</string>
+    <string name="posture_neck_angle">목 각도</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">목 각도를 보려면 머리 추적을 시작하세요.</string>
+    <string name="posture_calibrate_hint">똑바로 앉아 정면을 바라보고 ‘바른 자세로 보정’을 탭하세요.</string>
+    <string name="posture_waiting">머리 추적 데이터를 기다리는 중입니다. 계속 정면을 바라보세요.</string>
+    <string name="posture_no_data">머리 추적 데이터가 없습니다. AirPods가 귀에 착용되어 있는지 확인하세요.</string>
+    <string name="posture_calibrate">바른 자세로 보정</string>
+    <string name="posture_slouch_warning">고개가 %1$d° 넘게 아래로 기울어진 상태가 %2$d초 동안 이어졌습니다. 똑바로 앉아 고개를 드세요.</string>
+    <string name="posture_note">양수는 보정한 자세보다 고개가 아래로 기울어져 있다는 뜻입니다. 이 화면이 열려 있는 동안에만 측정하며, 백그라운드에서는 아무것도 추적하지 않습니다.</string>
+</resources>

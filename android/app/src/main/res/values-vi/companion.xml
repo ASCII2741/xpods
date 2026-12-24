@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="companion_title">Kết nối trong nền</string>
+    <string name="companion_toggle">Duy trì kết nối trong nền</string>
+    <string name="companion_description">Cho phép Android khởi động Xpods khi AirPods của bạn kết nối, ngay cả sau khi ứng dụng đã đóng, và hiển thị tên mới trong phần cài đặt Bluetooth sau khi đổi tên. Android sẽ yêu cầu bạn cho phép một lần.</string>
+    <string name="companion_no_airpods">Hãy kết nối AirPods với điện thoại này một lần, sau đó bật tùy chọn này.</string>
+    <string name="companion_waiting">Đang chờ Android xác nhận…</string>
+    <string name="companion_failed">Android không tìm thấy AirPods. Hãy để AirPods ở ngoài hộp sạc và giữ kết nối, sau đó thử lại.</string>
+    <string name="companion_other_airpods">Đã thiết lập cho AirPods khác. Để dùng với AirPods này, hãy tắt rồi bật lại.</string>
+</resources>

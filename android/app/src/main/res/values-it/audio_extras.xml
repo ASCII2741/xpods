@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eq_preset_bass">Bassi potenziati</string>
+    <string name="eq_preset_vocal">Voce</string>
+    <string name="eq_preset_treble">Alti potenziati</string>
+    <string name="sleep_timer">Timer di spegnimento</string>
+    <string name="sleep_timer_minutes">%1$d min</string>
+    <string name="sleep_timer_stops_in">Stop tra %1$d min</string>
+    <string name="sleep_timer_cancel">Annulla timer</string>
+    <string name="sleep_timer_note">Mette in pausa ciò che è in riproduzione allo scadere del tempo.</string>
+    <string name="sleep_timer_notification">Mette in pausa la riproduzione allo scadere del tempo.</string>
+</resources>

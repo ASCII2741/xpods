@@ -19,9 +19,17 @@
 
 package io.github.ascii2741.xpods.presentation.screens
 
+import android.Manifest
 import android.annotation.SuppressLint
+import android.bluetooth.BluetoothManager
+import android.content.Context
 import android.content.Context.MODE_PRIVATE
+import android.content.Intent
 import android.content.SharedPreferences
+import android.content.pm.PackageManager
+import android.net.Uri
+import android.provider.Settings
+import android.text.format.DateUtils
 import androidx.annotation.StringRes
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateFloat
@@ -30,6 +38,7 @@ import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -46,7 +55,10 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -57,6 +69,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -70,12 +83,16 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
 import kotlinx.coroutines.delay
 import io.github.ascii2741.xpods.BuildConfig
 import io.github.ascii2741.xpods.R
@@ -86,6 +103,7 @@ import io.github.ascii2741.xpods.bluetooth.HeartRateHub
 import io.github.ascii2741.xpods.bluetooth.HeartRateState
 import io.github.ascii2741.xpods.data.Capability
 import io.github.ascii2741.xpods.data.FirmwareVersion
+import io.github.ascii2741.xpods.find.LastSeenStore
 import io.github.ascii2741.xpods.presentation.XpodsIcons
 import io.github.ascii2741.xpods.presentation.components.AboutCard
 import io.github.ascii2741.xpods.presentation.components.DonateCard
@@ -100,11 +118,14 @@ import io.github.ascii2741.xpods.presentation.components.HearingHealthSettings
 import io.github.ascii2741.xpods.presentation.components.ListItemOrientation
 import io.github.ascii2741.xpods.presentation.components.MaterialButtonStyle
 import io.github.ascii2741.xpods.presentation.components.NoiseControlSettings
-import io.github.ascii2741.xpods.presentation.components.PressAndHoldSettings
+import io.github.ascii2741.xpods.presentation.components.SleepTimerSheet
 import io.github.ascii2741.xpods.presentation.components.SpatialAudioInfo
 import io.github.ascii2741.xpods.presentation.components.StyledButton
 import io.github.ascii2741.xpods.presentation.components.StyledListItem
 import io.github.ascii2741.xpods.presentation.components.StyledToggle
+import io.github.ascii2741.xpods.presentation.components.sleepTimerMinutesLeft
+import io.github.ascii2741.xpods.utils.SleepTimer
+import io.github.ascii2741.xpods.presentation.navigation.TAB_HOME
 import io.github.ascii2741.xpods.presentation.theme.Xpods
 import io.github.ascii2741.xpods.presentation.theme.XpodsDimens
 import io.github.ascii2741.xpods.presentation.theme.XpodsShapes
@@ -113,7 +134,9 @@ import io.github.ascii2741.xpods.presentation.theme.xpodsCard
 import io.github.ascii2741.xpods.presentation.viewmodel.AirPodsUiState
 import io.github.ascii2741.xpods.presentation.viewmodel.AirPodsViewModel
 import io.github.ascii2741.xpods.presentation.viewmodel.demoState
+import io.github.ascii2741.xpods.routines.RoutineStore
 import io.github.ascii2741.xpods.services.AirPodsService
+import io.github.ascii2741.xpods.services.pairHostOf
 import io.github.ascii2741.xpods.utils.PublishGates
 import io.github.ascii2741.xpods.utils.XpodsLinks
 import kotlin.time.Duration.Companion.seconds
@@ -121,11 +144,11 @@ import kotlin.time.Duration.Companion.seconds
 @Composable
 internal fun AirPodsSettingsRoute(
     viewModel: AirPodsViewModel,
+    tab: Int,
     navigateToRename: () -> Unit,
     navigateToHearingProtection: () -> Unit,
     navigateToHearingAid: () -> Unit,
-    navigateToLeftLongPress: () -> Unit,
-    navigateToRightLongPress: () -> Unit,
+    navigateToStemControls: () -> Unit,
     navigateToAdaptiveStrength: () -> Unit,
     navigateToEqualizer: () -> Unit,
     navigateToHeadTracking: () -> Unit,
@@ -134,6 +157,9 @@ internal fun AirPodsSettingsRoute(
     navigateToTroubleshooting: () -> Unit,
     navigateToCallControlScreen: (action: String) -> Unit,
     navigateToMicrophoneSettings: () -> Unit,
+    navigateToMyAirPods: () -> Unit,
+    navigateToRoutines: () -> Unit,
+    navigateToInsights: () -> Unit,
     navigateToCameraControl: () -> Unit,
     navigateToHeartRate: () -> Unit,
     navigateToRecordings: () -> Unit,
@@ -153,6 +179,7 @@ internal fun AirPodsSettingsRoute(
     ) {
         AirPodsSettingsScreen(
             state = state,
+            tab = tab,
 
             setControlCommandInt = viewModel::setControlCommandInt,
             setControlCommandBoolean = viewModel::setControlCommandBoolean,
@@ -170,8 +197,7 @@ internal fun AirPodsSettingsRoute(
             navigateToRename = navigateToRename,
             navigateToHearingProtection = navigateToHearingProtection,
             navigateToHearingAid = navigateToHearingAid,
-            navigateToLeftLongPress = navigateToLeftLongPress,
-            navigateToRightLongPress = navigateToRightLongPress,
+            navigateToStemControls = navigateToStemControls,
             navigateToAdaptiveStrength = navigateToAdaptiveStrength,
             navigateToEqualizer = navigateToEqualizer,
             navigateToHeadTracking = navigateToHeadTracking,
@@ -180,6 +206,9 @@ internal fun AirPodsSettingsRoute(
             navigateToTroubleshooting = navigateToTroubleshooting,
             navigateToCallControlScreen = navigateToCallControlScreen,
             navigateToMicrophoneSettings = navigateToMicrophoneSettings,
+            navigateToMyAirPods = navigateToMyAirPods,
+            navigateToRoutines = navigateToRoutines,
+            navigateToInsights = navigateToInsights,
 
             activateDemoMode = viewModel::activateDemoMode,
             reconnectFromSavedMac = viewModel::reconnectFromSavedMac,
@@ -204,10 +233,12 @@ private class HomeTile(
     val value: String? = null
 )
 
+/** The Home tab or the AirPods tab, whichever [tab] is, or why there is nothing to show on it. */
 @SuppressLint("MissingPermission", "UnspecifiedRegisterReceiverFlag")
 @Composable
 internal fun AirPodsSettingsScreen(
         state: AirPodsUiState,
+        tab: Int,
 
         topPadding: Dp = 4.dp,
         bottomPadding: Dp = 16.dp,
@@ -227,8 +258,7 @@ internal fun AirPodsSettingsScreen(
         navigateToRename: () -> Unit,
         navigateToHearingProtection: () -> Unit,
         navigateToHearingAid: () -> Unit,
-        navigateToLeftLongPress: () -> Unit,
-        navigateToRightLongPress: () -> Unit,
+        navigateToStemControls: () -> Unit,
         navigateToAdaptiveStrength: () -> Unit,
         navigateToEqualizer: () -> Unit,
         navigateToHeadTracking: () -> Unit,
@@ -237,6 +267,9 @@ internal fun AirPodsSettingsScreen(
         navigateToTroubleshooting: () -> Unit,
         navigateToCallControlScreen: (action: String) -> Unit,
         navigateToMicrophoneSettings: () -> Unit,
+        navigateToMyAirPods: () -> Unit,
+        navigateToRoutines: () -> Unit,
+        navigateToInsights: () -> Unit,
 
         activateDemoMode: () -> Unit,
         reconnectFromSavedMac: () -> Unit,
@@ -285,10 +318,10 @@ internal fun AirPodsSettingsScreen(
         // Shows a reading only while another screen holds the sensor; this does not start it.
         val heartRate = heartRateHub?.state?.collectAsState()?.value
 
-        // One value for the Off chip and the Off Listening Mode toggle: what the AirPods report,
-        // or the saved choice until they have reported it.
-        val offModeAllowed = state.controlStates[AACPManager.Companion.ControlCommandIdentifiers.ALLOW_OFF_OPTION]
-            ?.firstOrNull()?.let { it == 0x01.toByte() } ?: state.offListeningMode
+        val context = LocalContext.current
+        // Read again when the Routines screen closes: this screen is composed anew then.
+        val routinesOn = remember { RoutineStore(context).load().values.count { it.enabled } }
+        var sleepTimerOpen by rememberSaveable { mutableStateOf(false) }
 
         // Gates as for the rows these tiles replace; recorderService is null in demo mode and previews.
         val tiles = buildList {
@@ -330,62 +363,110 @@ internal fun AirPodsSettingsScreen(
             if (recorderService != null && state.advertised?.supports(AdvertisedCapabilities.PREFERENCE_EQ) != false) {
                 add(HomeTile(XpodsIcons.Ear, R.string.pro3_hearing_check, navigateToHearingCheck))
             }
+            add(
+                HomeTile(
+                    XpodsIcons.Bolt, R.string.routines_title, navigateToRoutines,
+                    value = routinesOn.takeIf { it > 0 }?.let { stringResource(R.string.routines_tile_on, it) }
+                )
+            )
+            if (recorderService != null) {
+                add(
+                    HomeTile(
+                        XpodsIcons.Timer, R.string.sleep_timer,
+                        onClick = { sleepTimerOpen = true },
+                        value = sleepTimerMinutesLeft()?.let { stringResource(R.string.sleep_timer_minutes, it) }
+                    )
+                )
+            }
         }
-        val donateUrl = XpodsLinks.donateUrl(LocalContext.current)
+        val donateUrl = XpodsLinks.donateUrl(context)
 
         LazyColumn(
             modifier = Modifier.padding(horizontal = XpodsDimens.gutter),
             contentPadding = PaddingValues(top = topPadding, bottom = bottomPadding),
             verticalArrangement = Arrangement.spacedBy(XpodsDimens.cardGap)
         ) {
-            item(key = "battery") {
-                Column(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        // Not the live variant: on an always-shown card its top notch read as a stray tab.
-                        .xpodsCard()
-                        .padding(start = 16.dp, top = 16.dp, end = 16.dp, bottom = 14.dp)
-                ) {
-                    Row(
+            if (tab == TAB_HOME) {
+                item(key = "battery") {
+                    Column(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(horizontal = 4.dp),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Text(
-                            text = deviceName.text.ifBlank { state.modelName },
-                            style = Xpods.type.cardTitle,
-                            color = Xpods.colors.text,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis,
-                            modifier = Modifier.weight(1f)
-                        )
-                        ConnectedChip()
-                    }
-                    BatteryView(batteryList = state.battery, modifier = Modifier.padding(top = 12.dp))
-                }
-            }
-
-            if (capabilities.contains(Capability.LISTENING_MODE)) {
-                item(key = "listening_mode") {
-                    NoiseControlSettings(
-                        showOffListeningMode = offModeAllowed,
-                        noiseControlModeValue = state.controlStates[AACPManager.Companion.ControlCommandIdentifiers.LISTENING_MODE]?.getOrNull(
-                            0
-                        )?.toInt() ?: 3,
-                        onNoiseControlModeChanged = {
-                            setControlCommandInt(
-                                AACPManager.Companion.ControlCommandIdentifiers.LISTENING_MODE, it
+                            // Not the live variant: on an always-shown card its top notch read as a stray tab.
+                            .xpodsCard()
+                            .clickable(
+                                onClickLabel = stringResource(R.string.insights_title),
+                                role = Role.Button,
+                                onClick = navigateToInsights
                             )
-                        },
-                    )
+                            .padding(start = 16.dp, top = 16.dp, end = 16.dp, bottom = 14.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 4.dp),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(
+                                text = deviceName.text.ifBlank { state.modelName },
+                                style = Xpods.type.cardTitle,
+                                color = Xpods.colors.text,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier.weight(1f)
+                            )
+                            ConnectedChip()
+                        }
+                        BatteryView(batteryList = state.battery, modifier = Modifier.padding(top = 12.dp))
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(start = 4.dp, top = 12.dp, end = 4.dp),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(
+                                text = timeLeftText(state.battery) ?: stringResource(R.string.insights_title),
+                                style = Xpods.type.description,
+                                color = Xpods.colors.textSecondary,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Icon(
+                                imageVector = XpodsIcons.Forward,
+                                contentDescription = null,
+                                modifier = Modifier.size(18.dp),
+                                tint = Xpods.colors.textTertiary
+                            )
+                        }
+                    }
                 }
+
+                if (capabilities.contains(Capability.LISTENING_MODE)) {
+                    item(key = "listening_mode") {
+                        NoiseControlSettings(
+                            showOffListeningMode = state.offModeAllowed,
+                            showAdaptive = Capability.ADAPTIVE_AUDIO in capabilities,
+                            noiseControlModeValue = state.controlStates[AACPManager.Companion.ControlCommandIdentifiers.LISTENING_MODE]?.getOrNull(
+                                0
+                            )?.toInt() ?: 3,
+                            onNoiseControlModeChanged = {
+                                setControlCommandInt(
+                                    AACPManager.Companion.ControlCommandIdentifiers.LISTENING_MODE, it
+                                )
+                            },
+                        )
+                    }
+                }
+
+                item(key = "features") { FeatureGrid(tiles) }
+
+                if (donateUrl.isNotBlank()) {
+                    item(key = "donate") { DonateCard(donateUrl) }
+                }
+                return@LazyColumn
             }
 
-            if (tiles.isNotEmpty()) {
-                item(key = "features") { FeatureGrid(tiles) }
-            }
+            item(key = "my_airpods") { MyAirPodsRow(navigateToMyAirPods) }
 
             item(key = "name") {
                 StyledListItem(
@@ -413,12 +494,10 @@ internal fun AirPodsSettingsScreen(
             }
 
             if (capabilities.contains(Capability.STEM_CONFIG)) {
-                item(key = "press_hold") {
-                    PressAndHoldSettings(
-                        leftAction = state.leftAction,
-                        rightAction = state.rightAction,
-                        navigateToLeftLongPress = navigateToLeftLongPress,
-                        navigateToRightLongPress = navigateToRightLongPress
+                item(key = "stem_controls") {
+                    StyledListItem(
+                        name = stringResource(R.string.stem_controls_title),
+                        onClick = navigateToStemControls
                     )
                 }
             }
@@ -550,12 +629,12 @@ internal fun AirPodsSettingsScreen(
                 )
             }
 
-            if (capabilities.contains(Capability.LOUD_SOUND_REDUCTION)) {
+            if (capabilities.contains(Capability.LISTENING_MODE)) {
                 item(key = "off_listening") {
                     StyledToggle(
                         label = stringResource(R.string.off_listening_mode),
                         description = stringResource(R.string.off_listening_mode_description),
-                        checked = offModeAllowed,
+                        checked = state.offModeAllowed,
                         onCheckedChange = setOffListeningMode
                     )
                 }
@@ -582,10 +661,6 @@ internal fun AirPodsSettingsScreen(
                 )
             }
 
-            if (donateUrl.isNotBlank()) {
-                item(key = "donate") { DonateCard(donateUrl) }
-            }
-
             item(key = "disconnect_button") {
                 StyledButton(
                     onClick = disconnect,
@@ -595,17 +670,45 @@ internal fun AirPodsSettingsScreen(
                 }
             }
         }
-    } else {
+
+        SleepTimerSheet(visible = sleepTimerOpen, onDismiss = { sleepTimerOpen = false })
+    } else if (tab == TAB_HOME) {
         DisconnectedContent(
             connectionSuccessful = state.connectionSuccessful,
+            connecting = pairHostOf(recorderService)?.connecting?.collectAsState()?.value == true,
             compatibilityCheckBypassed = sharedPreferences.getBoolean("bypass_device_check.v2", false),
             bottomPadding = bottomPadding,
             activateDemoMode = activateDemoMode,
             reconnectFromSavedMac = reconnectFromSavedMac,
             navigateToFind = navigateToFind,
+            navigateToRoutines = navigateToRoutines,
+            navigateToInsights = navigateToInsights,
             navigateToTroubleshooting = navigateToTroubleshooting
         )
+    } else {
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState())
+                .padding(start = XpodsDimens.gutter, top = topPadding, end = XpodsDimens.gutter, bottom = bottomPadding)
+        ) {
+            Text(
+                text = stringResource(R.string.empty_airpods_tab),
+                style = Xpods.type.body,
+                color = Xpods.colors.textSecondary,
+                textAlign = TextAlign.Center,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(vertical = 24.dp)
+            )
+            MyAirPodsRow(navigateToMyAirPods)
+        }
     }
+}
+
+@Composable
+private fun MyAirPodsRow(onClick: () -> Unit) {
+    StyledListItem(name = stringResource(R.string.my_airpods_title), onClick = onClick)
 }
 
 /** DESIGN chip: the connection state with a status dot. */
@@ -662,18 +765,55 @@ private fun FeatureGrid(tiles: List<HomeTile>) {
     }
 }
 
+/** What the phone knows about AirPods that are not connected. */
+internal data class PhoneState(
+    val bluetoothOn: Boolean,
+    /** The Nearby devices permission is granted. */
+    val mayConnect: Boolean,
+    /** For example "5 minutes ago"; null when no AirPods have disconnected yet. */
+    val lastSeen: String?
+)
+
+internal fun readPhoneState(context: Context): PhoneState {
+    val now = System.currentTimeMillis()
+    return PhoneState(
+        bluetoothOn = context.getSystemService(BluetoothManager::class.java)?.adapter?.isEnabled == true,
+        mayConnect = context.checkSelfPermission(Manifest.permission.BLUETOOTH_CONNECT) ==
+            PackageManager.PERMISSION_GRANTED,
+        lastSeen = LastSeenStore(context).load()?.let {
+            // Never in the future, even when the phone's clock was set back.
+            DateUtils.getRelativeTimeSpanString(minOf(it.atMillis, now), now, DateUtils.SECOND_IN_MILLIS).toString()
+        }
+    )
+}
+
 @Composable
 private fun DisconnectedContent(
     connectionSuccessful: Boolean,
+    connecting: Boolean,
     compatibilityCheckBypassed: Boolean,
     bottomPadding: Dp,
     activateDemoMode: () -> Unit,
     reconnectFromSavedMac: () -> Unit,
     navigateToFind: () -> Unit,
+    navigateToRoutines: () -> Unit,
+    navigateToInsights: () -> Unit,
     navigateToTroubleshooting: () -> Unit
 ) {
     val colors = Xpods.colors
     val context = LocalContext.current
+    val lifecycleOwner = LocalLifecycleOwner.current
+    var phone by remember { mutableStateOf(readPhoneState(context)) }
+    LaunchedEffect(lifecycleOwner) {
+        // Every second while visible: Bluetooth can change in the quick settings, which does not
+        // pause the app, and the time since the AirPods were last seen moves on.
+        lifecycleOwner.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+            while (true) {
+                phone = readPhoneState(context)
+                delay(1.seconds)
+            }
+        }
+    }
     // Troubleshooting collects logs with root, so it is offered only where root or Xposed is present.
     val showTroubleshooting = remember(context) {
         !BuildConfig.PLAY_BUILD && PublishGates.rootFeaturesAvailable(context)
@@ -689,6 +829,8 @@ private fun DisconnectedContent(
             reconnecting = false
         }
     }
+    val canConnect = phone.bluetoothOn && phone.mayConnect
+    val busy = canConnect && (reconnecting || connecting)
 
     Column(
         modifier = Modifier
@@ -696,12 +838,14 @@ private fun DisconnectedContent(
             .pointerInput(Unit) {
                 detectTapGestures(onLongPress = { activateDemoMode() })
             }
+            // The weighted spacers still centre the content while it is shorter than the screen.
+            .verticalScroll(rememberScrollState())
             .padding(start = XpodsDimens.gutter, end = XpodsDimens.gutter, bottom = bottomPadding),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Spacer(Modifier.weight(1f))
 
-        DisconnectedArt(reconnecting)
+        DisconnectedArt(busy)
 
         // Five quick taps on the text start demo mode.
         Column(
@@ -733,11 +877,26 @@ private fun DisconnectedContent(
                 textAlign = TextAlign.Center
             )
             Text(
-                text = stringResource(R.string.airpods_not_connected_description),
+                text = stringResource(
+                    when {
+                        !phone.bluetoothOn -> R.string.home_bluetooth_off
+                        !phone.mayConnect -> R.string.home_permission_missing
+                        busy -> R.string.home_connecting
+                        else -> R.string.airpods_not_connected_description
+                    }
+                ),
                 style = Xpods.type.body,
                 color = colors.textSecondary,
                 textAlign = TextAlign.Center
             )
+            phone.lastSeen?.takeIf { canConnect && !busy }?.let {
+                Text(
+                    text = stringResource(R.string.my_airpods_last_seen, it),
+                    style = Xpods.type.description,
+                    color = colors.textTertiary,
+                    textAlign = TextAlign.Center
+                )
+            }
         }
 
         if (compatibilityCheckBypassed) {
@@ -750,32 +909,81 @@ private fun DisconnectedContent(
             )
         }
 
-        if (connectionSuccessful) {
-            StyledButton(
-                onClick = {
-                    reconnecting = true
-                    reconnectFromSavedMac()
-                },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(top = 24.dp),
-                enabled = !reconnecting,
-                materialButtonStyle = MaterialButtonStyle.Filled
-            ) {
-                Text(
-                    text = stringResource(if (reconnecting) R.string.reconnecting else R.string.reconnect_to_last_device),
-                    textAlign = TextAlign.Center
-                )
+        Column(
+            modifier = Modifier.padding(top = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            if (!canConnect) {
+                val intent = if (!phone.bluetoothOn) {
+                    Intent(Settings.ACTION_BLUETOOTH_SETTINGS)
+                } else {
+                    Intent(
+                        Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
+                        Uri.fromParts("package", context.packageName, null)
+                    )
+                }
+                StyledButton(
+                    onClick = { runCatching { context.startActivity(intent) } },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text(
+                        text = stringResource(
+                            if (!phone.bluetoothOn) R.string.home_turn_on_bluetooth else R.string.home_open_app_settings
+                        ),
+                        textAlign = TextAlign.Center
+                    )
+                }
             }
 
-            // Only once a pair has connected: Find shows its last-seen state.
+            if (connectionSuccessful) {
+                StyledButton(
+                    onClick = {
+                        reconnecting = true
+                        reconnectFromSavedMac()
+                    },
+                    modifier = Modifier.fillMaxWidth(),
+                    // Not while the service tries on its own: a tap then starts the next attempt at once.
+                    enabled = canConnect && !reconnecting,
+                    materialButtonStyle = MaterialButtonStyle.Filled
+                ) {
+                    Text(
+                        text = stringResource(if (reconnecting) R.string.reconnecting else R.string.reconnect_to_last_device),
+                        textAlign = TextAlign.Center
+                    )
+                }
+
+                // Only once a pair has connected: Find shows its last-seen state.
+                StyledButton(
+                    onClick = navigateToFind,
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text(text = stringResource(R.string.pro3_find))
+                }
+            }
+
+            // The notification with its other cancel button is not shown without the permission.
+            if (sleepTimerMinutesLeft() != null) {
+                StyledButton(
+                    onClick = { SleepTimer.cancel() },
+                    modifier = Modifier.fillMaxWidth(),
+                    materialButtonStyle = MaterialButtonStyle.Outlined
+                ) {
+                    Text(text = stringResource(R.string.sleep_timer_cancel))
+                }
+            }
             StyledButton(
-                onClick = navigateToFind,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(top = 8.dp)
+                onClick = navigateToRoutines,
+                modifier = Modifier.fillMaxWidth(),
+                materialButtonStyle = MaterialButtonStyle.Outlined
             ) {
-                Text(text = stringResource(R.string.pro3_find))
+                Text(text = stringResource(R.string.routines_title))
+            }
+            StyledButton(
+                onClick = navigateToInsights,
+                modifier = Modifier.fillMaxWidth(),
+                materialButtonStyle = MaterialButtonStyle.Outlined
+            ) {
+                Text(text = stringResource(R.string.insights_title), textAlign = TextAlign.Center)
             }
         }
 
@@ -784,7 +992,10 @@ private fun DisconnectedContent(
         if (showTroubleshooting) {
             StyledButton(
                 onClick = navigateToTroubleshooting,
-                modifier = Modifier.fillMaxWidth(),
+                // The gap is only seen when the buttons above fill the screen.
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 8.dp),
                 materialButtonStyle = MaterialButtonStyle.Outlined
             ) {
                 Text(text = stringResource(R.string.troubleshooting))
@@ -859,6 +1070,7 @@ fun AirPodsSettingsScreenPreview() {
         ) {
             AirPodsSettingsScreen(
                 state = demoState,
+                tab = TAB_HOME,
 
                 setControlCommandInt = { _, _ -> },
                 setControlCommandBoolean = { _, _ -> },
@@ -874,8 +1086,7 @@ fun AirPodsSettingsScreenPreview() {
                 navigateToRename = {},
                 navigateToHearingProtection = {},
                 navigateToHearingAid = {},
-                navigateToLeftLongPress = {},
-                navigateToRightLongPress = {},
+                navigateToStemControls = {},
                 navigateToAdaptiveStrength = {},
                 navigateToEqualizer = {},
                 navigateToHeadTracking = {},
@@ -884,6 +1095,9 @@ fun AirPodsSettingsScreenPreview() {
                 navigateToTroubleshooting = {},
                 navigateToCallControlScreen = {},
                 navigateToMicrophoneSettings = {},
+                navigateToMyAirPods = {},
+                navigateToRoutines = {},
+                navigateToInsights = {},
 
                 activateDemoMode = {},
                 reconnectFromSavedMac = {}

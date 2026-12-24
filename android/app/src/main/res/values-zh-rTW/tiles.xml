@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_anc_label">聆聽模式</string>
+    <string name="tile_conversation_awareness">對話感知</string>
+    <string name="tile_camera">相機遙控</string>
+    <string name="tile_mode_off">關閉</string>
+    <string name="tile_mode_transparency">通透模式</string>
+    <string name="tile_mode_adaptive">自適應</string>
+    <string name="tile_mode_noise_cancellation">降噪</string>
+    <string name="tile_disconnected">已中斷連線</string>
+    <string name="tile_not_supported">不支援</string>
+    <string name="shortcut_camera_short">相機</string>
+    <string name="shortcut_camera_long">相機遙控</string>
+    <string name="shortcut_heart_rate_short">心率</string>
+    <string name="shortcut_heart_rate_long">測量心率</string>
+    <string name="shortcut_find_short">尋找</string>
+    <string name="shortcut_find_long">尋找 AirPods</string>
+</resources>

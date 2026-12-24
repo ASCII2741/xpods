@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permission">여기에서 AirPods로 사진과 동영상을 촬영하려면 카메라 액세스를 허용하세요. Xpods가 촬영한 사진과 동영상을 갤러리에 저장합니다.</string>
+    <string name="capture_allow">카메라 액세스 허용</string>
+    <string name="capture_unavailable">카메라를 사용할 수 없음</string>
+    <string name="capture_retry">다시 시도</string>
+    <string name="capture_photo_mode">사진</string>
+    <string name="capture_video_mode">동영상</string>
+    <string name="capture_flip">카메라 전환</string>
+    <string name="capture_photo">사진 촬영</string>
+    <string name="capture_record">녹화 시작</string>
+    <string name="capture_stop">녹화 중지</string>
+    <string name="capture_elapsed">%1$02d:%2$02d</string>
+    <string name="capture_audio">소리 녹음</string>
+    <string name="capture_muted">마이크 액세스가 거부되었습니다. 동영상에 소리가 녹음되지 않습니다.</string>
+    <string name="capture_gesture_hint">왼쪽이나 오른쪽 AirPod의 기둥 부분으로 사진을 촬영하거나 동영상 녹화를 시작하고 중지할 수 있습니다. 카메라를 나가면 선택한 제스처는 원래 동작으로 돌아갑니다.</string>
+    <string name="capture_saved">DCIM/Xpods에 저장됨</string>
+    <string name="capture_failed">촬영한 항목을 저장하지 못했습니다. 카메라 액세스와 여유 공간을 확인하세요.</string>
+    <string name="capture_in_app_note">카메라 리모컨은 이 앱 내 카메라에서 작동합니다. 동영상 소리는 휴대전화에서 선택된 마이크로 녹음됩니다.</string>
+    <string name="capture_not_connected">AirPods가 연결되어 있지 않습니다. 화면의 버튼을 사용하세요.</string>
+</resources>

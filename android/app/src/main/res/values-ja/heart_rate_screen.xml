@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hr_not_connected">心拍数を測定するにはAirPodsを接続してください。</string>
+    <string name="hr_intro">AirPodsを片方または両方装着し、「測定を開始」を押してください。</string>
+    <string name="hr_measuring">測定中です。AirPodsを耳に装着したままにしてください。</string>
+    <string name="hr_section_session">今回の測定</string>
+    <string name="hr_stat_lowest">最低</string>
+    <string name="hr_stat_average">平均</string>
+    <string name="hr_stat_highest">最高</string>
+    <string name="hr_stat_duration">測定時間</string>
+    <string name="hr_section_measurement">測定</string>
+    <string name="hr_background">この画面を離れても測定を続ける</string>
+    <string name="hr_background_description">オンにすると、「測定を停止」を押すかAirPodsの接続が切れるまで測定が続きます。バッテリーの消費が増えます。オフにすると、この画面を離れるか画面が消灯したときに測定が停止します。</string>
+    <string name="hr_health_connect_description">測定値をHealth Connectに追加します（測定1分ごとに1件の記録）。</string>
+    <string name="hr_health_connect_denied">Health Connectへのアクセスが許可されませんでした。</string>
+    <string name="hr_alert_high">高心拍数アラート</string>
+    <string name="hr_alert_low">低心拍数アラート</string>
+    <string name="hr_alert_off">オフ</string>
+    <string name="hr_alert_above">%1$d bpmを上回る状態が1分間続いたら通知</string>
+    <string name="hr_alert_below">%1$d bpmを下回る状態が1分間続いたら通知</string>
+    <string name="hr_alert_note">アラートは、心拍数の測定中にのみチェックされます。</string>
+    <string name="hr_notifications_needed">心拍数アラートを受け取るには、通知を許可してください。</string>
+    <string name="hr_allow_notifications">通知を許可</string>
+    <string name="hr_open_notification_settings">通知設定を開く</string>
+    <string name="hr_reading_info">AirPodsから情報を読み取っています…</string>
+    <string name="hr_not_supported">このAirPodsには心拍数センサーがありません。</string>
+    <string name="hr_medical_note">フィットネス専用です。Xpodsおよびこれらの測定値は医療機器ではありません。いかなる病気や症状の診断や治療にも使用しないでください。</string>
+    <string name="hr_start_workout">ワークアウトを開始</string>
+    <string name="hr_alert_channel">心拍数アラート</string>
+    <string name="hr_alert_channel_description">Xpodsでの測定中に、心拍数が設定した上限を上回る状態、または下限を下回る状態が続いたときに通知します。</string>
+    <string name="hr_alert_high_title">高心拍数</string>
+    <string name="hr_alert_low_title">低心拍数</string>
+    <string name="hr_alert_body">心拍数が設定した範囲から外れた状態が1分間続いています。</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pro3_heart_rate">심박수</string>
+    <string name="pro3_not_in_play_build">이 버전에서는 사용할 수 없음</string>
+    <string name="pro3_demo_unavailable">데모 모드에서는 사용할 수 없습니다. 사용하려면 AirPods를 연결하세요.</string>
+    <string name="pro3_not_on_these_airpods">이 AirPods에서는 사용할 수 없습니다.</string>
+    <string name="pro3_recordings">녹음</string>
+    <string name="pro3_find">AirPods 찾기</string>
+    <string name="pro3_diagnostics">진단</string>
+    <string name="pro3_diagnostics_description">AirPods가 보고하는 정보와 이 휴대전화가 지원하는 기능</string>
+    <string name="pro3_notifications">알림</string>
+    <string name="pro3_announce">알림 읽어주기</string>
+    <string name="pro3_announce_description">선택한 앱의 새 알림을 듣고 고개를 끄덕이거나 저어 응답하세요</string>
+    <string name="pro3_live_translation">실시간 번역</string>
+    <string name="pro3_workout">운동</string>
+    <string name="pro3_unsupported_title">Android에서 사용할 수 없는 기능</string>
+    <string name="pro3_unsupported_body">이어팁 착용 테스트, Apple의 ‘나의 찾기’ 네트워크와 정밀 탐색, 기기 간 자동 전환, 펌웨어 업데이트에는 Apple 기기가 필요합니다.</string>
+    <string name="pro3_hearing_check">청력 체크</string>
+</resources>

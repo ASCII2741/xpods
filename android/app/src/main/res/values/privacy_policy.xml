@@ -12,7 +12,7 @@
     <string name="policy_short_version_body">Xpods works on your phone, with your AirPods, and nowhere else. There is no Xpods account, no Xpods server, no in-app purchases, no analytics, no ads and no crash reporting. The developer cannot see your data. Information leaves your phone only when you send it yourself, for example by sharing a recording or writing an email, or through the system and store services described below.</string>
 
     <string name="policy_stored_title">What Xpods keeps on this phone</string>
-    <string name="policy_stored_body">• Your settings and choices in the app.\n• Details your AirPods report over Bluetooth: name, model, firmware version, serial numbers, Bluetooth addresses, and the pairing keys Xpods needs to read their battery and status.\n• The few items described under each feature below.\n\nAll of this is stored in the app’s private storage. It is left out of Android cloud backup and phone-to-phone transfer, so it is not copied to your Google account or to a new phone. Clearing the app’s storage or uninstalling Xpods deletes it.</string>
+    <string name="policy_stored_body">• Your settings and choices in the app.\n• Details your AirPods report over Bluetooth: name, model, firmware version, serial numbers, Bluetooth addresses, and the pairing keys Xpods needs to read their battery and status.\n• Usage history of up to 30 days: the time your AirPods were in your ears per day and per listening mode, and how fast their battery drains. Older days are deleted the next time you wear your AirPods. No audio, no apps, no location. It is always measured while your AirPods are connected; Clear usage history deletes it.\n• The few items described under each feature below.\n\nAll of this is stored in the app’s private storage. It is left out of Android cloud backup and phone-to-phone transfer, so it is not copied to your Google account or to a new phone. Clearing the app’s storage or uninstalling Xpods deletes it.</string>
 
     <string name="policy_internet_title">Internet</string>
     <string name="policy_internet_body">Xpods’ own code never connects to the internet. Links you tap (GitHub or support pages) open in your browser or another app.</string>
@@ -25,7 +25,7 @@
     <string name="policy_bluetooth_body">Xpods uses Bluetooth to find, connect to and control your AirPods. The scan is declared as not used for location, and Xpods never asks for your location. To stay connected it runs a background service with a notification, can start again after the phone restarts, and, if you turn on Keep connected in background, registers your AirPods with Android as a companion device.</string>
 
     <string name="policy_calls_title">Phone calls</string>
-    <string name="policy_calls_body">Xpods checks whether the phone is ringing, in a call or idle, so it can answer or end a call when you use the AirPods controls or a head gesture, and manage audio switching. It does not read phone numbers, contacts or call history.</string>
+    <string name="policy_calls_body">Xpods checks whether the phone is ringing, in a call or idle, so it can answer or end a call when you use the AirPods controls or a head gesture, and manage audio switching. It does not read phone numbers, contacts or call history. Routines look only at the phone’s audio mode: ringing, in a call or not in a call. This needs no permission and includes calls in other apps, but does not show Xpods which app is used or who is calling.</string>
 
     <!-- Shown only when BuildConfig.FEATURE_HEART_RATE is true -->
     <string name="policy_heart_rate_title">Heart rate</string>
@@ -49,7 +49,7 @@
     <string name="policy_translation_body">Speech recognition and translation run only while the Live Translation screen is open, using the speech, translation and text-to-speech services built into your phone. Xpods uses the on-device recogniser when there is one; otherwise it uses the phone’s default speech service and asks it to work offline. Those services belong to your phone’s maker or to Google and follow their own privacy policies. Xpods does not save audio or text, and the transcript is cleared when you leave the screen.</string>
 
     <string name="policy_find_title">Find AirPods</string>
-    <string name="policy_find_body">When your AirPods disconnect, Xpods saves the time, their battery levels and whether they were in your ears or in the case. It contains no location. If you turn on the left-behind alert, Xpods shows a notification when they do not reconnect. Forget last seen deletes the record.</string>
+    <string name="policy_find_body">When your AirPods disconnect, Xpods saves the time, their battery levels and whether they were in your ears or in the case, separately for each of your AirPods. No location is recorded. If you turn on the left-behind alert, Xpods shows a notification when they do not reconnect. Forget last seen deletes the records.</string>
 
     <string name="policy_hearing_check_title">Hearing Check</string>
     <string name="policy_hearing_check_body">Your answers and results are kept in memory and discarded when you leave the hearing check. A result is stored only when you tap Keep result, and Delete kept result removes it. The hearing check is not a medical test.</string>
@@ -68,7 +68,7 @@
     <string name="policy_contact_dev_email">If you use the contact form, your email app opens with a draft that includes your message and the same details, which you can also edit before sending. What you send by email is held by your email provider.</string>
 
     <string name="policy_permissions_title">Permissions</string>
-    <string name="policy_permissions_body">Xpods asks for each permission only for the feature that needs it: Bluetooth (your AirPods), notifications (status and alerts), phone (calls), microphone (recorder, Live Translation, video sound), camera (camera remote), display over other apps (connection popup), and, where available, Health Connect and notification access. You can refuse or withdraw any of them in Android settings; only the related feature stops working.</string>
+    <string name="policy_permissions_body">Xpods asks for each permission only for the feature that needs it: Bluetooth (your AirPods), notifications (status, alerts and the sleep timer’s countdown), phone (calls), microphone (recorder, Live Translation, video sound), camera (camera remote), display over other apps (connection popup, digital assistant from a stem press), and, where available, Health Connect and notification access. You can refuse or withdraw any of them in Android settings; only the related feature stops working.</string>
 
     <string name="policy_children_title">Children</string>
     <string name="policy_children_body">Xpods is not directed at children and collects no information from anyone.</string>

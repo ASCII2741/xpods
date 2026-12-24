@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="whats_new_1_title">새로워진 홈</string>
+    <string name="whats_new_1_body">배터리, 남은 사용 시간, 듣기 모드, 도구를 한 화면에 모았습니다. AirPods 설정과 앱 설정은 각각 별도의 탭에 있습니다.</string>
+    <string name="whats_new_2_title">루틴</string>
+    <string name="whats_new_2_body">통화 중일 때, AirPod 한쪽을 뺄 때 또는 AirPods를 귀에 착용할 때 Xpods가 듣기 모드나 대화 인지를 변경하도록 설정하세요.</string>
+    <string name="whats_new_3_title">나만의 제어 항목</string>
+    <string name="whats_new_3_body">두 번 누르기, 세 번 누르기, 길게 누르기로 실행할 동작을 AirPod마다 선택하세요.</string>
+    <string name="whats_new_4_title">남은 사용 시간</string>
+    <string name="whats_new_4_body">AirPods로 음악 등을 한 번 들으면 배터리를 얼마나 더 사용할 수 있는지, AirPods를 어떻게 사용하는지 Xpods에 표시됩니다.</string>
+    <string name="whats_new_5_title">연결 유지</string>
+    <string name="whats_new_5_body">AirPods가 응답하지 않으면 Xpods가 다시 시도합니다. 알림에는 듣기 모드와 이를 변경하는 버튼이 표시됩니다.</string>
+    <string name="whats_new_6_title">그 밖의 새로운 기능</string>
+    <string name="whats_new_6_body">취침 타이머, 이퀄라이저 프리셋, 내 모든 AirPods 목록이 추가되었습니다.</string>
+    <string name="whats_new_7_title">여전히 무료</string>
+    <string name="whats_new_7_body">광고가 없고, 계정이 필요 없으며, 인터넷에 접속하지 않습니다.</string>
+</resources>

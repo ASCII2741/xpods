@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="whats_new_1_title">新しいホーム</string>
+    <string name="whats_new_1_body">バッテリー、残り時間、リスニングモード、各種ツールを1つの画面にまとめました。AirPodsの設定とアプリの設定には、それぞれ専用のタブがあります。</string>
+    <string name="whats_new_2_title">ルーティン</string>
+    <string name="whats_new_2_body">通話中、片方のAirPodを外したとき、またはAirPodsを装着したときに、Xpodsがリスニングモードや会話感知を変更するように設定できます。</string>
+    <string name="whats_new_3_title">自分に合った操作</string>
+    <string name="whats_new_3_body">左右のAirPodごとに、2回押し、3回押し、長押しの動作を選択できます。</string>
+    <string name="whats_new_4_title">残り時間</string>
+    <string name="whats_new_4_body">一度AirPodsで音楽などを聴くと、バッテリーの残り時間とAirPodsの使用状況がXpodsに表示されるようになります。</string>
+    <string name="whats_new_5_title">接続を維持</string>
+    <string name="whats_new_5_body">AirPodsが応答しない場合は、Xpodsが接続を再試行します。また、通知にリスニングモードと切り替え用のボタンが表示されます。</string>
+    <string name="whats_new_6_title">その他の新機能</string>
+    <string name="whats_new_6_body">スリープタイマー、イコライザのプリセット、すべてのAirPodsの一覧。</string>
+    <string name="whats_new_7_title">引き続き無料</string>
+    <string name="whats_new_7_body">広告なし、アカウント不要、インターネットアクセスなし。</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hearing_aid_enable_title">보청기 켜기</string>
+    <string name="hearing_aid_enable_message">보청기를 켜면 ‘오디오 조정’과 사용자 지정한 주변음 허용 모드가 비활성화됩니다.</string>
+    <string name="hearing_aid_enable_confirm">켜기</string>
+    <string name="eq_recommended_description">AirPods에 내장된 기본 튜닝을 사용합니다. 저음, 중음, 고음을 조절하려면 ‘사용자 지정’을 선택하세요.</string>
+</resources>

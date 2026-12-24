@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="troubleshooting_step_xposed">Перевірте в Xposed, чи входить Bluetooth в область дії модуля Xpods.</string>
+    <string name="troubleshooting_step_disconnect">Покладіть AirPods у кейс і закрийте кришку, щоб вони відʼєдналися.</string>
+    <string name="troubleshooting_step_preparing">Підготовка до збирання логів…</string>
+    <string name="troubleshooting_step_collecting">Відкрийте кейс і підключіть AirPods. Збирання зупиниться через кілька секунд після підключення. Або натисніть «Зупинити».</string>
+    <string name="troubleshooting_step_done">Логи зібрано. Збережіть їх або поділіться ними.</string>
+    <string name="troubleshooting_open_xposed">Відкрити налаштування Xposed</string>
+    <string name="troubleshooting_continue">Продовжити</string>
+    <string name="troubleshooting_preparing">Підготовка…</string>
+    <string name="troubleshooting_collecting">Збирання логів…</string>
+    <string name="troubleshooting_stop">Зупинити</string>
+    <string name="troubleshooting_share">Поділитися</string>
+    <string name="troubleshooting_save">Зберегти</string>
+    <string name="troubleshooting_done">Готово</string>
+    <string name="troubleshooting_share_log">Поділитися логом</string>
+    <string name="troubleshooting_log_content">Лог</string>
+    <string name="troubleshooting_log_saved">Лог збережено</string>
+    <string name="troubleshooting_log_saved_named">Лог збережено: %1$s</string>
+    <string name="troubleshooting_save_failed">Не вдалося зберегти лог: %1$s</string>
+    <string name="troubleshooting_collect_failed">Не вдалося зібрати логи: %1$s</string>
+    <string name="troubleshooting_log_load_failed">Не вдалося відкрити лог: %1$s</string>
+    <string name="troubleshooting_collection_stopped">Збирання логів зупинено</string>
+    <string name="troubleshooting_delete">Видалити</string>
+    <string name="troubleshooting_delete_all">Видалити всі</string>
+    <string name="troubleshooting_delete_log_title">Видалити цей лог?</string>
+    <string name="troubleshooting_delete_all_title">Видалити всі логи?</string>
+    <string name="troubleshooting_delete_message">Цю дію неможливо скасувати.</string>
+    <string name="troubleshooting_log_deleted">Лог видалено</string>
+    <string name="troubleshooting_delete_failed">Не вдалося видалити лог</string>
+    <string name="troubleshooting_delete_all_failed">Не вдалося видалити логи</string>
+    <plurals name="troubleshooting_logs_deleted">
+        <item quantity="one">Видалено %d лог</item>
+        <item quantity="few">Видалено %d логи</item>
+        <item quantity="many">Видалено %d логів</item>
+        <item quantity="other">Видалено %d логу</item>
+    </plurals>
+</resources>

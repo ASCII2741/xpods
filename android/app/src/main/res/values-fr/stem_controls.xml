@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stem_controls_title">Commandes</string>
+    <string name="stem_press_once">Appuyer une fois</string>
+    <string name="stem_press_twice">Appuyer deux fois</string>
+    <string name="stem_press_three">Appuyer trois fois</string>
+    <string name="stem_press_hold">Maintenir appuyé</string>
+    <string name="stem_action_play_pause">Lecture/Pause</string>
+    <string name="stem_action_next">Titre suivant</string>
+    <string name="stem_action_previous">Titre précédent</string>
+    <string name="stem_action_cycle">Changer de mode d\'écoute</string>
+    <string name="stem_action_conversation">Activer/désactiver la détection des conversations</string>
+    <string name="stem_action_battery">Annoncer le niveau de batterie</string>
+    <string name="stem_action_assistant">Assistant numérique</string>
+    <string name="stem_action_none">Ne rien faire</string>
+    <string name="stem_once_note">Répond aussi aux appels</string>
+    <string name="stem_assistant_note">S\'ouvre uniquement si Xpods a l\'autorisation « Superposition sur d\'autres applis » ou si « Rester connecté en arrière-plan » est activé dans les paramètres.</string>
+    <string name="stem_cycle_title">Modes d\'écoute</string>
+    <string name="stem_cycle_note">Un appui permet de passer d\'un mode activé à l\'autre. Au moins deux modes restent activés.</string>
+    <string name="stem_call_note">Pendant un appel, les appuis servent comme d\'habitude à répondre, à couper le micro et à raccrocher.</string>
+    <string name="stem_reset">Rétablir les réglages par défaut</string>
+</resources>

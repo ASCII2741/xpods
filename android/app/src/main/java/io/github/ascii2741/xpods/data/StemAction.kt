@@ -26,7 +26,10 @@ enum class StemAction {
     PREVIOUS_TRACK,
     NEXT_TRACK,
     DIGITAL_ASSISTANT,
-    CYCLE_NOISE_CONTROL_MODES;
+    CYCLE_NOISE_CONTROL_MODES,
+    NONE,
+    TOGGLE_CONVERSATION_AWARENESS,
+    SAY_BATTERY;
     companion object {
         fun fromString(action: String): StemAction? {
             return entries.find { it.name == action }

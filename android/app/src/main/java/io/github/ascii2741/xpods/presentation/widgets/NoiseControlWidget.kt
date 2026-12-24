@@ -21,16 +21,19 @@
 
 package io.github.ascii2741.xpods.presentation.widgets
 
+import android.Manifest
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.util.Log
 import android.widget.RemoteViews
+import io.github.ascii2741.xpods.MainActivity
 import io.github.ascii2741.xpods.R
-import io.github.ascii2741.xpods.bluetooth.AACPManager
 import io.github.ascii2741.xpods.services.ServiceManager
+import io.github.ascii2741.xpods.services.listeningModeIntent
 import kotlin.io.encoding.ExperimentalEncodingApi
 
 class NoiseControlWidget : AppWidgetProvider() {
@@ -39,42 +42,13 @@ class NoiseControlWidget : AppWidgetProvider() {
         appWidgetManager: AppWidgetManager,
         appWidgetIds: IntArray
     ) {
+        // The service also draws the current mode.
+        ServiceManager.getService()?.let {
+            it.updateNoiseControlWidget()
+            return
+        }
         val views = RemoteViews(context.packageName, R.layout.listening_mode_widget)
-
-        val offIntent = Intent(context, NoiseControlWidget::class.java).apply {
-            action = "ACTION_SET_ANC_MODE"
-            putExtra("ANC_MODE", 1)
-        }
-        val transparencyIntent = Intent(context, NoiseControlWidget::class.java).apply {
-            action = "ACTION_SET_ANC_MODE"
-            putExtra("ANC_MODE", 3)
-        }
-        val adaptiveIntent = Intent(context, NoiseControlWidget::class.java).apply {
-            action = "ACTION_SET_ANC_MODE"
-            putExtra("ANC_MODE", 4)
-        }
-        val ancIntent = Intent(context, NoiseControlWidget::class.java).apply {
-            action = "ACTION_SET_ANC_MODE"
-            putExtra("ANC_MODE", 2)
-        }
-
-        views.setOnClickPendingIntent(
-            R.id.widget_off_button,
-            PendingIntent.getBroadcast(context, 0, offIntent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
-        )
-        views.setOnClickPendingIntent(
-            R.id.widget_transparency_button,
-            PendingIntent.getBroadcast(context, 1, transparencyIntent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
-        )
-        views.setOnClickPendingIntent(
-            R.id.widget_adaptive_button,
-            PendingIntent.getBroadcast(context, 2, adaptiveIntent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
-        )
-        views.setOnClickPendingIntent(
-            R.id.widget_anc_button,
-            PendingIntent.getBroadcast(context, 3, ancIntent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
-        )
-        ServiceManager.getService()?.updateNoiseControlWidget()
+        bindClicks(context, views)
         // Android 17 rejects RemoteViews over its size limit; a stale widget beats a crash.
         try {
             appWidgetManager.updateAppWidget(appWidgetIds, views)
@@ -85,21 +59,36 @@ class NoiseControlWidget : AppWidgetProvider() {
 
     override fun onReceive(context: Context, intent: Intent) {
         super.onReceive(context, intent)
+        // From a button that an older version of the app has bound.
         if (intent.action == "ACTION_SET_ANC_MODE") {
-            val mode = intent.getIntExtra("ANC_MODE", 1)
-            Log.d("NoiseControlWidget", "Setting ANC mode to $mode")
-            val service = ServiceManager.getService()
+            runCatching { listeningModeIntent(context, intent.getIntExtra("ANC_MODE", 1)).send() }
+        }
+    }
 
-            if (service == null) {
-                Log.w("NoiseControlWidget", "Service unavailable")
-                return
+    companion object {
+        /** Makes each button ask the service for its mode; a tap also starts a service that is not running. */
+        fun bindClicks(context: Context, views: RemoteViews) {
+            // The service cannot start without this permission; the app asks for it.
+            val canStart = context.checkSelfPermission(Manifest.permission.BLUETOOTH_CONNECT) ==
+                PackageManager.PERMISSION_GRANTED
+            for ((button, mode) in listOf(
+                R.id.widget_off_button to 1,
+                R.id.widget_transparency_button to 3,
+                R.id.widget_adaptive_button to 4,
+                R.id.widget_anc_button to 2
+            )) {
+                val click = if (canStart) {
+                    listeningModeIntent(context, mode)
+                } else {
+                    PendingIntent.getActivity(
+                        context,
+                        0,
+                        Intent(context, MainActivity::class.java),
+                        PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+                    )
+                }
+                views.setOnClickPendingIntent(button, click)
             }
-
-             service.aacpManager
-                .sendControlCommand(
-                    AACPManager.Companion.ControlCommandIdentifiers.LISTENING_MODE.value,
-                    mode.toByte()
-                )
         }
     }
 }

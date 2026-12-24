@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hearing_aid_enable_title">Activer l\'aide auditive</string>
+    <string name="hearing_aid_enable_message">L\'activation de l\'aide auditive désactivera l\'adaptation des écouteurs et le mode Transparence personnalisé.</string>
+    <string name="hearing_aid_enable_confirm">Activer</string>
+    <string name="eq_recommended_description">Vos AirPods utilisent leur réglage sonore intégré. Choisissez « Personnalisé » pour ajuster les graves, les médiums et les aigus.</string>
+</resources>

@@ -200,6 +200,13 @@ object XpodsIcons {
     val Battery: ImageVector by lazy {
         icon("Battery", rrect(3f, 7.5f, 16f, 9f, 2.5f) + "M21.5 10.5v3", fills = rrect(5.5f, 10f, 7.5f, 4f, 1f))
     }
+
+    val Home: ImageVector by lazy {
+        icon("Home", "M4.5 10.5L12 4l7.5 6.5V18a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2Z" + "M9.5 20v-5.5h5V20")
+    }
+
+    /** A stopwatch. */
+    val Timer: ImageVector by lazy { icon("Timer", circle(12f, 13.5f, 7.5f) + "M12 9.5v4l2.5 2M9.5 3h5M12 3v3") }
 }
 
 private const val PLAY = "M8 5.5v13l10.5-6.5Z"

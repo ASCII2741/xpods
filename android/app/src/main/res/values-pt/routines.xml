@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="routines_title">Rotinas</string>
+    <string name="routine_when_call">Durante chamadas</string>
+    <string name="routine_when_one_out">Ao tirar um AirPod</string>
+    <string name="routine_when_in_ear">Ao colocar os AirPods</string>
+    <string name="routine_mode_off">Modo de Audição desligado</string>
+    <string name="routine_ca_on">Detecção de Conversa ligada</string>
+    <string name="routine_ca_off">Detecção de Conversa desligada</string>
+    <string name="routine_both">%1$s, %2$s</string>
+    <string name="routine_then_back">%1$s, depois volta ao que era</string>
+    <string name="routine_no_change">Sem alteração</string>
+    <string name="routine_change_back">Desfazer a alteração depois</string>
+    <string name="routine_not_available">Não disponível nestes AirPods</string>
+    <string name="routines_note">As rotinas funcionam enquanto seus AirPods estão conectados e nos seus ouvidos. Chamadas em outros aplicativos também contam. Se você mudar algo manualmente, sua escolha vale até que a situação que aciona a rotina aconteça de novo.</string>
+    <string name="routines_unsupported">Estes AirPods não têm configurações que uma rotina possa alterar.</string>
+    <string name="routines_tile_on">Ativas: %1$d</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_alerts_channel">Pin yếu</string>
+    <string name="battery_alerts_channel_description">Cảnh báo khi một bên AirPod hoặc hộp sạc sắp hết pin.</string>
+    <string name="battery_alerts_toggle">Thông báo pin yếu</string>
+    <string name="battery_alerts_toggle_description">Thông báo một lần ở mức 20 và 10 phần trăm cho mỗi AirPod và hộp sạc.</string>
+    <string name="battery_alert_title_left">Pin AirPod trái yếu</string>
+    <string name="battery_alert_title_right">Pin AirPod phải yếu</string>
+    <string name="battery_alert_title_case">Pin hộp sạc yếu</string>
+    <string name="battery_alert_text">Còn %1$d%% pin</string>
+</resources>

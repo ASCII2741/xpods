@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="head_tracking_compat_title">Uyumluluk modu</string>
+    <string name="head_tracking_compat_description">Kafa takibini başlatmak ve durdurmak için alternatif komutlar gönderir. Kafa takibi başlamıyorsa bunu değiştirin.</string>
+    <string name="activity_live">Canlı</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">Süre %1$s</string>
+    <string name="head_tracking_velocity">Hız</string>
+    <string name="head_tracking_axis_horizontal">Yatay</string>
+    <string name="head_tracking_axis_vertical">Dikey</string>
+    <string name="head_tracking_test_gestures">Kafa hareketlerini test et</string>
+    <string name="head_tracking_gesture_yes">\"Evet\" hareketi algılandı.</string>
+    <string name="head_tracking_gesture_no">\"Hayır\" hareketi algılandı.</string>
+</resources>

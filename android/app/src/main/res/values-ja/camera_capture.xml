@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_permission">AirPodsを使ってここで写真や動画を撮影するには、カメラへのアクセスを許可してください。撮影した写真や動画は、Xpodsがギャラリーに保存します。</string>
+    <string name="capture_allow">カメラへのアクセスを許可</string>
+    <string name="capture_unavailable">カメラを利用できません</string>
+    <string name="capture_retry">再試行</string>
+    <string name="capture_photo_mode">写真</string>
+    <string name="capture_video_mode">動画</string>
+    <string name="capture_flip">カメラを切り替え</string>
+    <string name="capture_photo">写真を撮影</string>
+    <string name="capture_record">録画を開始</string>
+    <string name="capture_stop">録画を停止</string>
+    <string name="capture_elapsed">%1$02d:%2$02d</string>
+    <string name="capture_audio">音声を録音</string>
+    <string name="capture_muted">マイクへのアクセスが拒否されました。動画に音声は入りません。</string>
+    <string name="capture_gesture_hint">左右どちらのステム（軸部分）でも、写真の撮影や、動画の開始・停止ができます。カメラ画面を離れると、選択したジェスチャは通常の動作に戻ります。</string>
+    <string name="capture_saved">DCIM/Xpodsに保存しました</string>
+    <string name="capture_failed">撮影した内容を保存できませんでした。カメラへのアクセスと空き容量を確認してください。</string>
+    <string name="capture_in_app_note">カメラリモートは、このアプリ内カメラで機能します。動画の音声には、スマートフォンで選択されているマイクが使用されます。</string>
+    <string name="capture_not_connected">AirPodsが接続されていません。画面上のボタンを使用してください。</string>
+</resources>

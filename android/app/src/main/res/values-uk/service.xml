@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_service_name">Фонова служба</string>
+    <string name="channel_service_description">Підтримує підключення Xpods до ваших AirPods. Це сповіщення можна приховати.</string>
+    <string name="channel_status_name">Стан AirPods</string>
+    <string name="channel_status_description">Заряд і режим прослуховування, поки ваші AirPods підключені.</string>
+    <string name="service_running_title">Xpods працює</string>
+    <string name="service_running_text">Натисніть, щоб приховати це сповіщення.</string>
+    <string name="status_part">%1$s %2$d%%</string>
+    <string name="status_part_charging">%1$s %2$d%%, заряджається</string>
+    <string name="status_public_title">AirPods підключені</string>
+    <string name="status_reconnect">Перепідключитися</string>
+    <string name="audio_hint_title">Керування гучністю призупинено</string>
+    <string name="audio_hint_text">Після перезапуску телефона система Android призупиняє його, доки ви один раз не відкриєте Xpods. Натисніть, щоб відкрити.</string>
+    <string name="toast_connect_failed">Не вдалося підключитися до ваших AirPods.</string>
+    <string name="toast_call_answered">Дзвінок прийнято</string>
+    <string name="toast_call_answer_failed">Не вдалося відповісти на дзвінок.</string>
+    <string name="toast_call_declined">Дзвінок відхилено</string>
+    <string name="toast_call_decline_failed">Не вдалося відхилити дзвінок.</string>
+    <string name="other_device">іншого пристрою</string>
+    <string name="widget_battery_part">%1$s: %2$d%%</string>
+    <string name="widget_phone">Телефон</string>
+</resources>

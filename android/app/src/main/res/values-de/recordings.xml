@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recordings_save">Speichern</string>
+    <string name="recordings_export">Exportieren…</string>
+    <string name="recordings_no_space">Diese Aufnahme konnte nicht in der App gespeichert werden. Gib Speicherplatz frei, lösche alte Aufnahmen oder speichere diese Aufnahme mit „Exportieren“ an einem anderen Ort.</string>
+    <string name="recordings_saved">Gespeicherte Aufnahmen</string>
+    <string name="recordings_empty">Noch keine gespeicherten Aufnahmen. Nimm oben einen Clip auf und tippe auf „Speichern“, um ihn hier zu behalten.</string>
+    <string name="recordings_entry">%1$s · %2$s</string>
+    <string name="recordings_playing">%1$s · Wiedergabe</string>
+    <string name="recordings_paused">%1$s · Pausiert</string>
+    <string name="recordings_total_size">Aufnahmen belegen %1$s auf diesem Telefon. Sie bleiben auf diesem Gerät und werden nicht in Back-ups aufgenommen.</string>
+    <string name="recordings_actions">Weitere Aktionen</string>
+    <string name="recordings_share">Teilen</string>
+    <string name="recordings_share_title">Aufnahme teilen</string>
+    <string name="recordings_share_error">Es ist keine App verfügbar, um diese Aufnahme zu teilen.</string>
+    <string name="recordings_rename">Umbenennen</string>
+    <string name="recordings_rename_title">Aufnahme umbenennen</string>
+    <string name="recordings_name_hint">Name</string>
+    <string name="recordings_name_invalid">Gib einen Namen ohne Schrägstriche ein.</string>
+    <string name="recordings_rename_error">Diese Aufnahme konnte nicht umbenannt werden.</string>
+    <string name="recordings_delete">Löschen</string>
+    <string name="recordings_delete_title">Aufnahme löschen?</string>
+    <string name="recordings_delete_message">„%1$s“ wird von diesem Telefon entfernt. Das kann nicht rückgängig gemacht werden.</string>
+    <string name="recordings_delete_error">Diese Aufnahme konnte nicht gelöscht werden.</string>
+    <string name="recordings_play_error">Diese Aufnahme kann nicht abgespielt werden.</string>
+</resources>

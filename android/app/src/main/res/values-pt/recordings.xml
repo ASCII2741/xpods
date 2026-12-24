@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recordings_save">Salvar</string>
+    <string name="recordings_export">Exportar…</string>
+    <string name="recordings_no_space">Não foi possível manter esta gravação no aplicativo. Libere armazenamento ou exclua gravações antigas, ou use Exportar para salvá-la em outro lugar.</string>
+    <string name="recordings_saved">Gravações salvas</string>
+    <string name="recordings_empty">Nenhuma gravação salva ainda. Grave um clipe acima e toque em Salvar para mantê-lo aqui.</string>
+    <string name="recordings_entry">%1$s · %2$s</string>
+    <string name="recordings_playing">%1$s · Reproduzindo</string>
+    <string name="recordings_paused">%1$s · Em pausa</string>
+    <string name="recordings_total_size">As gravações usam %1$s neste telefone. Elas ficam neste dispositivo e não são incluídas no backup.</string>
+    <string name="recordings_actions">Mais ações</string>
+    <string name="recordings_share">Compartilhar</string>
+    <string name="recordings_share_title">Compartilhar gravação</string>
+    <string name="recordings_share_error">Nenhum aplicativo está disponível para compartilhar esta gravação.</string>
+    <string name="recordings_rename">Renomear</string>
+    <string name="recordings_rename_title">Renomear gravação</string>
+    <string name="recordings_name_hint">Nome</string>
+    <string name="recordings_name_invalid">Digite um nome sem barras.</string>
+    <string name="recordings_rename_error">Não foi possível renomear esta gravação.</string>
+    <string name="recordings_delete">Excluir</string>
+    <string name="recordings_delete_title">Excluir gravação?</string>
+    <string name="recordings_delete_message">“%1$s” será removida deste telefone. Essa ação não pode ser desfeita.</string>
+    <string name="recordings_delete_error">Não foi possível excluir esta gravação.</string>
+    <string name="recordings_play_error">Não é possível reproduzir esta gravação.</string>
+</resources>

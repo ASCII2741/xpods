@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eq_preset_bass">低音增强</string>
+    <string name="eq_preset_vocal">人声</string>
+    <string name="eq_preset_treble">高音增强</string>
+    <string name="sleep_timer">睡眠定时器</string>
+    <string name="sleep_timer_minutes">%1$d 分钟</string>
+    <string name="sleep_timer_stops_in">%1$d 分钟后停止</string>
+    <string name="sleep_timer_cancel">取消定时</string>
+    <string name="sleep_timer_note">时间到后，会暂停正在播放的内容。</string>
+    <string name="sleep_timer_notification">时间到后会暂停播放。</string>
+</resources>

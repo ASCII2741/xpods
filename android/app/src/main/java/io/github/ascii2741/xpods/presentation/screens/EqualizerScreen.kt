@@ -26,6 +26,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.Orientation
 import androidx.compose.foundation.gestures.draggable
 import androidx.compose.foundation.gestures.rememberDraggableState
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsDraggedAsState
 import androidx.compose.foundation.layout.Arrangement
@@ -83,6 +84,7 @@ import androidx.compose.ui.util.lerp
 import kotlinx.coroutines.FlowPreview
 import kotlinx.coroutines.flow.debounce
 import io.github.ascii2741.xpods.R
+import io.github.ascii2741.xpods.data.EqPresets
 import io.github.ascii2741.xpods.presentation.XpodsIcons
 import io.github.ascii2741.xpods.presentation.components.StyledButton
 import io.github.ascii2741.xpods.presentation.theme.Xpods
@@ -205,6 +207,31 @@ fun EqualizerScreen(
                 modifier = Modifier.fillMaxWidth(),
                 verticalArrangement = Arrangement.spacedBy(XpodsDimens.cardGap)
             ) {
+                val current = EqPresets.matching(customEq.low, customEq.mid, customEq.high)
+                Row(
+                    modifier = Modifier
+                        .horizontalScroll(rememberScrollState())
+                        .selectableGroup(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    EqPresets.BUILT_IN.forEach { preset ->
+                        EqualizerPresetChip(
+                            label = stringResource(
+                                when (preset.id) {
+                                    "bass" -> R.string.eq_preset_bass
+                                    "vocal" -> R.string.eq_preset_vocal
+                                    else -> R.string.eq_preset_treble
+                                }
+                            ),
+                            selected = preset == current,
+                            onClick = {
+                                offsets[0].floatValue = lerp(maxOffset, -maxOffset, preset.low / 100f)
+                                offsets[1].floatValue = lerp(maxOffset, -maxOffset, preset.mid / 100f)
+                                offsets[2].floatValue = lerp(maxOffset, -maxOffset, preset.high / 100f)
+                            }
+                        )
+                    }
+                }
 
                 EqualizerCard(
                     lowOffset = offsets[0],

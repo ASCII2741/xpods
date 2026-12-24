@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="airpods_recorder">AirPods ses kaydedici</string>
+    <string name="airpods_recorder_experimental">Deneysel</string>
+    <string name="airpods_recorder_intro">Müzik dinlerken AirPods\'unuzun mikrofonuyla kayıt yapın. Bu pencereyi açık tutun. Uygulamadan çıktığınızda kayıt durur. Pencereyi kapatmadan önce WAV dosyasını kaydedin.</string>
+    <string name="airpods_recorder_permission">Mikrofona izin ver</string>
+    <string name="airpods_recorder_start">Kayda başla</string>
+    <string name="airpods_recorder_stop">Durdur</string>
+    <string name="airpods_recorder_discard">Sil</string>
+    <string name="airpods_recorder_save">WAV kaydet</string>
+    <string name="airpods_recorder_waiting">AirPods\'unuzdan ses bekleniyor…</string>
+    <string name="airpods_recorder_active">Kaydediliyor · %1$02d:%2$02d</string>
+    <string name="airpods_recorder_ready">Kayıt durdu. %1$d saniyelik klibinizi kaydedin veya silin.</string>
+    <string name="airpods_recorder_saving">Kaydınız kaydediliyor…</string>
+    <string name="airpods_recorder_permission_error">Kayda başlamadan önce Android ayarlarından mikrofon erişimine izin verin, mikrofonu sessizden çıkarın ve devam eden bir arama varsa sonlandırın.</string>
+    <string name="airpods_recorder_no_audio">Ses alınmadı. AirPods\'unuzun bağlı ve kulağınızda olduğundan emin olun, ardından tekrar deneyin.</string>
+    <string name="airpods_recorder_failed">Kayıt başarısız oldu. Bağlantıyı, kullanılabilir depolama alanını ve telefonunuzun AAC-ELD desteğini kontrol edin.</string>
+    <string name="airpods_recorder_save_error">Bu dosya kaydedilemedi. Başka bir konum seçin veya tekrar deneyin.</string>
+    <string name="airpods_recorder_ended_early">Kayıt erken sona erdi. O ana kadar alınan ses saklandı.</string>
+    <string name="airpods_recorder_no_space">Kayıt için yeterli boş depolama alanı yok.</string>
+</resources>

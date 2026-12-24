@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_anc_label">소음 제어</string>
+    <string name="tile_conversation_awareness">대화 인지</string>
+    <string name="tile_camera">카메라 리모컨</string>
+    <string name="tile_mode_off">끔</string>
+    <string name="tile_mode_transparency">주변음 허용</string>
+    <string name="tile_mode_adaptive">적응형</string>
+    <string name="tile_mode_noise_cancellation">노이즈 캔슬링</string>
+    <string name="tile_disconnected">연결 해제됨</string>
+    <string name="tile_not_supported">지원되지 않음</string>
+    <string name="shortcut_camera_short">카메라</string>
+    <string name="shortcut_camera_long">카메라 리모컨</string>
+    <string name="shortcut_heart_rate_short">심박수</string>
+    <string name="shortcut_heart_rate_long">심박수 측정</string>
+    <string name="shortcut_find_short">찾기</string>
+    <string name="shortcut_find_long">AirPods 찾기</string>
+</resources>

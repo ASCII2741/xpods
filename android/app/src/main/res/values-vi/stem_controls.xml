@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stem_controls_title">Điều khiển</string>
+    <string name="stem_press_once">Nhấn một lần</string>
+    <string name="stem_press_twice">Nhấn hai lần</string>
+    <string name="stem_press_three">Nhấn ba lần</string>
+    <string name="stem_press_hold">Nhấn và giữ</string>
+    <string name="stem_action_play_pause">Phát/Tạm dừng</string>
+    <string name="stem_action_next">Bài tiếp theo</string>
+    <string name="stem_action_previous">Bài trước</string>
+    <string name="stem_action_cycle">Chuyển chế độ nghe</string>
+    <string name="stem_action_conversation">Bật/tắt Nhận biết cuộc hội thoại</string>
+    <string name="stem_action_battery">Đọc mức pin</string>
+    <string name="stem_action_assistant">Trợ lý kỹ thuật số</string>
+    <string name="stem_action_none">Không làm gì</string>
+    <string name="stem_once_note">Cũng dùng để trả lời cuộc gọi</string>
+    <string name="stem_assistant_note">Chỉ mở nếu Xpods có quyền “Hiện trên các ứng dụng khác” hoặc nếu “Duy trì kết nối trong nền” đang bật trong phần Cài đặt.</string>
+    <string name="stem_cycle_title">Chế độ nghe</string>
+    <string name="stem_cycle_note">Mỗi lần nhấn sẽ chuyển giữa các chế độ đang bật. Luôn có ít nhất hai chế độ được bật.</string>
+    <string name="stem_call_note">Khi có cuộc gọi, các thao tác nhấn vẫn dùng để trả lời, tắt tiếng và kết thúc cuộc gọi như bình thường.</string>
+    <string name="stem_reset">Đặt lại về mặc định</string>
+</resources>

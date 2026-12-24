@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spatial_audio">空间音频</string>
+    <string name="spatial_on">已为多声道媒体打开</string>
+    <string name="spatial_on_stereo">已为立体声和多声道媒体打开</string>
+    <string name="spatial_on_other">已打开</string>
+    <string name="spatial_off">已关闭</string>
+    <string name="spatial_unavailable">不适用于当前的音频输出</string>
+    <string name="spatial_unsupported">这部手机不支持</string>
+    <string name="spatial_unknown">Android 未报告状态</string>
+    <string name="spatial_head_tracking_note">在 Android 上，带头部跟踪的空间音频需要 root 权限。</string>
+    <string name="spatial_head_tracker_available">Android 报告当前的音频输出带有头部跟踪器。</string>
+    <string name="posture_title">姿势</string>
+    <string name="posture_neck_angle">颈部角度</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">开始头部跟踪即可查看颈部角度。</string>
+    <string name="posture_calibrate_hint">请坐直，目视正前方，然后点按“校准坐直姿势”。</string>
+    <string name="posture_waiting">正在等待头部跟踪数据。请继续目视正前方。</string>
+    <string name="posture_no_data">没有头部跟踪数据。请检查 AirPods 是否戴在耳中。</string>
+    <string name="posture_calibrate">校准坐直姿势</string>
+    <string name="posture_slouch_warning">你的头部向下倾斜超过 %1$d° 已有 %2$d 秒。请坐直并抬起头。</string>
+    <string name="posture_note">正值表示头部从校准位置向下倾斜。仅在此页面打开时测量，不会在后台跟踪任何内容。</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eq_preset_bass">Tăng âm trầm</string>
+    <string name="eq_preset_vocal">Giọng hát</string>
+    <string name="eq_preset_treble">Tăng âm cao</string>
+    <string name="sleep_timer">Hẹn giờ ngủ</string>
+    <string name="sleep_timer_minutes">%1$d phút</string>
+    <string name="sleep_timer_stops_in">Dừng sau %1$d phút</string>
+    <string name="sleep_timer_cancel">Hủy hẹn giờ</string>
+    <string name="sleep_timer_note">Tạm dừng nội dung đang phát khi hết giờ.</string>
+    <string name="sleep_timer_notification">Tạm dừng phát khi hết giờ.</string>
+</resources>

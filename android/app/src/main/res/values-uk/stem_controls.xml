@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stem_controls_title">Керування натисканням</string>
+    <string name="stem_press_once">Натиснути один раз</string>
+    <string name="stem_press_twice">Натиснути двічі</string>
+    <string name="stem_press_three">Натиснути тричі</string>
+    <string name="stem_press_hold">Натиснути й утримувати</string>
+    <string name="stem_action_play_pause">Відтворення/пауза</string>
+    <string name="stem_action_next">Наступний трек</string>
+    <string name="stem_action_previous">Попередній трек</string>
+    <string name="stem_action_cycle">Змінити режим прослуховування</string>
+    <string name="stem_action_conversation">Увімкнути/вимкнути Виявлення Розмови</string>
+    <string name="stem_action_battery">Озвучити рівень заряду</string>
+    <string name="stem_action_assistant">Цифровий помічник</string>
+    <string name="stem_action_none">Нічого не робити</string>
+    <string name="stem_once_note">Також відповідає на дзвінки</string>
+    <string name="stem_assistant_note">Відкривається, лише якщо Xpods має дозвіл «Показувати поверх інших додатків» або якщо в налаштуваннях увімкнено «Підтримувати підключення у фоні».</string>
+    <string name="stem_cycle_title">Режими прослуховування</string>
+    <string name="stem_cycle_note">Натискання по черзі перемикає ввімкнені режими. Принаймні два з них залишаються ввімкненими.</string>
+    <string name="stem_call_note">Під час дзвінка натисканнями, як завжди, можна відповісти, вимкнути мікрофон і завершити розмову.</string>
+    <string name="stem_reset">Скинути до стандартних налаштувань</string>
+</resources>

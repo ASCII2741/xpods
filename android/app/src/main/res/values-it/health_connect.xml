@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="health_rationale_title">Come Xpods usa Health Connect</string>
+    <string name="health_rationale_body">Xpods scrive in Health Connect solo dopo che hai attivato \"Salva in Health Connect\" nella schermata \"Frequenza cardiaca\".\n\nCosa viene scritto: la frequenza cardiaca misurata dai tuoi AirPods, salvata come un record per ogni minuto di misurazione, e gli allenamenti che registri in Xpods, con ora di inizio, ora di fine e tipo. Ogni record indica il modello dei tuoi AirPods come dispositivo di origine.\n\nXpods chiede solo l\'autorizzazione di scrittura. Non legge alcun dato da Health Connect, e Xpods stesso non carica nulla online. Quali altre app possono leggere questi dati lo decidi tu, in Health Connect.\n\nPer interrompere, disattiva \"Salva in Health Connect\" o rimuovi le autorizzazioni di Xpods in Health Connect. I dati già scritti restano in Health Connect finché non li elimini da lì.\n\nLe letture della frequenza cardiaca di Xpods sono solo a scopo di fitness e non sono misurazioni mediche.</string>
+    <string name="health_connect_toggle">Salva in Health Connect</string>
+    <string name="health_connect_unavailable">Health Connect non è disponibile su questo dispositivo. Richiede Android 14 o versioni successive.</string>
+    <string name="health_connect_grant">Consenti l\'accesso in Health Connect</string>
+</resources>

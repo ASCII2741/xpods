@@ -40,12 +40,23 @@ private const val TAG = "BatteryWidget"
 /** Shown under each AirPods ring while Xpods has no connection. */
 private const val NO_VALUE = "–"
 
-/** (text, progress ring, charging icon) of the left bud, the right bud and the case. */
-private val AIRPODS_VIEWS = listOf(
-    Triple(R.id.left_battery_widget, R.id.left_battery_progress, R.id.left_charging_icon),
-    Triple(R.id.right_battery_widget, R.id.right_battery_progress, R.id.right_charging_icon),
-    Triple(R.id.case_battery_widget, R.id.case_battery_progress, R.id.case_charging_icon)
+/** Name to (text, progress ring, charging icon) of the left bud, the right bud and the case. */
+private val AIRPODS_VIEWS = mapOf(
+    R.string.left to Triple(R.id.left_battery_widget, R.id.left_battery_progress, R.id.left_charging_icon),
+    R.string.right to Triple(R.id.right_battery_widget, R.id.right_battery_progress, R.id.right_charging_icon),
+    R.string.case_alt to Triple(R.id.case_battery_widget, R.id.case_battery_progress, R.id.case_charging_icon)
 )
+
+/**
+ * What a screen reader says for one level: a bare percentage does not say whose it is. Every update
+ * has to set it, because a widget keeps the description of the update before.
+ */
+internal fun Context.spokenBattery(label: Int, level: Int?): String =
+    if (level == null) {
+        getString(R.string.home_battery_unknown, getString(label))
+    } else {
+        getString(R.string.widget_battery_part, getString(label), level)
+    }
 
 class BatteryWidget : AppWidgetProvider() {
     override fun onUpdate(
@@ -90,8 +101,10 @@ class BatteryWidget : AppWidgetProvider() {
                 )
             )
 
-            for ((text, progress, chargingIcon) in AIRPODS_VIEWS) {
+            for ((label, views) in AIRPODS_VIEWS) {
+                val (text, progress, chargingIcon) = views
                 setTextViewText(text, NO_VALUE)
+                setContentDescription(text, context.spokenBattery(label, null))
                 setProgressBar(progress, 100, 0, false)
                 setViewVisibility(chargingIcon, View.GONE)
             }
@@ -114,6 +127,9 @@ class BatteryWidget : AppWidgetProvider() {
                     ?.getIntProperty(BatteryManager.BATTERY_PROPERTY_STATUS) ==
                     BatteryManager.BATTERY_STATUS_CHARGING
                 setTextViewText(R.id.phone_battery_widget, level?.let { "$it%" } ?: NO_VALUE)
+                setContentDescription(
+                    R.id.phone_battery_widget, context.spokenBattery(R.string.widget_phone, level)
+                )
                 setProgressBar(R.id.phone_battery_progress, 100, level ?: 0, false)
                 setViewVisibility(
                     R.id.phone_charging_icon,

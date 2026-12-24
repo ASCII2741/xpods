@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_anc_label">リスニングモード</string>
+    <string name="tile_conversation_awareness">会話感知</string>
+    <string name="tile_camera">カメラリモート</string>
+    <string name="tile_mode_off">オフ</string>
+    <string name="tile_mode_transparency">外部音取り込み</string>
+    <string name="tile_mode_adaptive">適応型</string>
+    <string name="tile_mode_noise_cancellation">ノイズキャンセリング</string>
+    <string name="tile_disconnected">未接続</string>
+    <string name="tile_not_supported">非対応</string>
+    <string name="shortcut_camera_short">カメラ</string>
+    <string name="shortcut_camera_long">カメラリモート</string>
+    <string name="shortcut_heart_rate_short">心拍数</string>
+    <string name="shortcut_heart_rate_long">心拍数を測定</string>
+    <string name="shortcut_find_short">探す</string>
+    <string name="shortcut_find_long">AirPodsを探す</string>
+</resources>

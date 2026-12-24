@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="health_rationale_title">Як Xpods використовує Health Connect</string>
+    <string name="health_rationale_body">Xpods записує дані в Health Connect лише після того, як ви ввімкнете «Зберігати в Health Connect» на екрані «Пульс».\n\nЩо записується: пульс, виміряний вашими AirPods (один запис на кожну хвилину вимірювання), і тренування, які ви записуєте в Xpods, із часом початку, часом завершення й типом. У кожному записі як пристрій-джерело вказано модель ваших AirPods.\n\nXpods просить лише дозвіл на запис. Він не читає жодних даних із Health Connect, і сам Xpods нічого не вивантажує в інтернет. Які ще додатки можуть читати ці дані, вирішуєте ви в Health Connect.\n\nЩоб припинити запис, вимкніть «Зберігати в Health Connect» або скасуйте дозволи Xpods у Health Connect. Уже записані дані залишаються в Health Connect, доки ви їх там не видалите.\n\nПоказники пульсу з Xpods призначені лише для фітнесу й не є медичними вимірюваннями.</string>
+    <string name="health_connect_toggle">Зберігати в Health Connect</string>
+    <string name="health_connect_unavailable">Health Connect недоступний на цьому пристрої. Потрібна версія Android 14 або новіша.</string>
+    <string name="health_connect_grant">Надати доступ у Health Connect</string>
+</resources>

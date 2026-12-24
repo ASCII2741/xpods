@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="health_rationale_title">Cách Xpods sử dụng Health Connect</string>
+    <string name="health_rationale_body">Xpods chỉ ghi dữ liệu vào Health Connect sau khi bạn bật “Lưu vào Health Connect” trên màn hình Nhịp tim.\n\nNhững gì được ghi: nhịp tim do AirPods đo, được lưu thành một bản ghi cho mỗi phút đo, và các bài tập bạn ghi lại trong Xpods, kèm thời gian bắt đầu, thời gian kết thúc và loại bài tập. Mỗi bản ghi nêu mẫu AirPods của bạn là thiết bị nguồn.\n\nXpods chỉ yêu cầu quyền ghi. Xpods không đọc bất kỳ dữ liệu nào từ Health Connect và bản thân Xpods không tải bất cứ thứ gì lên. Bạn quyết định những ứng dụng nào khác có thể đọc dữ liệu này trong Health Connect.\n\nĐể dừng, hãy tắt “Lưu vào Health Connect” hoặc xóa quyền truy cập của Xpods trong Health Connect. Dữ liệu đã ghi vẫn nằm trong Health Connect cho đến khi bạn xóa ở đó.\n\nChỉ số nhịp tim từ Xpods chỉ dùng cho mục đích tập luyện và không phải là số đo y tế.</string>
+    <string name="health_connect_toggle">Lưu vào Health Connect</string>
+    <string name="health_connect_unavailable">Health Connect không có trên thiết bị này. Cần có Android 14 trở lên.</string>
+    <string name="health_connect_grant">Cho phép truy cập trong Health Connect</string>
+</resources>

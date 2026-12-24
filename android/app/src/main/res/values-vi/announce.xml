@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="announce_unavailable_play">Tính năng Đọc thông báo không có trong phiên bản này.</string>
+    <string name="announce_toggle">Đọc thông báo</string>
+    <string name="announce_toggle_description">Trong khi bạn đeo AirPods, Xpods sẽ đọc to qua tai nghe các thông báo mới từ những ứng dụng bạn chọn.</string>
+    <string name="announce_access_title">Quyền truy cập thông báo</string>
+    <string name="announce_access_allowed">Đã cho phép</string>
+    <string name="announce_disclosure">Để đọc to thông báo, Xpods cần quyền truy cập thông báo. Quyền này cho phép Xpods xem các thông báo trên điện thoại này. Xpods chỉ đọc to thông báo từ những ứng dụng bạn đánh dấu, chỉ đọc qua AirPods của bạn và không giữ lại gì sau đó. Với quyền này, Xpods cũng nhận biết cuộc gọi đang đổ chuông trong các ứng dụng khác, như WhatsApp hoặc Telegram, để bạn có thể trả lời hoặc từ chối bằng cách gật đầu hoặc lắc đầu trong khi đeo AirPods; bạn có thể tắt tính năng đó trên màn hình này. Nội dung thông báo không bao giờ được ghi vào nhật ký, lưu lại hay gửi đi bất cứ đâu; nội dung đó chỉ nằm trên điện thoại này.</string>
+    <string name="announce_grant_access">Cho phép truy cập thông báo</string>
+    <string name="announce_restricted_settings_hint">Nếu nút chuyển của Xpods bị mờ, hãy mở Thông tin ứng dụng, nhấn vào trình đơn ở góc trên cùng, chọn “Cho phép các chế độ cài đặt bị hạn chế”, rồi thử lại.</string>
+    <string name="announce_open_app_info">Mở Thông tin ứng dụng</string>
+    <string name="announce_settings_unavailable">Không thể mở phần cài đặt hệ thống.</string>
+    <string name="announce_options_title">Tùy chọn</string>
+    <string name="announce_sender_only">Chỉ đọc tên người gửi</string>
+    <string name="announce_sender_only_description">Đọc tên ứng dụng và người gửi, không đọc nội dung tin nhắn.</string>
+    <string name="announce_only_locked">Chỉ khi điện thoại đang khóa</string>
+    <string name="announce_only_locked_description">Giữ im lặng khi bạn đang dùng điện thoại.</string>
+    <string name="announce_gestures">Cử chỉ đầu</string>
+    <string name="announce_gestures_mark_read">Lắc đầu để đóng thông báo. Gật đầu để đánh dấu là đã đọc.</string>
+    <string name="announce_gestures_open">Lắc đầu để đóng thông báo. Gật đầu để mở ứng dụng.</string>
+    <string name="announce_gestures_dismiss_only">Lắc đầu để đóng thông báo.</string>
+    <string name="announce_nod_title">Khi bạn gật đầu</string>
+    <string name="announce_nod_mark_read">Đánh dấu là đã đọc</string>
+    <string name="announce_nod_open">Mở ứng dụng</string>
+    <string name="announce_nod_none">Không làm gì</string>
+    <string name="announce_nod_description">“Đánh dấu là đã đọc” chỉ hoạt động với những ứng dụng có tùy chọn này trong thông báo. Android có thể không cho phép mở ứng dụng khi điện thoại đang khóa hoặc khi Xpods chạy trong nền.</string>
+    <string name="announce_calls_title">Cuộc gọi từ ứng dụng khác</string>
+    <string name="announce_call_gestures">Trả lời bằng cử chỉ đầu</string>
+    <string name="announce_call_gestures_description">Khi có cuộc gọi từ ứng dụng khác, như WhatsApp hoặc Telegram, đổ chuông trong lúc bạn đeo AirPods, hãy gật đầu để trả lời hoặc lắc đầu để từ chối. Hoạt động ngay cả khi Đọc thông báo đang tắt. Cần có quyền truy cập thông báo và bật Cử chỉ đầu.</string>
+    <string name="announce_apps_title">Ứng dụng</string>
+    <string name="announce_apps_description">Chỉ đọc to thông báo từ những ứng dụng bạn đánh dấu. Những ứng dụng gửi thông báo gần đây được liệt kê trước.</string>
+    <string name="announce_apps_loading">Đang tải ứng dụng…</string>
+    <string name="announce_apps_empty">Không tìm thấy ứng dụng nào.</string>
+    <string name="announce_apps_none_ticked">Hãy đánh dấu ít nhất một ứng dụng. Trước đó, sẽ không có gì được đọc to.</string>
+    <string name="announce_conditions_note">Thông báo chỉ được đọc khi AirPods đang kết nối với Xpods, có ít nhất một AirPod trong tai bạn và âm thanh được phát qua AirPods. Các thông báo im lặng và bị ẩn, thông báo lặp lại nội dung đã đọc, thông báo đang diễn ra, cuộc gọi và báo thức sẽ được bỏ qua. Xpods cũng tuân theo chế độ Không làm phiền.</string>
+    <string name="announce_background_note">Sau khi điện thoại khởi động lại hoặc Xpods được cập nhật, Android có thể chặn việc đọc thông báo cho đến khi bạn mở Xpods một lần.</string>
+    <string name="announce_unknown_app">Thông báo</string>
+</resources>

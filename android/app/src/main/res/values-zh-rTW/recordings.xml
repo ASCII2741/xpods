@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recordings_save">儲存</string>
+    <string name="recordings_export">匯出…</string>
+    <string name="recordings_no_space">無法將這段錄音保留在應用程式中。請釋出一些儲存空間或刪除舊錄音，或使用「匯出」將錄音儲存到其他位置。</string>
+    <string name="recordings_saved">已儲存的錄音</string>
+    <string name="recordings_empty">還沒有已儲存的錄音。請在上方錄製一段，然後輕觸「儲存」即可保留在這裡。</string>
+    <string name="recordings_entry">%1$s · %2$s</string>
+    <string name="recordings_playing">%1$s · 播放中</string>
+    <string name="recordings_paused">%1$s · 已暫停</string>
+    <string name="recordings_total_size">錄音在這支手機上佔用 %1$s。錄音只會留在這部裝置上，不會備份。</string>
+    <string name="recordings_actions">更多動作</string>
+    <string name="recordings_share">分享</string>
+    <string name="recordings_share_title">分享錄音</string>
+    <string name="recordings_share_error">沒有應用程式可以分享這段錄音。</string>
+    <string name="recordings_rename">重新命名</string>
+    <string name="recordings_rename_title">重新命名錄音</string>
+    <string name="recordings_name_hint">名稱</string>
+    <string name="recordings_name_invalid">請輸入不含斜線的名稱。</string>
+    <string name="recordings_rename_error">無法重新命名這段錄音。</string>
+    <string name="recordings_delete">刪除</string>
+    <string name="recordings_delete_title">要刪除錄音嗎？</string>
+    <string name="recordings_delete_message">「%1$s」將從這支手機移除。這項操作無法復原。</string>
+    <string name="recordings_delete_error">無法刪除這段錄音。</string>
+    <string name="recordings_play_error">無法播放這段錄音。</string>
+</resources>

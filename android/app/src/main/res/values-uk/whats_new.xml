@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="whats_new_1_title">Новий головний екран</string>
+    <string name="whats_new_1_body">Заряд і час, що залишився, режим прослуховування та ваші інструменти — на одному екрані. Налаштування AirPods і налаштування додатка мають окремі вкладки.</string>
+    <string name="whats_new_2_title">Сценарії</string>
+    <string name="whats_new_2_body">Нехай Xpods сам перемикає режим прослуховування або Виявлення Розмови під час дзвінків, а також коли ви виймаєте один AirPod чи вставляєте AirPods у вуха.</string>
+    <string name="whats_new_3_title">Керування на ваш смак</string>
+    <string name="whats_new_3_body">Виберіть, що роблять подвійне й потрійне натискання та натискання з утриманням на кожному AirPod.</string>
+    <string name="whats_new_4_title">Залишилося часу</string>
+    <string name="whats_new_4_body">Після одного сеансу прослуховування Xpods показує, на скільки вистачить заряду і як ви користуєтеся AirPods.</string>
+    <string name="whats_new_5_title">Залишається на звʼязку</string>
+    <string name="whats_new_5_body">Якщо AirPods не відповідають, Xpods пробує ще раз, а сповіщення показує режим прослуховування й кнопки, щоб його змінити.</string>
+    <string name="whats_new_6_title">Що ще нового</string>
+    <string name="whats_new_6_body">Таймер сну, готові налаштування еквалайзера та список усіх ваших AirPods.</string>
+    <string name="whats_new_7_title">І далі безкоштовно</string>
+    <string name="whats_new_7_body">Без реклами, без облікового запису, без доступу до інтернету.</string>
+</resources>

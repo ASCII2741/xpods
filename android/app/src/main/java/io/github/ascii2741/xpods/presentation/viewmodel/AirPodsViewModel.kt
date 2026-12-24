@@ -28,6 +28,7 @@ import android.content.pm.PackageManager
 import android.widget.Toast
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.neverEqualPolicy
 import androidx.compose.runtime.setValue
 import androidx.core.content.edit
 import androidx.lifecycle.ViewModel
@@ -57,6 +58,7 @@ import io.github.ascii2741.xpods.data.EffectiveCapabilities
 import io.github.ascii2741.xpods.data.StemAction
 import io.github.ascii2741.xpods.data.XposedRemotePrefProvider
 import io.github.ascii2741.xpods.services.AirPodsService
+import io.github.ascii2741.xpods.services.StemPolicy
 
 @Suppress("ArrayInDataClass")
 data class AirPodsUiState(
@@ -91,8 +93,8 @@ data class AirPodsUiState(
     val automaticEarDetectionEnabled: Boolean = true,
     val automaticConnectionEnabled: Boolean = true,
 
-    val leftAction: StemAction = StemAction.CYCLE_NOISE_CONTROL_MODES,
-    val rightAction: StemAction = StemAction.CYCLE_NOISE_CONTROL_MODES,
+    /** By [StemPolicy.prefKey]; a missing key means the default action. */
+    val stemActions: Map<String, StemAction> = emptyMap(),
 
     val loudSoundReductionEnabled: Boolean = false,
     val transparencyData: ByteArray = byteArrayOf(),
@@ -105,10 +107,17 @@ data class AirPodsUiState(
     val connectionSuccessful: Boolean = false,
 
     val customEq: CustomEq = CustomEq(1, 50, 50, 50) // disabled
-)
+) {
+    /** Whether Off is offered: what the AirPods report, or the saved choice until they have reported it. */
+    val offModeAllowed: Boolean
+        get() = controlStates[ControlCommandIdentifiers.ALLOW_OFF_OPTION]?.firstOrNull()
+            ?.let { it == 0x01.toByte() } ?: offListeningMode
+}
 
-/** Noise Cancellation, Transparency and Adaptive: the same defaults AirPodsService writes on first start. */
-private const val DEFAULT_LONG_PRESS_MODES = 0x0E
+/** The preference of every stem press that can be changed, with its press type. */
+private val STEM_KEYS = listOf(true, false).flatMap { left ->
+    StemPolicy.REMAPPABLE.map { StemPolicy.prefKey(left, it) to it }
+}.toMap()
 
 val demoInstance = AirPodsInstance(
     name = "[DEMO] AirPods Pro",
@@ -157,8 +166,7 @@ val demoState = AirPodsUiState(
     automaticEarDetectionEnabled = true,
     automaticConnectionEnabled = true,
 
-    leftAction = StemAction.CYCLE_NOISE_CONTROL_MODES,
-    rightAction = StemAction.DIGITAL_ASSISTANT,
+    stemActions = mapOf("right_long_press_action" to StemAction.DIGITAL_ASSISTANT),
 
     loudSoundReductionEnabled = true,
 
@@ -200,7 +208,8 @@ class AirPodsViewModel(
     private lateinit var service: AirPodsService
     private lateinit var controlRepo: ControlCommandRepository
 
-    var isReady by mutableStateOf(false)
+    // Setting it again counts as a change, so that the screens read a new service from liveService.
+    var isReady by mutableStateOf(false, neverEqualPolicy())
         private set
 
     internal val liveService: AirPodsService?
@@ -215,13 +224,8 @@ class AirPodsViewModel(
         this.appContext = appContext
 
         observeBroadcasts()
-        loadName()
-        loadInstance()
-        loadSharedPreferences()
         observeAACP()
-        loadCurrentStatus()
-        loadEq()
-        loadATT()
+        loadAll()
         observeATT()
         observeSharedPreferences()
         if (isDemoMode) activateDemoMode()
@@ -246,7 +250,7 @@ class AirPodsViewModel(
         require(mid in 0..100)
         require(high in 0..100)
         val updatedEq = _uiState.value.customEq.copy(low = low, mid = mid, high = high)
-        service.aacpManager.sendCustomEqPacket(updatedEq)
+        liveService?.aacpManager?.sendCustomEqPacket(updatedEq)
         _uiState.update {
             it.copy(
                 customEq = updatedEq
@@ -255,7 +259,7 @@ class AirPodsViewModel(
     }
 
     fun setCustomEqEnabled(enabled: Boolean) {
-        service.aacpManager.sendCustomEqPacket(_uiState.value.customEq.copy(state = if (enabled) 2 else 1))
+        liveService?.aacpManager?.sendCustomEqPacket(_uiState.value.customEq.copy(state = if (enabled) 2 else 1))
         _uiState.update {
             it.copy(
                 customEq = it.customEq.copy(state = if (enabled) 2 else 1)
@@ -277,6 +281,15 @@ class AirPodsViewModel(
         sharedPreferences.unregisterOnSharedPreferenceChangeListener(preferenceListener)
     }
 
+    private fun loadAll() {
+        loadName()
+        loadInstance()
+        loadSharedPreferences()
+        loadCurrentStatus()
+        loadEq()
+        loadATT()
+    }
+
     private fun loadName() {
         val name = sharedPreferences.getString("name", "AirPods Pro")!!
         _uiState.update { it.copy(deviceName = name) }
@@ -286,8 +299,7 @@ class AirPodsViewModel(
             when (key) {
                 "name" -> loadName()
                 "off_listening_mode", "automatic_ear_detection", "automatic_connection_ctrl_cmd",
-                "head_gestures", "left_long_press_action", "right_long_press_action",
-                "dynamic_end_of_charge" -> loadSharedPreferences()
+                "head_gestures", "dynamic_end_of_charge", in STEM_KEYS -> loadSharedPreferences()
                 // Another pair became active: nothing of the previous pair may stay on screen.
                 "mac_address" -> if (!isDemoMode) {
                     loadInstance()
@@ -486,10 +498,9 @@ class AirPodsViewModel(
         val automaticConnectionEnabled =
             sharedPreferences.getBoolean("automatic_connection_ctrl_cmd", true)
         val headGesturesEnabled = sharedPreferences.getBoolean("head_gestures", true)
-        fun longPressAction(key: String) = sharedPreferences.getString(key, null)
-            ?.let { StemAction.fromString(it) } ?: StemAction.CYCLE_NOISE_CONTROL_MODES
-        val leftAction = longPressAction("left_long_press_action")
-        val rightAction = longPressAction("right_long_press_action")
+        val stemActions = STEM_KEYS.mapValues { (key, type) ->
+            StemPolicy.parse(sharedPreferences.getString(key, null), type)
+        }
         val vendorIdHook = xposedRemotePref.getBoolean("vendor_id_hook", false)
         val dynamicEndOfCharge = sharedPreferences.getBoolean("dynamic_end_of_charge", false)
 
@@ -501,8 +512,7 @@ class AirPodsViewModel(
                 automaticEarDetectionEnabled = automaticEarDetectionEnabled,
                 automaticConnectionEnabled = automaticConnectionEnabled,
                 headGesturesEnabled = headGesturesEnabled,
-                leftAction = leftAction,
-                rightAction = rightAction,
+                stemActions = stemActions,
                 vendorIdHook = vendorIdHook,
                 dynamicEndOfCharge = dynamicEndOfCharge,
                 connectionSuccessful = connectionSuccessful,
@@ -682,36 +692,33 @@ class AirPodsViewModel(
     }
 
     fun sendPhoneMediaEQ(eq: FloatArray, phoneByte: Byte, mediaByte: Byte) {
-        service.aacpManager.sendPhoneMediaEQ(eq, phoneByte, mediaByte)
+        liveService?.aacpManager?.sendPhoneMediaEQ(eq, phoneByte, mediaByte)
     }
 
-    fun setLongPressAction(side: String, action: StemAction) {
-        val prefKey = if (side.lowercase() == "left") "left_long_press_action" else "right_long_press_action"
+    /** [prefKey] comes from [StemPolicy.prefKey]. */
+    fun setStemAction(prefKey: String, action: StemAction) {
         if (!isDemoMode) sharedPreferences.edit { putString(prefKey, action.name) }
         _uiState.update {
-            if (side.lowercase() == "left") it.copy(leftAction = action) else it.copy(rightAction = action)
+            it.copy(stemActions = it.stemActions + (prefKey to action))
         }
-    }
-
-    private fun countEnabledModes(byteValue: Int): Int {
-        var count = 0
-        if ((byteValue and 0x01) != 0) count++
-        if ((byteValue and 0x02) != 0) count++
-        if ((byteValue and 0x04) != 0) count++
-        if ((byteValue and 0x08) != 0) count++
-        return count
     }
 
     /** Some AirPods (Pro 3) never report LISTENING_MODE_CONFIGS, so fall back to the last value saved here. */
     fun listeningModeConfigs(state: AirPodsUiState = uiState.value): Int =
         state.controlStates[ControlCommandIdentifiers.LISTENING_MODE_CONFIGS]?.firstOrNull()?.toInt()
-            ?: if (isReady) sharedPreferences.getInt("long_press_byte", DEFAULT_LONG_PRESS_MODES) else DEFAULT_LONG_PRESS_MODES
+            ?: if (isReady) sharedPreferences.getInt("long_press_byte", StemPolicy.DEFAULT_CYCLE_MODES) else StemPolicy.DEFAULT_CYCLE_MODES
 
+    /** [modeBit]: 1 off, 2 noise cancellation, 4 transparency, 8 adaptive. Two modes always stay on. */
     fun toggleListeningMode(modeBit: Int) {
         val currentByte = listeningModeConfigs()
         val newValue = if ((currentByte and modeBit) != 0) {
             val temp = currentByte and modeBit.inv()
-            if (countEnabledModes(temp) >= 2) temp else currentByte
+            val state = uiState.value
+            // Only the modes the user can see count: Off and Adaptive are not always offered.
+            var offered = 0x02 or 0x04
+            if (state.offModeAllowed) offered = offered or 0x01
+            if (Capability.ADAPTIVE_AUDIO in state.capabilities) offered = offered or 0x08
+            if ((temp and offered).countOneBits() >= 2) temp else currentByte
         } else {
             currentByte or modeBit
         }
@@ -722,7 +729,9 @@ class AirPodsViewModel(
     fun disconnect() {
         if (isDemoMode) {
             isDemoMode = false
-            _uiState.update { it.copy(isLocallyConnected = false) }
+            // The demo's values must not pass for settings of the real AirPods.
+            _uiState.value = AirPodsUiState()
+            if (isReady) loadAll()
         } else {
             service.disconnectAirPods()
             if (appContext.checkSelfPermission("android.permission.BLUETOOTH_PRIVILEGED") != PackageManager.PERMISSION_GRANTED) {

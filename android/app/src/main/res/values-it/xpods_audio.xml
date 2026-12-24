@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hearing_aid_enable_title">Attiva Apparecchio Acustico</string>
+    <string name="hearing_aid_enable_message">L\'attivazione di Apparecchio Acustico disattiverà le regolazioni cuffie e la modalità Trasparenza personalizzata.</string>
+    <string name="hearing_aid_enable_confirm">Attiva</string>
+    <string name="eq_recommended_description">I tuoi AirPods usano la loro regolazione audio integrata. Scegli \"Personalizzato\" per regolare bassi, medi e alti.</string>
+</resources>

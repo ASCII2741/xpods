@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="head_tracking_compat_title">Modo de compatibilidade</string>
+    <string name="head_tracking_compat_description">Envia comandos alternativos para iniciar e parar o rastreamento de cabeça. Altere esta opção se o rastreamento de cabeça não iniciar.</string>
+    <string name="activity_live">Ao vivo</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">Duração %1$s</string>
+    <string name="head_tracking_velocity">Velocidade</string>
+    <string name="head_tracking_axis_horizontal">Horizontal</string>
+    <string name="head_tracking_axis_vertical">Vertical</string>
+    <string name="head_tracking_test_gestures">Testar gestos com a cabeça</string>
+    <string name="head_tracking_gesture_yes">Gesto de \"sim\" detectado.</string>
+    <string name="head_tracking_gesture_no">Gesto de \"não\" detectado.</string>
+</resources>

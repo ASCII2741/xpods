@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="head_tracking_compat_title">호환 모드</string>
+    <string name="head_tracking_compat_description">머리 추적을 시작하고 중지할 때 다른 명령을 보냅니다. 머리 추적이 시작되지 않으면 이 설정을 변경하세요.</string>
+    <string name="activity_live">실시간</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">경과 시간 %1$s</string>
+    <string name="head_tracking_velocity">속도</string>
+    <string name="head_tracking_axis_horizontal">수평</string>
+    <string name="head_tracking_axis_vertical">수직</string>
+    <string name="head_tracking_test_gestures">고개 제스처 테스트</string>
+    <string name="head_tracking_gesture_yes">‘예’ 제스처가 감지되었습니다.</string>
+    <string name="head_tracking_gesture_no">‘아니요’ 제스처가 감지되었습니다.</string>
+</resources>

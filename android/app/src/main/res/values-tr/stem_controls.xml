@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stem_controls_title">Kontroller</string>
+    <string name="stem_press_once">Bir kez bas</string>
+    <string name="stem_press_twice">İki kez bas</string>
+    <string name="stem_press_three">Üç kez bas</string>
+    <string name="stem_press_hold">Basılı tut</string>
+    <string name="stem_action_play_pause">Oynat/Duraklat</string>
+    <string name="stem_action_next">Sonraki parça</string>
+    <string name="stem_action_previous">Önceki parça</string>
+    <string name="stem_action_cycle">Dinleme modunu değiştir</string>
+    <string name="stem_action_conversation">Sohbet Farkındalığı\'nı aç/kapat</string>
+    <string name="stem_action_battery">Pil seviyesini söyle</string>
+    <string name="stem_action_assistant">Dijital asistan</string>
+    <string name="stem_action_none">Hiçbir şey yapma</string>
+    <string name="stem_once_note">Aramaları da yanıtlar</string>
+    <string name="stem_assistant_note">Yalnızca Xpods diğer uygulamaların üzerinde gösterilebiliyorsa veya Ayarlar\'da Arka planda bağlı tut seçeneği açıksa açılır.</string>
+    <string name="stem_cycle_title">Dinleme modları</string>
+    <string name="stem_cycle_note">Her basışta, açık olan modlar arasında geçiş yapılır. En az iki mod açık kalır.</string>
+    <string name="stem_call_note">Arama sırasında sapa basmak her zamanki gibi çalışır: aramayı yanıtlar, sessize alır ve sonlandırır.</string>
+    <string name="stem_reset">Varsayılanlara sıfırla</string>
+</resources>

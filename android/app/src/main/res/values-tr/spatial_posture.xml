@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spatial_audio">Üç Boyutlu Ses</string>
+    <string name="spatial_on">Çok kanallı medya için açık</string>
+    <string name="spatial_on_stereo">Stereo ve çok kanallı medya için açık</string>
+    <string name="spatial_on_other">Açık</string>
+    <string name="spatial_off">Kapalı</string>
+    <string name="spatial_unavailable">Geçerli ses çıkışı için kullanılamıyor</string>
+    <string name="spatial_unsupported">Bu telefonda desteklenmiyor</string>
+    <string name="spatial_unknown">Android bir durum bildirmedi</string>
+    <string name="spatial_head_tracking_note">Kafa takipli üç boyutlu ses, Android\'de root gerektirir.</string>
+    <string name="spatial_head_tracker_available">Android, geçerli ses çıkışı için bir kafa takip sensörü bildiriyor.</string>
+    <string name="posture_title">Duruş</string>
+    <string name="posture_neck_angle">Boyun açısı</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">Boyun açınızı görmek için kafa takibini başlatın.</string>
+    <string name="posture_calibrate_hint">Dik oturun, tam karşıya bakın ve Dik duruşu kalibre et\'e dokunun.</string>
+    <string name="posture_waiting">Kafa takibi verisi bekleniyor. Tam karşıya bakmaya devam edin.</string>
+    <string name="posture_no_data">Kafa takibi verisi yok. AirPods\'un kulağınızda olduğunu kontrol edin.</string>
+    <string name="posture_calibrate">Dik duruşu kalibre et</string>
+    <string name="posture_slouch_warning">Başınız %2$d saniyedir %1$d°\'den fazla öne eğik. Dik oturun ve başınızı kaldırın.</string>
+    <string name="posture_note">Pozitif değerler, başınızın kalibre edilen konuma göre öne eğik olduğu anlamına gelir. Yalnızca bu ekran açıkken ölçülür; arka planda hiçbir şey takip edilmez.</string>
+</resources>

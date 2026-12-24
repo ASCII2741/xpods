@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_type_title">Tipo de treino</string>
+    <string name="workout_type_walking">Caminhada</string>
+    <string name="workout_type_running">Corrida</string>
+    <string name="workout_type_biking">Ciclismo</string>
+    <string name="workout_type_strength">Treino de força</string>
+    <string name="workout_type_other">Outro treino</string>
+    <string name="workout_max_hr">Frequência cardíaca máxima</string>
+    <string name="workout_max_hr_description">As zonas de frequência cardíaca são baseadas em %1$d bpm. Uma estimativa comum é 220 menos a sua idade.</string>
+    <string name="workout_not_connected">Conecte seus AirPods para iniciar um treino.</string>
+    <string name="workout_ready">Seus AirPods medem sua frequência cardíaca durante o treino, inclusive com a tela apagada.</string>
+    <string name="workout_start">Iniciar treino</string>
+    <string name="workout_health_connect_on">Quando você encerra um treino, ele é salvo no Health Connect junto com sua frequência cardíaca.</string>
+    <string name="workout_health_connect_off">Para salvar treinos no Health Connect, ative Salvar no Health Connect na tela Frequência cardíaca.</string>
+    <string name="workout_health_connect_permission">Para salvar treinos no Health Connect, permita que o Xpods grave dados de exercícios.</string>
+    <string name="workout_health_connect_play">Salvar treinos no Health Connect não está disponível nesta versão.</string>
+    <string name="workout_paused">Pausado</string>
+    <string name="workout_paused_note">Pausado. Sua frequência cardíaca ainda é mostrada, mas não conta para este treino.</string>
+    <string name="workout_reconnecting">AirPods desconectados. O treino continua, e a frequência cardíaca voltará quando eles se reconectarem.</string>
+    <string name="workout_not_measuring">A frequência cardíaca não está sendo medida.</string>
+    <string name="workout_measure">Medir frequência cardíaca</string>
+    <string name="workout_pause">Pausar</string>
+    <string name="workout_resume">Retomar</string>
+    <string name="workout_end">Encerrar treino</string>
+    <string name="workout_zone">Zona %1$d</string>
+    <string name="workout_zone_below">Abaixo da zona 1</string>
+    <string name="workout_zone_range">%1$d–%2$d bpm</string>
+    <string name="workout_zone_from">%1$d bpm ou mais</string>
+    <string name="workout_section_stats">Este treino</string>
+    <string name="workout_section_zones">Tempo nas zonas de frequência cardíaca</string>
+    <string name="workout_zone_note">As zonas são baseadas em uma frequência cardíaca máxima de %1$d bpm.</string>
+    <string name="workout_leave_title">Sair da tela de treino?</string>
+    <string name="workout_leave_message">O treino continua em andamento e medindo sua frequência cardíaca. Para pausá-lo ou encerrá-lo, abra Frequência cardíaca e depois Iniciar um treino.</string>
+    <string name="workout_leave">Sair</string>
+    <string name="workout_stay">Ficar</string>
+    <string name="workout_summary_title">Treino encerrado</string>
+    <string name="workout_saving">Salvando no Health Connect…</string>
+    <string name="workout_saved">Salvo no Health Connect.</string>
+    <string name="workout_not_saved">Não foi possível salvar o treino no Health Connect.</string>
+    <string name="workout_health_connect_hint">Não foi salvo no Health Connect. Para salvar treinos, ative Salvar no Health Connect na tela Frequência cardíaca.</string>
+    <string name="workout_health_connect_permission_needed">Ainda não foi salvo. Permita que o Xpods grave dados de exercícios no Health Connect para salvar este treino.</string>
+    <string name="workout_too_short">Treinos com menos de %1$d segundos não são salvos no Health Connect.</string>
+    <string name="workout_done">Concluído</string>
+</resources>

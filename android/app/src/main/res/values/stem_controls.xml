@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Controls screen: what a press on the stem of each AirPod does.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="stem_controls_title">Controls</string>
+    <string name="stem_press_once">Press once</string>
+    <string name="stem_press_twice">Press twice</string>
+    <string name="stem_press_three">Press three times</string>
+    <string name="stem_press_hold">Press and hold</string>
+    <string name="stem_action_play_pause">Play/Pause</string>
+    <string name="stem_action_next">Next track</string>
+    <string name="stem_action_previous">Previous track</string>
+    <string name="stem_action_cycle">Change listening mode</string>
+    <string name="stem_action_conversation">Conversation Awareness on/off</string>
+    <string name="stem_action_battery">Say battery level</string>
+    <string name="stem_action_assistant">Digital assistant</string>
+    <string name="stem_action_none">Do nothing</string>
+    <!-- Under "Press once", which cannot be changed. -->
+    <string name="stem_once_note">Also answers calls</string>
+    <!-- Under "Digital assistant" while Android would block it. "Keep connected in background" is the switch companion_toggle. -->
+    <string name="stem_assistant_note">Opens only if Xpods may display over other apps, or Keep connected in background is on in Settings.</string>
+    <string name="stem_cycle_title">Listening modes</string>
+    <!-- Under the list of listening modes that "Change listening mode" goes through. -->
+    <string name="stem_cycle_note">A press switches between the modes that are on. At least two stay on.</string>
+    <string name="stem_call_note">During a call, the presses answer, mute and hang up as usual.</string>
+    <string name="stem_reset">Reset to defaults</string>
+</resources>

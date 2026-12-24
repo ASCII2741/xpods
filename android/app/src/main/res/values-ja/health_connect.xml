@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="health_rationale_title">XpodsによるHealth Connectの利用について</string>
+    <string name="health_rationale_body">XpodsがHealth Connectに書き込むのは、「心拍数」画面で「Health Connectに保存」をオンにした後だけです。\n\n書き込まれる内容: AirPodsで測定した心拍数（測定1分ごとに1件の記録として保存）と、Xpodsで記録したワークアウト（開始時刻、終了時刻、種類）。各記録には、測定元のデバイスとしてお使いのAirPodsのモデル名が含まれます。\n\nXpodsが求めるのは書き込みの権限だけです。Health Connectからデータを読み取ることはなく、Xpods自体が何かをアップロードすることもありません。他のどのアプリがこのデータを読み取れるかは、Health Connectでご自身が決められます。\n\n停止するには、「Health Connectに保存」をオフにするか、Health ConnectでXpodsの権限を削除してください。すでに書き込まれたデータは、Health Connectで削除するまで残ります。\n\nXpodsの心拍数の測定値はフィットネス専用であり、医療用の測定値ではありません。</string>
+    <string name="health_connect_toggle">Health Connectに保存</string>
+    <string name="health_connect_unavailable">このデバイスではHealth Connectを利用できません。Android 14以降が必要です。</string>
+    <string name="health_connect_grant">Health Connectでアクセスを許可</string>
+</resources>

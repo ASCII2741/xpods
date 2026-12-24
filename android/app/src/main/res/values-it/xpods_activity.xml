@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="head_tracking_compat_title">Modalità di compatibilità</string>
+    <string name="head_tracking_compat_description">Invia comandi alternativi per avviare e interrompere il tracciamento della testa. Cambia questa impostazione se il tracciamento della testa non si avvia.</string>
+    <string name="activity_live">In tempo reale</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">Durata %1$s</string>
+    <string name="head_tracking_velocity">Velocità</string>
+    <string name="head_tracking_axis_horizontal">Orizzontale</string>
+    <string name="head_tracking_axis_vertical">Verticale</string>
+    <string name="head_tracking_test_gestures">Prova i gesti della testa</string>
+    <string name="head_tracking_gesture_yes">Gesto \"Sì\" rilevato.</string>
+    <string name="head_tracking_gesture_no">Gesto \"No\" rilevato.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="airpods_recorder">AirPods-Rekorder</string>
+    <string name="airpods_recorder_experimental">Experimentell</string>
+    <string name="airpods_recorder_intro">Nimm über das Mikrofon deiner AirPods auf, während du Musik hörst. Lass dieses Fenster geöffnet. Die Aufnahme stoppt, wenn du die App verlässt. Speichere die WAV-Datei, bevor du das Fenster schließt.</string>
+    <string name="airpods_recorder_permission">Mikrofon erlauben</string>
+    <string name="airpods_recorder_start">Aufnehmen</string>
+    <string name="airpods_recorder_stop">Stoppen</string>
+    <string name="airpods_recorder_discard">Verwerfen</string>
+    <string name="airpods_recorder_save">WAV speichern</string>
+    <string name="airpods_recorder_waiting">Warten auf Audio von deinen AirPods…</string>
+    <string name="airpods_recorder_active">Aufnahme · %1$02d:%2$02d</string>
+    <string name="airpods_recorder_ready">Aufnahme gestoppt. Speichere deinen %1$d-Sekunden-Clip oder verwirf ihn.</string>
+    <string name="airpods_recorder_saving">Aufnahme wird gespeichert…</string>
+    <string name="airpods_recorder_permission_error">Erlaube vor der Aufnahme den Mikrofonzugriff in den Android-Einstellungen, hebe die Stummschaltung des Mikrofons auf und beende laufende Anrufe.</string>
+    <string name="airpods_recorder_no_audio">Kein Audio empfangen. Prüfe, ob deine AirPods verbunden sind und in deinen Ohren stecken, und versuche es erneut.</string>
+    <string name="airpods_recorder_failed">Aufnahme fehlgeschlagen. Prüfe die Verbindung, den freien Speicherplatz und ob dein Telefon AAC-ELD unterstützt.</string>
+    <string name="airpods_recorder_save_error">Die Datei konnte nicht gespeichert werden. Wähle einen anderen Speicherort oder versuche es erneut.</string>
+    <string name="airpods_recorder_ended_early">Die Aufnahme wurde vorzeitig beendet. Das bisher aufgenommene Audio bleibt erhalten.</string>
+    <string name="airpods_recorder_no_space">Nicht genug freier Speicherplatz für eine Aufnahme.</string>
+</resources>

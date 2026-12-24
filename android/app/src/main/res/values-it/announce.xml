@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="announce_unavailable_play">\"Leggi notifiche ad alta voce\" non è disponibile in questa versione.</string>
+    <string name="announce_toggle">Leggi notifiche ad alta voce</string>
+    <string name="announce_toggle_description">Mentre indossi gli AirPods, ti leggono ad alta voce le nuove notifiche delle app che scegli.</string>
+    <string name="announce_access_title">Accesso alle notifiche</string>
+    <string name="announce_access_allowed">Consentito</string>
+    <string name="announce_disclosure">Per leggere le notifiche ad alta voce, Xpods ha bisogno dell\'accesso alle notifiche, che gli consente di vedere le notifiche su questo telefono. Xpods legge ad alta voce solo le notifiche delle app che selezioni, solo tramite i tuoi AirPods, e poi non conserva nulla. Con questo accesso Xpods rileva anche le chiamate in arrivo in altre app, come WhatsApp o Telegram, così puoi rispondere annuendo o rifiutarle scuotendo la testa mentre indossi gli AirPods; puoi disattivare questa funzione in questa schermata. Il contenuto delle notifiche non viene mai registrato nei log, né salvato, né inviato da nessuna parte; resta su questo telefono.</string>
+    <string name="announce_grant_access">Consenti l\'accesso alle notifiche</string>
+    <string name="announce_restricted_settings_hint">Se l\'interruttore di Xpods è in grigio, apri \"Informazioni app\", tocca il menu nell\'angolo in alto, scegli \"Consenti impostazioni con limitazioni\", poi riprova.</string>
+    <string name="announce_open_app_info">Apri Informazioni app</string>
+    <string name="announce_settings_unavailable">Impossibile aprire le impostazioni di sistema.</string>
+    <string name="announce_options_title">Opzioni</string>
+    <string name="announce_sender_only">Leggi solo il mittente</string>
+    <string name="announce_sender_only_description">Legge il nome dell\'app e del mittente, non il messaggio.</string>
+    <string name="announce_only_locked">Solo quando il telefono è bloccato</string>
+    <string name="announce_only_locked_description">Resta in silenzio mentre usi il telefono.</string>
+    <string name="announce_gestures">Gesti della Testa</string>
+    <string name="announce_gestures_mark_read">Scuoti la testa per ignorare. Annuisci per segnare come letto.</string>
+    <string name="announce_gestures_open">Scuoti la testa per ignorare. Annuisci per aprire l\'app.</string>
+    <string name="announce_gestures_dismiss_only">Scuoti la testa per ignorare.</string>
+    <string name="announce_nod_title">Quando annuisci</string>
+    <string name="announce_nod_mark_read">Segna come letto</string>
+    <string name="announce_nod_open">Apri l\'app</string>
+    <string name="announce_nod_none">Nessuna azione</string>
+    <string name="announce_nod_description">\"Segna come letto\" funziona solo con le app che lo offrono nelle loro notifiche. Android potrebbe non consentire l\'apertura di un\'app quando il telefono è bloccato o Xpods è in background.</string>
+    <string name="announce_calls_title">Chiamate da altre app</string>
+    <string name="announce_call_gestures">Rispondi con i gesti della testa</string>
+    <string name="announce_call_gestures_description">Quando ricevi una chiamata da un\'altra app, come WhatsApp o Telegram, mentre indossi gli AirPods, annuisci per rispondere o scuoti la testa per rifiutare. Funziona anche quando \"Leggi notifiche ad alta voce\" è disattivato. Richiede l\'accesso alle notifiche e i gesti della testa attivi.</string>
+    <string name="announce_apps_title">App</string>
+    <string name="announce_apps_description">Vengono lette ad alta voce solo le notifiche delle app che selezioni. Le app che ti hanno inviato notifiche di recente sono elencate per prime.</string>
+    <string name="announce_apps_loading">Caricamento delle app…</string>
+    <string name="announce_apps_empty">Nessuna app trovata.</string>
+    <string name="announce_apps_none_ticked">Seleziona almeno un\'app. Fino ad allora non viene letto nulla ad alta voce.</string>
+    <string name="announce_conditions_note">Le notifiche vengono lette solo quando gli AirPods sono connessi a Xpods, almeno un AirPod è nell\'orecchio e l\'audio passa dagli AirPods. Le notifiche silenziose e nascoste, le ripetizioni di una notifica già letta, le notifiche persistenti, le chiamate e le sveglie vengono ignorate, e la modalità Non disturbare viene rispettata.</string>
+    <string name="announce_background_note">Dopo il riavvio del telefono o un aggiornamento di Xpods, Android potrebbe bloccare la lettura delle notifiche finché non apri Xpods una volta.</string>
+    <string name="announce_unknown_app">Notifica</string>
+</resources>

@@ -12,9 +12,17 @@
 
 **Every feature is free.** There are no purchases, no license keys and nothing locked. If Xpods is useful to you, you can [support it](#support-xpods).
 
+**[Download the latest version](https://github.com/ASCII2741/xpods/releases/latest)** · [How to install](#download-and-install)
+
 ## Highlights
 
 - **Full AirPods Pro 3 support:** model detection, the AirPods' own feature list, battery for buds and case, every listening mode, Adaptive Audio, Conversation Awareness, Personalized Volume, Hearing Protection.
+- **A home for every day:** battery with the time left, the listening mode and your tools on one screen. The connection notification shows the listening mode too, with buttons to change it.
+- **Routines:** switch the listening mode or Conversation Awareness during calls, when you take one AirPod out or when you put them in. After a call, or when the second AirPod is back in, Xpods changes it back.
+- **Your own stem controls:** choose what a double press, a triple press and press-and-hold do on each AirPod, from skipping a track to hearing the battery level.
+- **Battery and usage:** how long the battery will last, measured on your own AirPods, and how long you wore them each day.
+- **Sleep timer and equalizer presets.**
+- **Several pairs:** all your AirPods in one list, each with its own settings.
 - **Heart rate** from the AirPods Pro 3 sensor, with live alerts and workouts saved to Health Connect.
 - **Studio-quality recording** from the AirPods microphone, with a recordings library.
 - **Camera remote:** press a stem to take a photo or start and stop a video.
@@ -36,6 +44,13 @@ The table describes support across builds.
 | Ear detection, auto play/pause | ✅ | |
 | Conversation Awareness, Personalized Volume, Adaptive Audio strength | ✅ | |
 | Press-and-hold actions, listening-mode cycle, call controls | ✅ | |
+| Stem controls: double press, triple press and press-and-hold for each AirPod | 🧪 | A single press stays Play/Pause |
+| Routines for calls, one AirPod out and putting them in | 🧪 | |
+| Time left, daily usage, time per listening mode | 🧪 | Measured on the phone and kept there |
+| Sleep timer | 🧪 | Shown as a Live Update on Android 16 and later |
+| Equalizer with presets | 🧪 | |
+| Several pairs (My AirPods) | 🧪 | |
+| Automation intents for Tasker and similar apps | 🧪 | See [docs/automation.md](./docs/automation.md) |
 | Press speed, hold duration, tone volume, swipe for volume | ✅ | |
 | Microphone side, rename, firmware and serial info | ✅ | |
 | Hearing Protection | ✅ | |
@@ -71,9 +86,18 @@ The table describes support across builds.
 - **Root is not needed** on Android 17, on Pixel phones with Android 16 QPR3, and on ColorOS/OxygenOS 16 and realme UI 7.0. Older Android versions need root with Xposed to work around a bug in Android's Bluetooth stack. See [android/README.md](./android/README.md).
 - Tested on a Samsung Galaxy S25 Ultra (Android 17, not rooted) with AirPods Pro 3 (firmware 9).
 
-## Install
+## Download and install
 
-Download the latest APK from [Releases](https://github.com/ASCII2741/xpods/releases/latest). Installation notes, the root module and troubleshooting are in [android/README.md](./android/README.md).
+1. On your phone, open the **[latest release](https://github.com/ASCII2741/xpods/releases/latest)** and download the file ending in `-release.apk` (for example `Xpods-FOSS-v2.0.0-200000301-release.apk`).
+2. Open the downloaded file. If Android asks, allow your browser or file manager to install unknown apps, then tap **Install**.
+3. If Google Play Protect warns that the app is unknown, tap **More details** and then **Install anyway**. Xpods is not on the Play Store, so Play Protect does not know it yet.
+4. Open Xpods, allow the Bluetooth and notification permissions, and connect your AirPods.
+
+**Updating:** download the newer `-release.apk` and install it over the old one. Your settings are kept.
+
+**Checking the download (optional):** every release is signed with the same key. Its certificate SHA-256 is `8d9971365b68a166f947714d3c269e10b0dd1704bf84fcd4587a53117474bde7`. You can compare it with `apksigner verify --print-certs` or an app such as AppVerifier.
+
+**Root module (optional):** rooted phones can also flash the `-release.zip` from the same release in Magisk or KernelSU to run Xpods as a system app. See [android/README.md](./android/README.md#as-a-system-app-root-module) for what it adds, and for troubleshooting.
 
 ## Build from source
 

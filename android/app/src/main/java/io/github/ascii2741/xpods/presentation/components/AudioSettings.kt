@@ -22,6 +22,7 @@
 package io.github.ascii2741.xpods.presentation.components
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.key
 import androidx.compose.ui.res.stringResource
 import io.github.ascii2741.xpods.R
 import kotlin.io.encoding.ExperimentalEncodingApi
@@ -48,47 +49,56 @@ fun AudioSettings(
 
     vendorIdHook: Boolean
 ) {
-    if (adaptiveVolumeCapability || conversationAwarenessCapability || loudSoundReductionCapability || adaptiveAudioCapability) {
-        StyledList(title = stringResource(R.string.audio)) {
-            if (adaptiveVolumeCapability) {
-                StyledToggle(
-                    label = stringResource(R.string.personalized_volume),
-                    description = stringResource(R.string.personalized_volume_description),
-                    checked = adaptiveVolumeChecked,
-                    onCheckedChange = onAdaptiveVolumeCheckedChange,
-                )
-            }
+    val showLoudSoundReduction = loudSoundReductionCapability && vendorIdHook
+    if (adaptiveVolumeCapability || conversationAwarenessCapability || showLoudSoundReduction ||
+        adaptiveAudioCapability || customEqCapability
+    ) {
+        // StyledList keeps the rows it was first built with, so other rows need a new list.
+        key(
+            adaptiveVolumeCapability, conversationAwarenessCapability, showLoudSoundReduction,
+            adaptiveAudioCapability, customEqCapability
+        ) {
+            StyledList(title = stringResource(R.string.audio)) {
+                if (adaptiveVolumeCapability) {
+                    StyledToggle(
+                        label = stringResource(R.string.personalized_volume),
+                        description = stringResource(R.string.personalized_volume_description),
+                        checked = adaptiveVolumeChecked,
+                        onCheckedChange = onAdaptiveVolumeCheckedChange,
+                    )
+                }
 
-            if (conversationAwarenessCapability) {
-                StyledToggle(
-                    label = stringResource(R.string.conversation_awareness),
-                    description = stringResource(R.string.conversation_awareness_description),
-                    checked = conversationAwarenessChecked,
-                    onCheckedChange = onConversationAwarenessCheckedChange,
-                )
-            }
+                if (conversationAwarenessCapability) {
+                    StyledToggle(
+                        label = stringResource(R.string.conversation_awareness),
+                        description = stringResource(R.string.conversation_awareness_description),
+                        checked = conversationAwarenessChecked,
+                        onCheckedChange = onConversationAwarenessCheckedChange,
+                    )
+                }
 
-            if (loudSoundReductionCapability && vendorIdHook) {
-                StyledToggle(
-                    label = stringResource(R.string.loud_sound_reduction),
-                    description = stringResource(R.string.loud_sound_reduction_description),
-                    checked = loudSoundReductionChecked,
-                    onCheckedChange = onLoudSoundReductionCheckedChange,
-                )
-            }
+                if (showLoudSoundReduction) {
+                    StyledToggle(
+                        label = stringResource(R.string.loud_sound_reduction),
+                        description = stringResource(R.string.loud_sound_reduction_description),
+                        checked = loudSoundReductionChecked,
+                        onCheckedChange = onLoudSoundReductionCheckedChange,
+                    )
+                }
 
-            if (adaptiveAudioCapability) {
-                StyledListItem(
-                    name = stringResource(R.string.adaptive_audio),
-                    onClick = navigateToAdaptiveStrength,
-                )
-            }
+                if (adaptiveAudioCapability) {
+                    StyledListItem(
+                        name = stringResource(R.string.adaptive_audio),
+                        onClick = navigateToAdaptiveStrength,
+                    )
+                }
 
-            if (customEqCapability) {
-                StyledListItem(
-                    name = stringResource(R.string.equalizer),
-                    onClick = navigateToEqualizer,
-                )
+                if (customEqCapability) {
+                    StyledListItem(
+                        name = stringResource(R.string.equalizer),
+                        onClick = navigateToEqualizer,
+                    )
+                }
             }
         }
     }

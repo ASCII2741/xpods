@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="head_tracking_compat_title">兼容模式</string>
+    <string name="head_tracking_compat_description">发送备用命令来开始和停止头部跟踪。如果头部跟踪无法启动，请更改此设置。</string>
+    <string name="activity_live">实时</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">时长 %1$s</string>
+    <string name="head_tracking_velocity">速度</string>
+    <string name="head_tracking_axis_horizontal">水平</string>
+    <string name="head_tracking_axis_vertical">垂直</string>
+    <string name="head_tracking_test_gestures">测试头部动作</string>
+    <string name="head_tracking_gesture_yes">检测到“是”的动作。</string>
+    <string name="head_tracking_gesture_no">检测到“否”的动作。</string>
+</resources>

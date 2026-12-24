@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome">Вітаємо в Xpods</string>
+    <string name="onboarding_continue">Продовжити</string>
+    <string name="onboarding_step">Крок %1$d з %2$d</string>
+    <string name="onboarding_this_phone">Цей телефон: %1$s %2$s, Android %3$s</string>
+    <string name="onboarding_permissions_required">Обовʼязкові</string>
+    <string name="onboarding_permissions_optional">Необовʼязкові</string>
+    <string name="onboarding_permission_bluetooth">Bluetooth</string>
+    <string name="onboarding_permission_bluetooth_description">Обмінюватися даними з вашими AirPods</string>
+    <string name="onboarding_permission_notifications">Сповіщення</string>
+    <string name="onboarding_permission_notifications_description">Показувати стан заряду</string>
+    <string name="onboarding_permission_phone">Телефон</string>
+    <string name="onboarding_permission_phone_description">Відповідати на дзвінки жестами головою</string>
+    <string name="onboarding_permission_overlay">Показувати поверх інших додатків</string>
+    <string name="onboarding_permission_overlay_description">Показувати спливні вікна, коли AirPods поруч або звук перемикається на них</string>
+    <string name="onboarding_permission_granted">Надано</string>
+    <string name="onboarding_grant_all">Надати всі</string>
+    <string name="release_notes_done">Готово</string>
+</resources>

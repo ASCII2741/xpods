@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="troubleshooting_step_xposed">请在 Xposed 中检查 Xpods 模块的作用域是否包含 Bluetooth。</string>
+    <string name="troubleshooting_step_disconnect">将 AirPods 放入充电盒并合上盒盖，使其断开连接。</string>
+    <string name="troubleshooting_step_preparing">正在准备收集日志…</string>
+    <string name="troubleshooting_step_collecting">打开充电盒并连接 AirPods。连接几秒后会停止收集，你也可以点按“停止”。</string>
+    <string name="troubleshooting_step_done">日志已收集。请保存或分享。</string>
+    <string name="troubleshooting_open_xposed">打开 Xposed 设置</string>
+    <string name="troubleshooting_continue">继续</string>
+    <string name="troubleshooting_preparing">正在准备…</string>
+    <string name="troubleshooting_collecting">正在收集日志…</string>
+    <string name="troubleshooting_stop">停止</string>
+    <string name="troubleshooting_share">分享</string>
+    <string name="troubleshooting_save">保存</string>
+    <string name="troubleshooting_done">完成</string>
+    <string name="troubleshooting_share_log">分享日志</string>
+    <string name="troubleshooting_log_content">日志</string>
+    <string name="troubleshooting_log_saved">日志已保存</string>
+    <string name="troubleshooting_log_saved_named">日志已保存：%1$s</string>
+    <string name="troubleshooting_save_failed">无法保存日志：%1$s</string>
+    <string name="troubleshooting_collect_failed">无法收集日志：%1$s</string>
+    <string name="troubleshooting_log_load_failed">无法打开日志：%1$s</string>
+    <string name="troubleshooting_collection_stopped">日志收集已停止</string>
+    <string name="troubleshooting_delete">删除</string>
+    <string name="troubleshooting_delete_all">全部删除</string>
+    <string name="troubleshooting_delete_log_title">要删除此日志吗？</string>
+    <string name="troubleshooting_delete_all_title">要删除所有日志吗？</string>
+    <string name="troubleshooting_delete_message">此操作无法撤销。</string>
+    <string name="troubleshooting_log_deleted">日志已删除</string>
+    <string name="troubleshooting_delete_failed">无法删除此日志</string>
+    <string name="troubleshooting_delete_all_failed">无法删除这些日志</string>
+    <plurals name="troubleshooting_logs_deleted">
+        <item quantity="other">已删除 %d 个日志</item>
+    </plurals>
+</resources>

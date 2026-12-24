@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_anc_label">Chế độ nghe</string>
+    <string name="tile_conversation_awareness">Phát hiện giọng nói</string>
+    <string name="tile_camera">Điều khiển máy ảnh</string>
+    <string name="tile_mode_off">Tắt</string>
+    <string name="tile_mode_transparency">Xuyên âm</string>
+    <string name="tile_mode_adaptive">Thích ứng</string>
+    <string name="tile_mode_noise_cancellation">Chống ồn chủ động</string>
+    <string name="tile_disconnected">Chưa kết nối</string>
+    <string name="tile_not_supported">Không hỗ trợ</string>
+    <string name="shortcut_camera_short">Máy ảnh</string>
+    <string name="shortcut_camera_long">Điều khiển máy ảnh từ xa</string>
+    <string name="shortcut_heart_rate_short">Nhịp tim</string>
+    <string name="shortcut_heart_rate_long">Đo nhịp tim</string>
+    <string name="shortcut_find_short">Tìm</string>
+    <string name="shortcut_find_long">Tìm AirPods</string>
+</resources>

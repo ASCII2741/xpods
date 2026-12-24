@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="airpods_recorder">Диктофон AirPods</string>
+    <string name="airpods_recorder_experimental">Експериментальна функція</string>
+    <string name="airpods_recorder_intro">Записуйте звук із мікрофона AirPods, слухаючи музику. Не закривайте це вікно. Запис зупиниться, якщо ви вийдете з додатка. Збережіть файл WAV, перш ніж закрити вікно.</string>
+    <string name="airpods_recorder_permission">Дозволити мікрофон</string>
+    <string name="airpods_recorder_start">Записати</string>
+    <string name="airpods_recorder_stop">Зупинити</string>
+    <string name="airpods_recorder_discard">Не зберігати</string>
+    <string name="airpods_recorder_save">Зберегти WAV</string>
+    <string name="airpods_recorder_waiting">Очікування звуку з ваших AirPods…</string>
+    <string name="airpods_recorder_active">Запис · %1$02d:%2$02d</string>
+    <string name="airpods_recorder_ready">Запис зупинено. Збережіть фрагмент (%1$d с) або натисніть «Не зберігати».</string>
+    <string name="airpods_recorder_saving">Збереження запису…</string>
+    <string name="airpods_recorder_permission_error">Перш ніж записувати, надайте доступ до мікрофона в налаштуваннях Android, увімкніть мікрофон і завершіть активний дзвінок.</string>
+    <string name="airpods_recorder_no_audio">Звук не надійшов. Переконайтеся, що AirPods підключені та вставлені у вуха, і спробуйте ще раз.</string>
+    <string name="airpods_recorder_failed">Не вдалося записати. Перевірте підключення, вільну памʼять і підтримку AAC-ELD на вашому телефоні.</string>
+    <string name="airpods_recorder_save_error">Не вдалося зберегти цей файл. Виберіть інше місце або спробуйте ще раз.</string>
+    <string name="airpods_recorder_ended_early">Запис завершився передчасно. Уже записаний звук не втрачено.</string>
+    <string name="airpods_recorder_no_space">Недостатньо вільної памʼяті для запису.</string>
+</resources>

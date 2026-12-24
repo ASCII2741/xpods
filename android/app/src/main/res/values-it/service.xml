@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_service_name">Servizio in background</string>
+    <string name="channel_service_description">Mantiene Xpods connesso ai tuoi AirPods. Puoi nascondere questa notifica.</string>
+    <string name="channel_status_name">Stato degli AirPods</string>
+    <string name="channel_status_description">Batteria e modalità di ascolto mentre i tuoi AirPods sono connessi.</string>
+    <string name="service_running_title">Xpods è in esecuzione</string>
+    <string name="service_running_text">Tocca per nascondere questa notifica.</string>
+    <string name="status_part">%1$s %2$d%%</string>
+    <string name="status_part_charging">%1$s %2$d%%, in carica</string>
+    <string name="status_public_title">AirPods connessi</string>
+    <string name="status_reconnect">Riconnetti</string>
+    <string name="audio_hint_title">Controllo volume in pausa</string>
+    <string name="audio_hint_text">Dopo un riavvio, Android lo mette in pausa finché non apri Xpods una volta. Tocca per aprire.</string>
+    <string name="toast_connect_failed">Impossibile connettersi ai tuoi AirPods.</string>
+    <string name="toast_call_answered">Chiamata accettata</string>
+    <string name="toast_call_answer_failed">Impossibile rispondere alla chiamata.</string>
+    <string name="toast_call_declined">Chiamata rifiutata</string>
+    <string name="toast_call_decline_failed">Impossibile rifiutare la chiamata.</string>
+    <string name="other_device">un altro dispositivo</string>
+    <string name="widget_battery_part">%1$s: %2$d%%</string>
+    <string name="widget_phone">Telefono</string>
+</resources>

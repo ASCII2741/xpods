@@ -24,6 +24,7 @@ package io.github.ascii2741.xpods
 // import io.github.ascii2741.xpods.screens.Onboarding
 //import dagger.hilt.android.AndroidEntryPoint
 import android.Manifest
+import android.app.NotificationManager
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.ComponentName
@@ -65,6 +66,9 @@ lateinit var serviceConnection: ServiceConnection
 /** True from bindService until the matching unbind; onStop and onDestroy both unbind, only one may. */
 private var serviceBound = false
 
+/** Set once the release notes were seen. Names the version that the list in Updates.kt is about. */
+private const val RELEASE_NOTES_SHOWN_KEY = "release_notes_shown_2.0"
+
 /**
  * Intent extra that opens one screen once the app is past onboarding: "camera", "heart_rate",
  * "find" or "privacy". Sent by the Quick Settings camera tile, the launcher shortcuts and the
@@ -87,6 +91,9 @@ class MainActivity : ComponentActivity() {
 
     /** The [EXTRA_OPEN_SCREEN] value still to be opened; NavigationRoot clears it once handled. */
     private val openScreen = mutableStateOf<String?>(null)
+
+    /** onStop ended a binding that onRestart has to make again. */
+    private var bindAgain = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -119,6 +126,29 @@ class MainActivity : ComponentActivity() {
         openScreen.value = intent.getStringExtra(EXTRA_OPEN_SCREEN)
     }
 
+    override fun onRestart() {
+        super.onRestart()
+        // Without the Bluetooth permission the service runs only while it is bound: it ended in
+        // onStop, and the view model needs the new one.
+        if (bindAgain) {
+            bindService(Intent(this, AirPodsService::class.java), serviceConnection, BIND_AUTO_CREATE)
+            serviceBound = true
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // Opening the app ends the limit that "Volume control is paused" reports.
+        getSystemService(NotificationManager::class.java).cancel(4)
+        // Tells the service about a permission that was just granted, and that the user is here:
+        // Android limits a service that was started in the background. Not on the first resume,
+        // because Main, which is composed after it, starts the service itself.
+        if (serviceBound && checkSelfPermission(Manifest.permission.BLUETOOTH_CONNECT) == PackageManager.PERMISSION_GRANTED) {
+            runCatching { startForegroundService(Intent(this, AirPodsService::class.java)) }
+                .onFailure { Log.w("MainActivity", "Service not started: ${it.javaClass.simpleName}") }
+        }
+    }
+
     override fun onDestroy() {
         unbindAirPodsService()
         sendBroadcast(Intent(AirPodsNotifications.DISCONNECT_RECEIVERS).setPackage(packageName))
@@ -126,6 +156,7 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onStop() {
+        bindAgain = serviceBound
         unbindAirPodsService()
         super.onStop()
     }
@@ -179,9 +210,7 @@ fun Main(openScreen: MutableState<String?> = remember { mutableStateOf<String?>(
     }
 
     val onboardingComplete = sharedPreferences.getBoolean("onboarding_complete", false)
-
-    val releaseNotesShownPrefKey = "release_notes_shown_${BuildConfig.VERSION_NAME.removeSuffix("-debug").removeSuffix("-play")}"
-    val releaseNotesShown = sharedPreferences.getBoolean(releaseNotesShownPrefKey, false)
+    val releaseNotesShown = sharedPreferences.getBoolean(RELEASE_NOTES_SHOWN_KEY, false)
 
     fun bindService() {
         // A connectedDevice foreground service cannot start without BLUETOOTH_CONNECT.
@@ -234,11 +263,15 @@ fun Main(openScreen: MutableState<String?> = remember { mutableStateOf<String?>(
 
     DeepLinkNavigationRoot(
         openScreen = openScreen,
-//        showReleaseNotes = !releaseNotesShown,
-//        updatesShown = { sharedPreferences.edit { putBoolean(releaseNotesShownPrefKey, true) } },
+        showReleaseNotes = onboardingComplete && !releaseNotesShown,
+        updatesShown = { sharedPreferences.edit { putBoolean(RELEASE_NOTES_SHOWN_KEY, true) } },
         showOnboarding = !onboardingComplete,
         onboardingComplete = {
-            sharedPreferences.edit { putBoolean("onboarding_complete", true) }
+            sharedPreferences.edit {
+                putBoolean("onboarding_complete", true)
+                // Nothing is new to someone who has just installed the app.
+                putBoolean(RELEASE_NOTES_SHOWN_KEY, true)
+            }
             bindService()
         },
         airPodsViewModel = airPodsViewModel
@@ -253,11 +286,15 @@ fun Main(openScreen: MutableState<String?> = remember { mutableStateOf<String?>(
 @Composable
 private fun DeepLinkNavigationRoot(
     openScreen: MutableState<String?>,
+    showReleaseNotes: Boolean,
+    updatesShown: () -> Unit,
     showOnboarding: Boolean,
     onboardingComplete: () -> Unit,
     airPodsViewModel: AirPodsViewModel
 ) {
     NavigationRoot(
+        showReleaseNotes = showReleaseNotes,
+        updatesShown = updatesShown,
         showOnboarding = showOnboarding,
         onboardingComplete = onboardingComplete,
         airPodsViewModel = airPodsViewModel,

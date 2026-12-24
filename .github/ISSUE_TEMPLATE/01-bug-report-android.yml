@@ -11,7 +11,7 @@ body:
     attributes:
       label: App version
       description: "Find this in `Settings → About → Version` in the app, or in your phone's app info."
-      placeholder: "v1.0.5 (100050301)"
+      placeholder: "v2.0.0 (200000301)"
     validations:
       required: true
   - type: dropdown

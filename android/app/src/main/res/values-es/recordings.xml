@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recordings_save">Guardar</string>
+    <string name="recordings_export">Exportar…</string>
+    <string name="recordings_no_space">No se pudo conservar esta grabación en la aplicación. Libera espacio o elimina grabaciones antiguas, o usa Exportar para guardarla en otro lugar.</string>
+    <string name="recordings_saved">Grabaciones guardadas</string>
+    <string name="recordings_empty">Aún no hay grabaciones guardadas. Graba un clip arriba y toca Guardar para conservarlo aquí.</string>
+    <string name="recordings_entry">%1$s · %2$s</string>
+    <string name="recordings_playing">%1$s · Reproduciendo</string>
+    <string name="recordings_paused">%1$s · En pausa</string>
+    <string name="recordings_total_size">Las grabaciones ocupan %1$s en este teléfono. Se quedan en este dispositivo y no se incluyen en las copias de seguridad.</string>
+    <string name="recordings_actions">Más acciones</string>
+    <string name="recordings_share">Compartir</string>
+    <string name="recordings_share_title">Compartir grabación</string>
+    <string name="recordings_share_error">No hay ninguna aplicación disponible para compartir esta grabación.</string>
+    <string name="recordings_rename">Cambiar nombre</string>
+    <string name="recordings_rename_title">Cambiar nombre de la grabación</string>
+    <string name="recordings_name_hint">Nombre</string>
+    <string name="recordings_name_invalid">Escribe un nombre sin barras.</string>
+    <string name="recordings_rename_error">No se pudo cambiar el nombre de esta grabación.</string>
+    <string name="recordings_delete">Eliminar</string>
+    <string name="recordings_delete_title">¿Eliminar grabación?</string>
+    <string name="recordings_delete_message">“%1$s” se eliminará de este teléfono. Esta acción no se puede deshacer.</string>
+    <string name="recordings_delete_error">No se pudo eliminar esta grabación.</string>
+    <string name="recordings_play_error">No se puede reproducir esta grabación.</string>
+</resources>

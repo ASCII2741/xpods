@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recordings_save">保存</string>
+    <string name="recordings_export">エクスポート…</string>
+    <string name="recordings_no_space">この録音をアプリ内に保存できませんでした。ストレージの空き容量を増やすか、古い録音を削除してください。「エクスポート」を使用して別の場所に保存することもできます。</string>
+    <string name="recordings_saved">保存された録音</string>
+    <string name="recordings_empty">保存された録音はまだありません。上で録音して「保存」をタップすると、ここに保存されます。</string>
+    <string name="recordings_entry">%1$s · %2$s</string>
+    <string name="recordings_playing">%1$s · 再生中</string>
+    <string name="recordings_paused">%1$s · 一時停止中</string>
+    <string name="recordings_total_size">録音はこのスマートフォンの容量を%1$s使用しています。録音はこのデバイスにのみ残り、バックアップされません。</string>
+    <string name="recordings_actions">その他の操作</string>
+    <string name="recordings_share">共有</string>
+    <string name="recordings_share_title">録音を共有</string>
+    <string name="recordings_share_error">この録音を共有できるアプリがありません。</string>
+    <string name="recordings_rename">名前を変更</string>
+    <string name="recordings_rename_title">録音の名前を変更</string>
+    <string name="recordings_name_hint">名前</string>
+    <string name="recordings_name_invalid">スラッシュを含まない名前を入力してください。</string>
+    <string name="recordings_rename_error">この録音の名前を変更できませんでした。</string>
+    <string name="recordings_delete">削除</string>
+    <string name="recordings_delete_title">録音を削除しますか？</string>
+    <string name="recordings_delete_message">「%1$s」はこのスマートフォンから削除されます。この操作は元に戻せません。</string>
+    <string name="recordings_delete_error">この録音を削除できませんでした。</string>
+    <string name="recordings_play_error">この録音は再生できません。</string>
+</resources>

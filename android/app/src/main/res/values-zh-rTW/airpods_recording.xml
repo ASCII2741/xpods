@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="airpods_recorder">AirPods 錄音</string>
+    <string name="airpods_recorder_experimental">實驗性功能</string>
+    <string name="airpods_recorder_intro">聽音樂時也能用 AirPods 麥克風錄音。請讓這個對話方塊保持開啟；離開應用程式後就會停止錄音。關閉對話方塊前，請先儲存 WAV 檔案。</string>
+    <string name="airpods_recorder_permission">允許使用麥克風</string>
+    <string name="airpods_recorder_start">開始錄音</string>
+    <string name="airpods_recorder_stop">停止</string>
+    <string name="airpods_recorder_discard">捨棄</string>
+    <string name="airpods_recorder_save">儲存 WAV</string>
+    <string name="airpods_recorder_waiting">正在等待 AirPods 的音訊…</string>
+    <string name="airpods_recorder_active">錄音中 · %1$02d:%2$02d</string>
+    <string name="airpods_recorder_ready">錄音已停止。請儲存或捨棄這段 %1$d 秒的錄音。</string>
+    <string name="airpods_recorder_saving">正在儲存錄音…</string>
+    <string name="airpods_recorder_permission_error">錄音前，請在 Android 設定中允許使用麥克風、取消麥克風靜音，並結束進行中的通話。</string>
+    <string name="airpods_recorder_no_audio">沒有收到音訊。請確認 AirPods 已連線並戴在耳中，然後再試一次。</string>
+    <string name="airpods_recorder_failed">錄音失敗。請檢查連線、可用的儲存空間，以及手機是否支援 AAC-ELD。</string>
+    <string name="airpods_recorder_save_error">無法儲存這個檔案。請選擇其他位置或再試一次。</string>
+    <string name="airpods_recorder_ended_early">錄音提前結束。先前錄下的音訊已保留。</string>
+    <string name="airpods_recorder_no_space">可用的儲存空間不足，無法錄音。</string>
+</resources>

@@ -98,7 +98,7 @@ val XpodsLightColors = XpodsColors(
     textSecondary = Color(0xFF3F4470), // 9.24 / 8.50 / 8.00
     textTertiary = Color(0xFF5E6492), // 5.65 / 5.20 / 4.89; 4.40 on surfaceTop (switch off ring)
     // DESIGN cyan is #0891B2, but white onAccent text on it is only about 3.7:1. Darkened to the
-    // light accentText #0E7490 per the critique's must-fix list.
+    // light accentText #0E7490.
     accentStart = Color(0xFF0E7490),
     accentEnd = Color(0xFF7C3AED),
     accentText = Color(0xFF0E7490), // 5.36 / 4.93 / 4.64

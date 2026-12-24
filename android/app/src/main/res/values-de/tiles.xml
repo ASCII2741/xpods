@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_anc_label">Hörmodus</string>
+    <string name="tile_conversation_awareness">Konversationserkennung</string>
+    <string name="tile_camera">Kamera-Auslöser</string>
+    <string name="tile_mode_off">Aus</string>
+    <string name="tile_mode_transparency">Transparenz</string>
+    <string name="tile_mode_adaptive">Adaptiv</string>
+    <string name="tile_mode_noise_cancellation">Geräuschunterdrückung</string>
+    <string name="tile_disconnected">Getrennt</string>
+    <string name="tile_not_supported">Nicht verfügbar</string>
+    <string name="shortcut_camera_short">Kamera</string>
+    <string name="shortcut_camera_long">Kamera-Auslöser</string>
+    <string name="shortcut_heart_rate_short">Puls</string>
+    <string name="shortcut_heart_rate_long">Herzfrequenz messen</string>
+    <string name="shortcut_find_short">Finden</string>
+    <string name="shortcut_find_long">AirPods finden</string>
+</resources>

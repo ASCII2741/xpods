@@ -42,8 +42,7 @@ object XpodsShapes {
     val segment = RoundedCornerShape(22.dp) // segmented track (ink well)
     val card = RoundedCornerShape(28.dp)
     val sheet = RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp)
-    // DESIGN draws a full 16dp pill; the critique's must-fix asks for a rounded rectangle (10 to 12dp)
-    // so the switch does not read as the stock Material/iOS one.
+    // DESIGN draws a full 16dp pill; a rounded rectangle does not read as the stock Material/iOS switch.
     val switchTrack = RoundedCornerShape(11.dp)
 }
 

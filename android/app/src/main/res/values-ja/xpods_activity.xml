@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="head_tracking_compat_title">互換モード</string>
+    <string name="head_tracking_compat_description">ヘッドトラッキングの開始と停止に別のコマンドを送信します。ヘッドトラッキングが開始しない場合は、この設定を変更してください。</string>
+    <string name="activity_live">ライブ</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">経過時間 %1$s</string>
+    <string name="head_tracking_velocity">速度</string>
+    <string name="head_tracking_axis_horizontal">水平</string>
+    <string name="head_tracking_axis_vertical">垂直</string>
+    <string name="head_tracking_test_gestures">頭のジェスチャをテスト</string>
+    <string name="head_tracking_gesture_yes">「はい」のジェスチャを検出しました。</string>
+    <string name="head_tracking_gesture_no">「いいえ」のジェスチャを検出しました。</string>
+</resources>

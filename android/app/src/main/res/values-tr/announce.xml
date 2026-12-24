@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="announce_unavailable_play">Bildirimleri Seslendir bu sürümde kullanılamıyor.</string>
+    <string name="announce_toggle">Bildirimleri Seslendir</string>
+    <string name="announce_toggle_description">AirPods\'unuz kulağınızdayken, seçtiğiniz uygulamalardan gelen yeni bildirimleri AirPods\'unuzdan sesli okur.</string>
+    <string name="announce_access_title">Bildirim erişimi</string>
+    <string name="announce_access_allowed">İzin verildi</string>
+    <string name="announce_disclosure">Xpods\'un bildirimleri sesli okuyabilmesi için bildirim erişimine ihtiyacı vardır; bu erişim, bu telefondaki bildirimleri görmesini sağlar. Xpods yalnızca işaretlediğiniz uygulamaların bildirimlerini, yalnızca AirPods\'unuz üzerinden sesli okur ve sonrasında hiçbir şey saklamaz. Xpods bu erişimle WhatsApp veya Telegram gibi diğer uygulamalarda çalan aramaları da fark eder; böylece AirPods\'unuz kulağınızdayken başınızı yukarı aşağı sallayarak aramaları yanıtlayabilir veya iki yana sallayarak reddedebilirsiniz. Bunu bu ekrandan kapatabilirsiniz. Bildirim içeriği hiçbir zaman loglara yazılmaz, kaydedilmez veya bir yere gönderilmez; bu telefonda kalır.</string>
+    <string name="announce_grant_access">Bildirimlere erişime izin ver</string>
+    <string name="announce_restricted_settings_hint">Xpods anahtarı gri görünüyorsa Uygulama bilgileri\'ni açın, üst köşedeki menüye dokunun, Kısıtlanmış ayarlara izin verme seçeneğini belirleyin ve tekrar deneyin.</string>
+    <string name="announce_open_app_info">Uygulama bilgilerini aç</string>
+    <string name="announce_settings_unavailable">Sistem ayarları açılamadı.</string>
+    <string name="announce_options_title">Seçenekler</string>
+    <string name="announce_sender_only">Yalnızca göndereni oku</string>
+    <string name="announce_sender_only_description">Uygulamayı ve göndereni okur, mesajı okumaz.</string>
+    <string name="announce_only_locked">Yalnızca telefon kilitliyken</string>
+    <string name="announce_only_locked_description">Siz telefonu kullanırken sessiz kalır.</string>
+    <string name="announce_gestures">Kafa Hareketleri</string>
+    <string name="announce_gestures_mark_read">Kapatmak için başınızı iki yana sallayın. Okundu olarak işaretlemek için başınızı yukarı aşağı sallayın.</string>
+    <string name="announce_gestures_open">Kapatmak için başınızı iki yana sallayın. Uygulamayı açmak için başınızı yukarı aşağı sallayın.</string>
+    <string name="announce_gestures_dismiss_only">Kapatmak için başınızı iki yana sallayın.</string>
+    <string name="announce_nod_title">Başınızı yukarı aşağı sallayınca</string>
+    <string name="announce_nod_mark_read">Okundu olarak işaretle</string>
+    <string name="announce_nod_open">Uygulamayı aç</string>
+    <string name="announce_nod_none">Hiçbir şey yapma</string>
+    <string name="announce_nod_description">Okundu olarak işaretle, yalnızca bildirimlerinde bu seçeneği sunan uygulamalarda çalışır. Telefon kilitliyken veya Xpods arka plandayken Android bir uygulamanın açılmasına izin vermeyebilir.</string>
+    <string name="announce_calls_title">Diğer uygulamalardan gelen aramalar</string>
+    <string name="announce_call_gestures">Kafa hareketleriyle yanıtla</string>
+    <string name="announce_call_gestures_description">AirPods\'unuz kulağınızdayken WhatsApp veya Telegram gibi başka bir uygulamadan arama geldiğinde, yanıtlamak için başınızı yukarı aşağı, reddetmek için iki yana sallayın. Bildirimleri Seslendir kapalıyken de çalışır. Bildirim erişiminin ve Kafa Hareketleri\'nin açık olması gerekir.</string>
+    <string name="announce_apps_title">Uygulamalar</string>
+    <string name="announce_apps_description">Yalnızca işaretlediğiniz uygulamaların bildirimleri sesli okunur. Yakın zamanda bildirim gönderen uygulamalar en üstte listelenir.</string>
+    <string name="announce_apps_loading">Uygulamalar yükleniyor…</string>
+    <string name="announce_apps_empty">Uygulama bulunamadı.</string>
+    <string name="announce_apps_none_ticked">En az bir uygulama işaretleyin. O zamana kadar hiçbir şey sesli okunmaz.</string>
+    <string name="announce_conditions_note">Bildirimler yalnızca AirPods\'unuz Xpods\'a bağlıyken, en az bir AirPod kulağınızdayken ve ses AirPods\'unuza giderken okunur. Sessiz ve gizli bildirimler, daha önce okunmuş bir bildirimin tekrarları, devam eden bildirimler, aramalar ve alarmlar atlanır; Rahatsız Etmeyin moduna uyulur.</string>
+    <string name="announce_background_note">Telefon yeniden başlatıldıktan veya Xpods güncellendikten sonra Android, siz Xpods\'u bir kez açana kadar bildirimlerin sesli okunmasını engelleyebilir.</string>
+    <string name="announce_unknown_app">Bildirim</string>
+</resources>

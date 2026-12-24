@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_alerts_channel">Niedriger Akkustand</string>
+    <string name="battery_alerts_channel_description">Warnungen, wenn der Akkustand eines AirPods oder des Case niedrig ist.</string>
+    <string name="battery_alerts_toggle">Benachrichtigungen bei niedrigem Akkustand</string>
+    <string name="battery_alerts_toggle_description">Benachrichtigt für jeden AirPod und das Case je einmal bei 20 und bei 10 Prozent.</string>
+    <string name="battery_alert_title_left">Linker AirPod: Akkustand niedrig</string>
+    <string name="battery_alert_title_right">Rechter AirPod: Akkustand niedrig</string>
+    <string name="battery_alert_title_case">Case: Akkustand niedrig</string>
+    <string name="battery_alert_text">Noch %1$d %% Akku</string>
+</resources>

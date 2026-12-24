@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_type_title">Тип тренування</string>
+    <string name="workout_type_walking">Ходьба</string>
+    <string name="workout_type_running">Біг</string>
+    <string name="workout_type_biking">Велоспорт</string>
+    <string name="workout_type_strength">Силові вправи</string>
+    <string name="workout_type_other">Інше тренування</string>
+    <string name="workout_max_hr">Максимальний пульс</string>
+    <string name="workout_max_hr_description">Зони пульсу розраховано на основі %1$d bpm. Поширена приблизна оцінка: 220 мінус ваш вік.</string>
+    <string name="workout_not_connected">Підключіть AirPods, щоб почати тренування.</string>
+    <string name="workout_ready">Ваші AirPods вимірюють пульс під час тренування, навіть коли екран вимкнено.</string>
+    <string name="workout_start">Почати тренування</string>
+    <string name="workout_health_connect_on">Коли ви завершуєте тренування, воно зберігається в Health Connect разом із вашим пульсом.</string>
+    <string name="workout_health_connect_off">Щоб зберігати тренування в Health Connect, увімкніть «Зберігати в Health Connect» на екрані «Пульс».</string>
+    <string name="workout_health_connect_permission">Щоб зберігати тренування в Health Connect, дозвольте Xpods записувати дані про тренування.</string>
+    <string name="workout_health_connect_play">Збереження тренувань у Health Connect недоступне в цій версії.</string>
+    <string name="workout_paused">Призупинено</string>
+    <string name="workout_paused_note">Призупинено. Ваш пульс і далі показується, але не враховується в цьому тренуванні.</string>
+    <string name="workout_reconnecting">AirPods відʼєдналися. Тренування триває, а пульс знову зʼявиться, коли вони перепідключаться.</string>
+    <string name="workout_not_measuring">Пульс не вимірюється.</string>
+    <string name="workout_measure">Вимірювати пульс</string>
+    <string name="workout_pause">Призупинити</string>
+    <string name="workout_resume">Відновити</string>
+    <string name="workout_end">Завершити</string>
+    <string name="workout_zone">Зона %1$d</string>
+    <string name="workout_zone_below">Нижче зони 1</string>
+    <string name="workout_zone_range">%1$d–%2$d bpm</string>
+    <string name="workout_zone_from">%1$d bpm і вище</string>
+    <string name="workout_section_stats">Це тренування</string>
+    <string name="workout_section_zones">Час у зонах пульсу</string>
+    <string name="workout_zone_note">Зони розраховано на основі максимального пульсу %1$d bpm.</string>
+    <string name="workout_leave_title">Вийти з екрана тренування?</string>
+    <string name="workout_leave_message">Тренування триватиме, і пульс вимірюватиметься далі. Щоб призупинити або завершити тренування, відкрийте «Пульс», а потім натисніть «Почати тренування».</string>
+    <string name="workout_leave">Вийти</string>
+    <string name="workout_stay">Залишитися</string>
+    <string name="workout_summary_title">Тренування завершено</string>
+    <string name="workout_saving">Збереження в Health Connect…</string>
+    <string name="workout_saved">Збережено в Health Connect.</string>
+    <string name="workout_not_saved">Не вдалося зберегти тренування в Health Connect.</string>
+    <string name="workout_health_connect_hint">Не збережено в Health Connect. Щоб зберігати тренування, увімкніть «Зберігати в Health Connect» на екрані «Пульс».</string>
+    <string name="workout_health_connect_permission_needed">Ще не збережено. Щоб зберегти це тренування, дозвольте Xpods записувати дані про тренування в Health Connect.</string>
+    <string name="workout_too_short">Тренування, коротші за %1$d с, не зберігаються в Health Connect.</string>
+    <string name="workout_done">Готово</string>
+</resources>

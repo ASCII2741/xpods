@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="heart_rate">Nhịp tim</string>
+    <string name="heart_rate_live">BPM trực tiếp · Thử nghiệm</string>
+    <string name="heart_rate_start">Bắt đầu đo</string>
+    <string name="heart_rate_stop">Dừng đo</string>
+    <string name="heart_rate_intro">Hãy đeo một hoặc cả hai AirPods. Kết quả đo chỉ nằm trong hộp thoại này và bị xóa khi bạn đóng hộp thoại. Chỉ dùng cho mục đích tập luyện.</string>
+    <string name="heart_rate_waiting">Đang chờ kết quả đo đáng tin cậy… Hãy kiểm tra xem AirPods đã vừa khít chưa.</string>
+    <string name="heart_rate_measuring">Đang đo trong khi hộp thoại này hiển thị. Chỉ dùng cho mục đích tập luyện.</string>
+    <string name="heart_rate_unavailable">Không có tín hiệu. Hãy kiểm tra độ vừa khít và kết nối Bluetooth, sau đó thử lại. Một số phiên bản firmware có thể không được hỗ trợ.</string>
+    <string name="heart_rate_bpm">%1$d bpm</string>
+    <string name="heart_rate_summary">Thấp nhất %1$d · Trung bình %2$d · Cao nhất %3$d bpm</string>
+    <string name="heart_rate_put_in_ear">Hãy đeo ít nhất một AirPod vào tai để đo nhịp tim.</string>
+    <string name="heart_rate_sensor_off">Tính năng đo nhịp tim đang tắt trên AirPods này.</string>
+    <string name="heart_rate_enable_sensor">Bật</string>
+    <string name="heart_rate_starting">Đang khởi động cảm biến…</string>
+    <string name="heart_rate_retry">Thử lại</string>
+</resources>

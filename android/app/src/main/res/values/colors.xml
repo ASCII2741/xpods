@@ -13,7 +13,7 @@
     <color name="xpods_text">#FF0B0E24</color>
     <color name="xpods_text_secondary">#FF3F4470</color>
     <color name="xpods_text_tertiary">#FF5E6492</color>
-    <!-- The design's #0891B2 gives white text only 3.7:1; darkened per the critique so it reaches 4.5:1. -->
+    <!-- The design's #0891B2 gives white text only 3.7:1; darkened so it reaches 4.5:1. -->
     <color name="xpods_accent_start">#FF0E7490</color>
     <color name="xpods_accent_end">#FF7C3AED</color>
     <color name="xpods_on_accent">#FFFFFFFF</color>

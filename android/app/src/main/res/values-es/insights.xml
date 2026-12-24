@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="insights_title">Batería y uso</string>
+    <string name="insights_time_left">Tiempo restante</string>
+    <string name="insights_about_left">Quedan aprox. %1$s</string>
+    <string name="insights_per_charge">Por carga</string>
+    <string name="insights_about">Aprox. %1$s</string>
+    <string name="insights_needs_session">Xpods necesita una sesión de escucha para estimar el tiempo restante.</string>
+    <string name="insights_today">En tus oídos hoy</string>
+    <string name="insights_chart_title">En tus oídos, últimos 7 días</string>
+    <string name="insights_chart_description">Últimos 7 días: %1$s. %2$s en total.</string>
+    <string name="insights_day_value">%1$s %2$s</string>
+    <string name="insights_modes_title">Modos de escucha, últimos 7 días</string>
+    <string name="insights_mode_value">%1$s · %2$d%%</string>
+    <string name="insights_empty">Ponte los AirPods un rato y tus datos de uso aparecerán aquí.</string>
+    <string name="insights_note">Se mide en este teléfono mientras tus AirPods están conectados y puestos. Siempre se mide; puedes borrarlo en cualquier momento. No se registra nada sobre lo que escuchas.</string>
+    <string name="insights_clear">Borrar historial de uso</string>
+    <string name="insights_clear_message">Se eliminarán de este teléfono el historial de uso y la duración medida de la batería.</string>
+    <string name="insights_clear_confirm">Borrar</string>
+    <string name="insights_duration_h_min">%1$d h %2$d min</string>
+    <string name="insights_duration_min">%1$d min</string>
+</resources>

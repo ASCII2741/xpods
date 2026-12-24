@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hr_not_connected">Hãy kết nối AirPods để đo nhịp tim.</string>
+    <string name="hr_intro">Hãy đeo một hoặc cả hai AirPods và nhấn “Bắt đầu đo”.</string>
+    <string name="hr_measuring">Đang đo. Hãy giữ AirPods trong tai bạn.</string>
+    <string name="hr_section_session">Lần đo này</string>
+    <string name="hr_stat_lowest">Thấp nhất</string>
+    <string name="hr_stat_average">Trung bình</string>
+    <string name="hr_stat_highest">Cao nhất</string>
+    <string name="hr_stat_duration">Thời lượng</string>
+    <string name="hr_section_measurement">Đo nhịp tim</string>
+    <string name="hr_background">Tiếp tục đo khi tôi rời khỏi màn hình này</string>
+    <string name="hr_background_description">Khi bật, quá trình đo tiếp tục cho đến khi bạn nhấn “Dừng đo” hoặc AirPods ngắt kết nối. Tốn pin hơn. Khi tắt, quá trình đo dừng lại khi bạn rời khỏi màn hình này hoặc khi màn hình tắt.</string>
+    <string name="hr_health_connect_description">Thêm kết quả đo của bạn vào Health Connect, mỗi phút đo một bản ghi.</string>
+    <string name="hr_health_connect_denied">Quyền truy cập Health Connect chưa được cấp.</string>
+    <string name="hr_alert_high">Cảnh báo nhịp tim cao</string>
+    <string name="hr_alert_low">Cảnh báo nhịp tim thấp</string>
+    <string name="hr_alert_off">Tắt</string>
+    <string name="hr_alert_above">Thông báo khi trên %1$d bpm trong một phút</string>
+    <string name="hr_alert_below">Thông báo khi dưới %1$d bpm trong một phút</string>
+    <string name="hr_alert_note">Cảnh báo chỉ được kiểm tra trong khi đang đo nhịp tim.</string>
+    <string name="hr_notifications_needed">Hãy cho phép thông báo để nhận cảnh báo nhịp tim.</string>
+    <string name="hr_allow_notifications">Cho phép thông báo</string>
+    <string name="hr_open_notification_settings">Mở cài đặt thông báo</string>
+    <string name="hr_reading_info">Đang đọc thông tin từ AirPods…</string>
+    <string name="hr_not_supported">AirPods này không có cảm biến nhịp tim.</string>
+    <string name="hr_medical_note">Chỉ dùng cho mục đích tập luyện. Xpods và các chỉ số này không phải là thiết bị y tế và không được dùng để chẩn đoán hoặc điều trị bất kỳ tình trạng sức khỏe nào.</string>
+    <string name="hr_start_workout">Bắt đầu bài tập</string>
+    <string name="hr_alert_channel">Cảnh báo nhịp tim</string>
+    <string name="hr_alert_channel_description">Cho bạn biết khi nhịp tim duy trì ở trên hoặc dưới giới hạn bạn đã chọn trong khi Xpods đang đo.</string>
+    <string name="hr_alert_high_title">Nhịp tim cao</string>
+    <string name="hr_alert_low_title">Nhịp tim thấp</string>
+    <string name="hr_alert_body">Nhịp tim của bạn đã nằm ngoài khoảng bạn chọn trong một phút.</string>
+</resources>

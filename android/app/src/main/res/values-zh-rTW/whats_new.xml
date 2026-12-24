@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="whats_new_1_title">全新首頁</string>
+    <string name="whats_new_1_body">電量、剩餘時間、聆聽模式和各項工具都在同一個畫面。AirPods 設定和應用程式設定各有自己的分頁。</string>
+    <string name="whats_new_2_title">自動化</string>
+    <string name="whats_new_2_body">讓 Xpods 在通話時、取下一只 AirPod 時或戴上 AirPods 時，變更聆聽模式或對話感知。</string>
+    <string name="whats_new_3_title">自訂按壓控制</string>
+    <string name="whats_new_3_body">分別選擇在每只 AirPod 上按兩下、按三下和按住時要執行的動作。</string>
+    <string name="whats_new_4_title">剩餘時間</string>
+    <string name="whats_new_4_body">使用 AirPods 聆聽一次後，Xpods 會顯示電池還能用多久，以及你使用 AirPods 的情況。</string>
+    <string name="whats_new_5_title">保持連線</string>
+    <string name="whats_new_5_body">AirPods 沒有回應時，Xpods 會再次嘗試連線；通知會顯示聆聽模式，並提供切換用的按鈕。</string>
+    <string name="whats_new_6_title">其他新功能</string>
+    <string name="whats_new_6_body">睡眠計時器、等化器預設集，以及你所有 AirPods 的清單。</string>
+    <string name="whats_new_7_title">依然免費</string>
+    <string name="whats_new_7_body">沒有廣告，不需要帳號，也不會存取網際網路。</string>
+</resources>

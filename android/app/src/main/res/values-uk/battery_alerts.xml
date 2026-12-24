@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_alerts_channel">Низький заряд</string>
+    <string name="battery_alerts_channel_description">Сповіщає, коли в AirPod або кейсі закінчується заряд.</string>
+    <string name="battery_alerts_toggle">Сповіщення про низький заряд</string>
+    <string name="battery_alerts_toggle_description">Сповіщати по одному разу, коли заряд кожного AirPod і кейса знижується до 20 і 10 відсотків.</string>
+    <string name="battery_alert_title_left">Низький заряд лівого AirPod</string>
+    <string name="battery_alert_title_right">Низький заряд правого AirPod</string>
+    <string name="battery_alert_title_case">Низький заряд кейса</string>
+    <string name="battery_alert_text">Залишилося %1$d%% заряду</string>
+</resources>

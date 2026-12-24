@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="my_airpods_title">내 AirPods</string>
+    <string name="my_airpods_in_use">사용 중</string>
+    <string name="my_airpods_connected">연결됨</string>
+    <string name="my_airpods_not_connected">연결 안 됨</string>
+    <string name="my_airpods_part">%1$s %2$d%%</string>
+    <string name="my_airpods_last_seen">마지막 감지: %1$s</string>
+    <string name="my_airpods_use">이 AirPods 사용</string>
+    <string name="my_airpods_note">Xpods는 한 번에 AirPods 한 세트만 제어합니다. 소리를 다른 AirPods로 옮기려면 블루투스 설정에서 해당 AirPods를 선택하세요.</string>
+    <string name="my_airpods_bluetooth_settings">블루투스 설정</string>
+    <string name="my_airpods_empty">아직 페어링된 AirPods가 없습니다.</string>
+</resources>

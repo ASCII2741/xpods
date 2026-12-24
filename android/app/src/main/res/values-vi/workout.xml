@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_type_title">Loại bài tập</string>
+    <string name="workout_type_walking">Đi bộ</string>
+    <string name="workout_type_running">Chạy bộ</string>
+    <string name="workout_type_biking">Đạp xe</string>
+    <string name="workout_type_strength">Tập sức mạnh</string>
+    <string name="workout_type_other">Bài tập khác</string>
+    <string name="workout_max_hr">Nhịp tim tối đa</string>
+    <string name="workout_max_hr_description">Các vùng nhịp tim dựa trên mức %1$d bpm. Ước tính thường dùng là 220 trừ đi tuổi của bạn.</string>
+    <string name="workout_not_connected">Hãy kết nối AirPods để bắt đầu bài tập.</string>
+    <string name="workout_ready">AirPods đo nhịp tim của bạn trong suốt bài tập, kể cả khi màn hình tắt.</string>
+    <string name="workout_start">Bắt đầu bài tập</string>
+    <string name="workout_health_connect_on">Khi bạn kết thúc bài tập, bài tập sẽ được lưu vào Health Connect cùng với nhịp tim của bạn.</string>
+    <string name="workout_health_connect_off">Để lưu bài tập vào Health Connect, hãy bật “Lưu vào Health Connect” trên màn hình Nhịp tim.</string>
+    <string name="workout_health_connect_permission">Để lưu bài tập vào Health Connect, hãy cho phép Xpods ghi dữ liệu hoạt động thể dục.</string>
+    <string name="workout_health_connect_play">Tính năng lưu bài tập vào Health Connect không có trong phiên bản này.</string>
+    <string name="workout_paused">Đã tạm dừng</string>
+    <string name="workout_paused_note">Đã tạm dừng. Nhịp tim của bạn vẫn hiển thị nhưng không được tính vào bài tập này.</string>
+    <string name="workout_reconnecting">AirPods đã ngắt kết nối. Bài tập vẫn tiếp tục và nhịp tim sẽ hiển thị lại khi AirPods kết nối lại.</string>
+    <string name="workout_not_measuring">Hiện không đo nhịp tim.</string>
+    <string name="workout_measure">Đo nhịp tim</string>
+    <string name="workout_pause">Tạm dừng</string>
+    <string name="workout_resume">Tiếp tục</string>
+    <string name="workout_end">Kết thúc bài tập</string>
+    <string name="workout_zone">Vùng %1$d</string>
+    <string name="workout_zone_below">Dưới vùng 1</string>
+    <string name="workout_zone_range">%1$d–%2$d bpm</string>
+    <string name="workout_zone_from">Từ %1$d bpm trở lên</string>
+    <string name="workout_section_stats">Bài tập này</string>
+    <string name="workout_section_zones">Thời gian trong các vùng nhịp tim</string>
+    <string name="workout_zone_note">Các vùng dựa trên nhịp tim tối đa là %1$d bpm.</string>
+    <string name="workout_leave_title">Rời khỏi màn hình bài tập?</string>
+    <string name="workout_leave_message">Bài tập vẫn tiếp tục và nhịp tim của bạn vẫn được đo. Để tạm dừng hoặc kết thúc, hãy quay lại bằng cách mở Nhịp tim rồi chọn “Bắt đầu bài tập”.</string>
+    <string name="workout_leave">Rời đi</string>
+    <string name="workout_stay">Ở lại</string>
+    <string name="workout_summary_title">Bài tập đã kết thúc</string>
+    <string name="workout_saving">Đang lưu vào Health Connect…</string>
+    <string name="workout_saved">Đã lưu vào Health Connect.</string>
+    <string name="workout_not_saved">Không thể lưu bài tập vào Health Connect.</string>
+    <string name="workout_health_connect_hint">Chưa lưu vào Health Connect. Để lưu bài tập, hãy bật “Lưu vào Health Connect” trên màn hình Nhịp tim.</string>
+    <string name="workout_health_connect_permission_needed">Chưa được lưu. Hãy cho phép Xpods ghi dữ liệu hoạt động thể dục vào Health Connect để lưu bài tập này.</string>
+    <string name="workout_too_short">Bài tập ngắn hơn %1$d giây sẽ không được lưu vào Health Connect.</string>
+    <string name="workout_done">Xong</string>
+</resources>

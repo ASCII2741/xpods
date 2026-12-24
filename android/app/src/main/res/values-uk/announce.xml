@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="announce_unavailable_play">Функція «Оголошення сповіщень» недоступна в цій версії.</string>
+    <string name="announce_toggle">Оголошення сповіщень</string>
+    <string name="announce_toggle_description">Коли ви носите AirPods, зачитує через них уголос нові сповіщення з вибраних вами додатків.</string>
+    <string name="announce_access_title">Доступ до сповіщень</string>
+    <string name="announce_access_allowed">Дозволено</string>
+    <string name="announce_disclosure">Щоб зачитувати сповіщення вголос, Xpods потребує доступу до сповіщень: завдяки йому додаток бачить сповіщення на цьому телефоні. Xpods зачитує лише сповіщення з вибраних вами додатків, лише через ваші AirPods і нічого після цього не зберігає. З цим доступом Xpods також помічає вхідні дзвінки в інших додатках, як-от WhatsApp чи Telegram, щоб ви могли відповісти на них або відхилити їх, кивнувши або похитавши головою, коли носите AirPods; це можна вимкнути на цьому екрані. Вміст сповіщень ніколи не записується в логи, не зберігається й нікуди не надсилається; він залишається на цьому телефоні.</string>
+    <string name="announce_grant_access">Надати доступ до сповіщень</string>
+    <string name="announce_restricted_settings_hint">Якщо перемикач для Xpods сірий і неактивний, відкрийте «Про додаток», натисніть меню у верхньому куті, виберіть «Дозволити налаштування з обмеженнями», а потім спробуйте ще раз.</string>
+    <string name="announce_open_app_info">Відкрити «Про додаток»</string>
+    <string name="announce_settings_unavailable">Не вдалося відкрити системні налаштування.</string>
+    <string name="announce_options_title">Параметри</string>
+    <string name="announce_sender_only">Оголошувати лише відправника</string>
+    <string name="announce_sender_only_description">Зачитує назву додатка й відправника, але не саме повідомлення.</string>
+    <string name="announce_only_locked">Лише коли телефон заблоковано</string>
+    <string name="announce_only_locked_description">Нічого не зачитує, поки ви користуєтеся телефоном.</string>
+    <string name="announce_gestures">Жести головою</string>
+    <string name="announce_gestures_mark_read">Похитайте головою, щоб відхилити. Кивніть, щоб позначити як прочитане.</string>
+    <string name="announce_gestures_open">Похитайте головою, щоб відхилити. Кивніть, щоб відкрити додаток.</string>
+    <string name="announce_gestures_dismiss_only">Похитайте головою, щоб відхилити.</string>
+    <string name="announce_nod_title">Коли ви киваєте</string>
+    <string name="announce_nod_mark_read">Позначити як прочитане</string>
+    <string name="announce_nod_open">Відкрити додаток</string>
+    <string name="announce_nod_none">Нічого не робити</string>
+    <string name="announce_nod_description">«Позначити як прочитане» працює лише для додатків, які пропонують цю дію у своїх сповіщеннях. Android може не дозволити відкрити додаток, поки телефон заблоковано або Xpods працює у фоновому режимі.</string>
+    <string name="announce_calls_title">Дзвінки з інших додатків</string>
+    <string name="announce_call_gestures">Відповідати жестами головою</string>
+    <string name="announce_call_gestures_description">Коли ви носите AirPods і надходить дзвінок з іншого додатка, як-от WhatsApp чи Telegram, кивніть, щоб відповісти, або похитайте головою, щоб відхилити. Працює, навіть якщо «Оголошення сповіщень» вимкнено. Потрібно надати доступ до сповіщень і ввімкнути «Жести Головою».</string>
+    <string name="announce_apps_title">Додатки</string>
+    <string name="announce_apps_description">Уголос зачитуються лише сповіщення з вибраних вами додатків. Додатки, які нещодавно надсилали сповіщення, показано першими.</string>
+    <string name="announce_apps_loading">Завантаження додатків…</string>
+    <string name="announce_apps_empty">Додатків не знайдено.</string>
+    <string name="announce_apps_none_ticked">Виберіть принаймні один додаток. До того нічого не зачитуватиметься вголос.</string>
+    <string name="announce_conditions_note">Сповіщення зачитуються, лише коли ваші AirPods підключені до Xpods, принаймні один AirPod у вусі, а звук відтворюється через AirPods. Беззвучні та приховані сповіщення, повтори вже зачитаних сповіщень, постійні сповіщення, дзвінки й будильники пропускаються, а режим «Не турбувати» враховується.</string>
+    <string name="announce_background_note">Після перезапуску телефона або оновлення Xpods система Android може блокувати оголошення, доки ви один раз не відкриєте Xpods.</string>
+    <string name="announce_unknown_app">Сповіщення</string>
+</resources>

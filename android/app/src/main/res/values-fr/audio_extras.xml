@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eq_preset_bass">Plus de graves</string>
+    <string name="eq_preset_vocal">Voix</string>
+    <string name="eq_preset_treble">Plus d\'aigus</string>
+    <string name="sleep_timer">Minuteur de veille</string>
+    <string name="sleep_timer_minutes">%1$d min</string>
+    <string name="sleep_timer_stops_in">Arrêt dans %1$d min</string>
+    <string name="sleep_timer_cancel">Annuler le minuteur</string>
+    <string name="sleep_timer_note">Met en pause la lecture en cours quand le temps est écoulé.</string>
+    <string name="sleep_timer_notification">Met la lecture en pause quand le temps est écoulé.</string>
+</resources>

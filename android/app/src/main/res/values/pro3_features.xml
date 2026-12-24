@@ -6,7 +6,7 @@
     <string name="pro3_demo_unavailable">Not available in demo mode. Connect your AirPods to use this.</string>
     <string name="pro3_not_on_these_airpods">Not available on these AirPods.</string>
 
-    <!-- Wave 2: screen titles and the entries that open them -->
+    <!-- Screen titles and the entries that open them -->
     <string name="pro3_recordings">Recordings</string>
     <string name="pro3_find">Find AirPods</string>
     <string name="pro3_diagnostics">Diagnostics</string>
@@ -14,15 +14,15 @@
     <!-- App Settings section title above the low-battery toggle (labels in battery_alerts.xml) -->
     <string name="pro3_notifications">Notifications</string>
 
-    <!-- Wave 3: screen titles and the entries that open them (labels inside the screens live in
+    <!-- Screen titles and the entries that open them (labels inside the screens live in
          announce.xml, live_translation.xml, workout.xml, hearing_check.xml and companion.xml) -->
     <string name="pro3_announce">Announce Notifications</string>
     <string name="pro3_announce_description">Hear new notifications from the apps you choose, then nod or shake your head to respond</string>
     <string name="pro3_live_translation">Live Translation</string>
     <string name="pro3_workout">Workout</string>
-    <string name="pro3_hearing_check">Hearing check</string>
+    <string name="pro3_hearing_check">Hearing Check</string>
 
-    <!-- Wave 4: main-screen note on the features that only work with an Apple device -->
+    <!-- Main-screen note on the features that only work with an Apple device -->
     <string name="pro3_unsupported_title">Not available on Android</string>
     <string name="pro3_unsupported_body">The ear tip fit test, the Apple Find My network and Precision Finding, automatic switching between devices, and firmware updates need an Apple device.</string>
 </resources>

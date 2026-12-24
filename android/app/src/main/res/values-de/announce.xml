@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="announce_unavailable_play">„Benachrichtigungen vorlesen“ ist in dieser Version nicht verfügbar.</string>
+    <string name="announce_toggle">Benachrichtigungen vorlesen</string>
+    <string name="announce_toggle_description">Liest neue Benachrichtigungen der Apps, die du auswählst, über deine AirPods vor, während du sie trägst.</string>
+    <string name="announce_access_title">Benachrichtigungszugriff</string>
+    <string name="announce_access_allowed">Erlaubt</string>
+    <string name="announce_disclosure">Um Benachrichtigungen vorzulesen, braucht Xpods den Benachrichtigungszugriff. Damit kann Xpods die Benachrichtigungen auf diesem Telefon sehen. Xpods liest nur Benachrichtigungen der Apps vor, die du auswählst, nur über deine AirPods, und behält danach nichts. Mit diesem Zugriff bemerkt Xpods auch Anrufe, die in anderen Apps wie WhatsApp oder Telegram klingeln. So kannst du sie durch Nicken annehmen oder durch Kopfschütteln ablehnen, während du deine AirPods trägst; das kannst du auf diesem Bildschirm ausschalten. Der Inhalt von Benachrichtigungen wird nie protokolliert, gespeichert oder irgendwohin gesendet; er bleibt auf diesem Telefon.</string>
+    <string name="announce_grant_access">Benachrichtigungszugriff erlauben</string>
+    <string name="announce_restricted_settings_hint">Wenn der Schalter für Xpods ausgegraut ist, öffne die App-Info, tippe oben in der Ecke auf das Menü, wähle „Eingeschränkte Einstellungen zulassen“ und versuche es erneut.</string>
+    <string name="announce_open_app_info">App-Info öffnen</string>
+    <string name="announce_settings_unavailable">Die Systemeinstellungen konnten nicht geöffnet werden.</string>
+    <string name="announce_options_title">Optionen</string>
+    <string name="announce_sender_only">Nur Absender vorlesen</string>
+    <string name="announce_sender_only_description">Liest die App und den Absender vor, nicht die Nachricht.</string>
+    <string name="announce_only_locked">Nur bei gesperrtem Telefon</string>
+    <string name="announce_only_locked_description">Bleibt still, während du das Telefon benutzt.</string>
+    <string name="announce_gestures">Kopfgesten</string>
+    <string name="announce_gestures_mark_read">Kopfschütteln schließt die Benachrichtigung, Nicken markiert sie als gelesen.</string>
+    <string name="announce_gestures_open">Kopfschütteln schließt die Benachrichtigung, Nicken öffnet die App.</string>
+    <string name="announce_gestures_dismiss_only">Kopfschütteln schließt die Benachrichtigung.</string>
+    <string name="announce_nod_title">Beim Nicken</string>
+    <string name="announce_nod_mark_read">Als gelesen markieren</string>
+    <string name="announce_nod_open">App öffnen</string>
+    <string name="announce_nod_none">Nichts tun</string>
+    <string name="announce_nod_description">„Als gelesen markieren“ funktioniert nur bei Apps, die das in ihren Benachrichtigungen anbieten. Android lässt das Öffnen einer App möglicherweise nicht zu, solange das Telefon gesperrt ist oder Xpods im Hintergrund läuft.</string>
+    <string name="announce_calls_title">Anrufe aus anderen Apps</string>
+    <string name="announce_call_gestures">Mit Kopfgesten annehmen</string>
+    <string name="announce_call_gestures_description">Wenn ein Anruf aus einer anderen App wie WhatsApp oder Telegram klingelt, während du deine AirPods trägst, nicke, um ihn anzunehmen, oder schüttle den Kopf, um ihn abzulehnen. Funktioniert auch, wenn „Benachrichtigungen vorlesen“ ausgeschaltet ist. Dafür müssen der Benachrichtigungszugriff erlaubt und die Kopfgesten eingeschaltet sein.</string>
+    <string name="announce_apps_title">Apps</string>
+    <string name="announce_apps_description">Nur Benachrichtigungen der ausgewählten Apps werden vorgelesen. Apps, die dich zuletzt benachrichtigt haben, stehen oben.</string>
+    <string name="announce_apps_loading">Apps werden geladen…</string>
+    <string name="announce_apps_empty">Keine Apps gefunden.</string>
+    <string name="announce_apps_none_ticked">Wähle mindestens eine App aus. Vorher wird nichts vorgelesen.</string>
+    <string name="announce_conditions_note">Benachrichtigungen werden nur vorgelesen, während deine AirPods mit Xpods verbunden sind, mindestens ein AirPod in deinem Ohr steckt und der Ton über deine AirPods läuft. Lautlose und verborgene Benachrichtigungen, Wiederholungen bereits vorgelesener Benachrichtigungen, fortlaufende Benachrichtigungen, Anrufe und Wecker werden übersprungen, und „Bitte nicht stören“ wird beachtet.</string>
+    <string name="announce_background_note">Nach einem Neustart des Telefons oder einem Update von Xpods blockiert Android das Vorlesen möglicherweise, bis du Xpods einmal öffnest.</string>
+    <string name="announce_unknown_app">Benachrichtigung</string>
+</resources>

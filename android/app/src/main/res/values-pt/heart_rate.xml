@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="heart_rate">Frequência cardíaca</string>
+    <string name="heart_rate_live">BPM ao vivo · Experimental</string>
+    <string name="heart_rate_start">Iniciar medição</string>
+    <string name="heart_rate_stop">Parar medição</string>
+    <string name="heart_rate_intro">Use um ou os dois AirPods. As leituras ficam nesta janela e são apagadas quando você a fecha. Apenas para fins de condicionamento físico.</string>
+    <string name="heart_rate_waiting">Aguardando uma leitura confiável… Verifique o encaixe dos seus AirPods.</string>
+    <string name="heart_rate_measuring">Medindo enquanto esta janela está visível. Apenas para fins de condicionamento físico.</string>
+    <string name="heart_rate_unavailable">Sem sinal. Verifique o encaixe e a conexão Bluetooth e tente novamente. Algumas versões de firmware podem não ser compatíveis.</string>
+    <string name="heart_rate_bpm">%1$d bpm</string>
+    <string name="heart_rate_summary">Mín. %1$d · Média %2$d · Máx. %3$d bpm</string>
+    <string name="heart_rate_put_in_ear">Coloque pelo menos um AirPod no ouvido para medir a frequência cardíaca.</string>
+    <string name="heart_rate_sensor_off">A frequência cardíaca está desativada nestes AirPods.</string>
+    <string name="heart_rate_enable_sensor">Ativar</string>
+    <string name="heart_rate_starting">Iniciando o sensor…</string>
+    <string name="heart_rate_retry">Tentar novamente</string>
+</resources>

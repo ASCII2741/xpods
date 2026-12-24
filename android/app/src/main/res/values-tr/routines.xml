@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="routines_title">Rutinler</string>
+    <string name="routine_when_call">Aramalar sırasında</string>
+    <string name="routine_when_one_out">Bir AirPod\'u çıkardığımda</string>
+    <string name="routine_when_in_ear">AirPods\'u taktığımda</string>
+    <string name="routine_mode_off">Dinleme Modu kapalı</string>
+    <string name="routine_ca_on">Sohbet Farkındalığı açık</string>
+    <string name="routine_ca_off">Sohbet Farkındalığı kapalı</string>
+    <string name="routine_both">%1$s, %2$s</string>
+    <string name="routine_then_back">%1$s, sonra eskisi gibi</string>
+    <string name="routine_no_change">Değişiklik yok</string>
+    <string name="routine_change_back">Sonrasında değişikliği geri al</string>
+    <string name="routine_not_available">Bu AirPods\'ta kullanılamıyor</string>
+    <string name="routines_note">Rutinler, AirPods\'unuz bağlı ve kulağınızdayken çalışır. Diğer uygulamalardaki aramalar da dahildir. Bir şeyi kendiniz değiştirirseniz seçiminiz, rutini başlatan durum yeniden oluşana kadar geçerli kalır.</string>
+    <string name="routines_unsupported">Bu AirPods\'ta rutinlerin değiştirebileceği bir ayar yok.</string>
+    <string name="routines_tile_on">%1$d açık</string>
+</resources>

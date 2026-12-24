@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eq_preset_bass">Más graves</string>
+    <string name="eq_preset_vocal">Voces</string>
+    <string name="eq_preset_treble">Más agudos</string>
+    <string name="sleep_timer">Temporizador de apagado</string>
+    <string name="sleep_timer_minutes">%1$d min</string>
+    <string name="sleep_timer_stops_in">Se detiene en %1$d min</string>
+    <string name="sleep_timer_cancel">Cancelar temporizador</string>
+    <string name="sleep_timer_note">Pone en pausa lo que se esté reproduciendo cuando se acaba el tiempo.</string>
+    <string name="sleep_timer_notification">La reproducción se pondrá en pausa cuando se acabe el tiempo.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="airpods_recorder">Enregistreur AirPods</string>
+    <string name="airpods_recorder_experimental">Expérimental</string>
+    <string name="airpods_recorder_intro">Enregistrez avec le micro de vos AirPods tout en écoutant de la musique. Gardez cette fenêtre ouverte. L\'enregistrement s\'arrête quand vous quittez l\'app. Sauvegardez le fichier WAV avant de fermer la fenêtre.</string>
+    <string name="airpods_recorder_permission">Autoriser le micro</string>
+    <string name="airpods_recorder_start">Enregistrer</string>
+    <string name="airpods_recorder_stop">Arrêter</string>
+    <string name="airpods_recorder_discard">Supprimer</string>
+    <string name="airpods_recorder_save">Sauvegarder le WAV</string>
+    <string name="airpods_recorder_waiting">En attente du son de vos AirPods…</string>
+    <string name="airpods_recorder_active">Enregistrement · %1$02d:%2$02d</string>
+    <string name="airpods_recorder_ready">Enregistrement arrêté. Sauvegardez votre extrait de %1$d s ou supprimez-le.</string>
+    <string name="airpods_recorder_saving">Sauvegarde de votre enregistrement…</string>
+    <string name="airpods_recorder_permission_error">Avant d\'enregistrer, autorisez l\'accès au micro dans les paramètres Android, réactivez le micro et terminez tout appel en cours.</string>
+    <string name="airpods_recorder_no_audio">Aucun son reçu. Vérifiez que vos AirPods sont connectés et dans vos oreilles, puis réessayez.</string>
+    <string name="airpods_recorder_failed">Échec de l\'enregistrement. Vérifiez la connexion, l\'espace de stockage disponible et la prise en charge d\'AAC-ELD par votre téléphone.</string>
+    <string name="airpods_recorder_save_error">Impossible de sauvegarder ce fichier. Choisissez un autre emplacement ou réessayez.</string>
+    <string name="airpods_recorder_ended_early">L\'enregistrement s\'est arrêté plus tôt que prévu. Le son déjà capté a été conservé.</string>
+    <string name="airpods_recorder_no_space">Espace de stockage insuffisant pour enregistrer.</string>
+</resources>

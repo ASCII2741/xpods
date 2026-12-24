@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_connected">Đã kết nối</string>
+    <string name="home_battery_level">%1$s, %2$d phần trăm</string>
+    <string name="home_battery_level_charging">%1$s, %2$d phần trăm, đang sạc</string>
+    <string name="home_battery_unknown">%1$s, không rõ</string>
+    <string name="home_disconnect_audio_hint">Xpods đã ngắt kết nối. Để ngắt kết nối cả âm thanh, hãy dùng phần cài đặt Bluetooth của Android.</string>
+    <string name="empty_airpods_tab">Hãy kết nối AirPods để thay đổi cài đặt.</string>
+    <string name="home_bluetooth_off">Bluetooth đang tắt.</string>
+    <string name="home_turn_on_bluetooth">Bật Bluetooth</string>
+    <string name="home_permission_missing">Xpods cần quyền “Thiết bị ở gần” để tìm AirPods của bạn.</string>
+    <string name="home_open_app_settings">Mở cài đặt ứng dụng</string>
+    <string name="home_connecting">Đang kết nối với AirPods…</string>
+</resources>

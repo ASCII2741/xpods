@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="heart_rate">심박수</string>
+    <string name="heart_rate_live">실시간 BPM · 실험 기능</string>
+    <string name="heart_rate_start">측정 시작</string>
+    <string name="heart_rate_stop">측정 중지</string>
+    <string name="heart_rate_intro">AirPods를 한쪽 또는 양쪽 모두 착용하세요. 측정값은 이 대화상자에만 남고 닫으면 지워집니다. 피트니스 전용입니다.</string>
+    <string name="heart_rate_waiting">신뢰할 수 있는 측정값을 기다리는 중… AirPods 착용 상태를 확인하세요.</string>
+    <string name="heart_rate_measuring">이 대화상자가 표시되는 동안 측정합니다. 피트니스 전용입니다.</string>
+    <string name="heart_rate_unavailable">신호가 없습니다. 착용 상태와 Bluetooth 연결을 확인한 다음 다시 시도하세요. 일부 펌웨어 버전은 지원되지 않을 수 있습니다.</string>
+    <string name="heart_rate_bpm">%1$d bpm</string>
+    <string name="heart_rate_summary">최저 %1$d · 평균 %2$d · 최고 %3$d bpm</string>
+    <string name="heart_rate_put_in_ear">심박수를 측정하려면 AirPod을 한쪽 이상 귀에 착용하세요.</string>
+    <string name="heart_rate_sensor_off">이 AirPods에서는 심박수 측정이 꺼져 있습니다.</string>
+    <string name="heart_rate_enable_sensor">켜기</string>
+    <string name="heart_rate_starting">센서 시작 중…</string>
+    <string name="heart_rate_retry">다시 시도</string>
+</resources>

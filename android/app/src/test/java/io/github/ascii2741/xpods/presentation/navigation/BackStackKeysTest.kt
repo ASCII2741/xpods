@@ -27,16 +27,16 @@ class BackStackKeysTest {
     @Test
     fun everyScreenComesBackFromItsKey() {
         val screens = listOf(
-            Screen.Onboarding, Screen.AirPodsSettings, Screen.Rename, Screen.AppSettings,
+            Screen.Onboarding, Screen.AirPodsSettings, Screen.Rename,
             Screen.Troubleshooting, Screen.HeadTracking, Screen.Accessibility,
             Screen.TransparencyCustomization, Screen.HearingAid, Screen.HearingAidAdjustments,
             Screen.AdaptiveStrength, Screen.CameraControl, Screen.OpenSourceLicenses,
             Screen.UpdateHearingTest, Screen.VersionInfo, Screen.HearingProtection,
             Screen.PrivacyPolicy,
-            Screen.Equalizer, Screen.MicrophoneSettings, Screen.HeartRate, Screen.Recordings,
+            Screen.Equalizer, Screen.StemControls, Screen.Routines, Screen.MyAirPods, Screen.Insights,
+            Screen.MicrophoneSettings, Screen.HeartRate, Screen.Recordings,
             Screen.Find, Screen.Diagnostics, Screen.Announce, Screen.LiveTranslation, Screen.Workout,
             Screen.HearingCheck, Screen.ReleaseNotes,
-            Screen.LongPress("Left"), Screen.LongPress("Right"),
             Screen.CallControl("Press Once"), Screen.CallControl("")
         )
         for (screen in screens) {
@@ -48,5 +48,8 @@ class BackStackKeysTest {
     fun unknownKeysAreDropped() {
         assertNull(screenOf("NoSuchScreen"))
         assertNull(screenOf(""))
+        // Saved by an older version that still had these screens.
+        assertNull(screenOf("LongPress:Left"))
+        assertNull(screenOf("AppSettings"))
     }
 }

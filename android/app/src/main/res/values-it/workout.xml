@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_type_title">Tipo di allenamento</string>
+    <string name="workout_type_walking">Camminata</string>
+    <string name="workout_type_running">Corsa</string>
+    <string name="workout_type_biking">Ciclismo</string>
+    <string name="workout_type_strength">Allenamento di forza</string>
+    <string name="workout_type_other">Altro allenamento</string>
+    <string name="workout_max_hr">Frequenza cardiaca massima</string>
+    <string name="workout_max_hr_description">Le zone di frequenza cardiaca si basano su %1$d bpm. Una stima comune è 220 meno la tua età.</string>
+    <string name="workout_not_connected">Connetti gli AirPods per avviare un allenamento.</string>
+    <string name="workout_ready">I tuoi AirPods misurano la tua frequenza cardiaca durante l\'allenamento, anche a schermo spento.</string>
+    <string name="workout_start">Avvia allenamento</string>
+    <string name="workout_health_connect_on">Quando termini un allenamento, viene salvato in Health Connect insieme alla tua frequenza cardiaca.</string>
+    <string name="workout_health_connect_off">Per salvare gli allenamenti in Health Connect, attiva \"Salva in Health Connect\" nella schermata \"Frequenza cardiaca\".</string>
+    <string name="workout_health_connect_permission">Per salvare gli allenamenti in Health Connect, consenti a Xpods di scrivere i dati sull\'esercizio fisico.</string>
+    <string name="workout_health_connect_play">Il salvataggio degli allenamenti in Health Connect non è disponibile in questa versione.</string>
+    <string name="workout_paused">In pausa</string>
+    <string name="workout_paused_note">In pausa. La tua frequenza cardiaca viene ancora mostrata, ma non conta per questo allenamento.</string>
+    <string name="workout_reconnecting">AirPods disconnessi. L\'allenamento continua e la frequenza cardiaca tornerà quando si riconnetteranno.</string>
+    <string name="workout_not_measuring">La frequenza cardiaca non viene misurata.</string>
+    <string name="workout_measure">Misura frequenza cardiaca</string>
+    <string name="workout_pause">Pausa</string>
+    <string name="workout_resume">Riprendi</string>
+    <string name="workout_end">Termina allenamento</string>
+    <string name="workout_zone">Zona %1$d</string>
+    <string name="workout_zone_below">Sotto la zona 1</string>
+    <string name="workout_zone_range">%1$d–%2$d bpm</string>
+    <string name="workout_zone_from">%1$d bpm e oltre</string>
+    <string name="workout_section_stats">Questo allenamento</string>
+    <string name="workout_section_zones">Tempo nelle zone di frequenza cardiaca</string>
+    <string name="workout_zone_note">Le zone si basano su una frequenza cardiaca massima di %1$d bpm.</string>
+    <string name="workout_leave_title">Uscire dalla schermata dell\'allenamento?</string>
+    <string name="workout_leave_message">L\'allenamento continua e la tua frequenza cardiaca viene ancora misurata. Per metterlo in pausa o terminarlo, torna qui passando da \"Frequenza cardiaca\" e poi da \"Avvia un allenamento\".</string>
+    <string name="workout_leave">Esci</string>
+    <string name="workout_stay">Resta</string>
+    <string name="workout_summary_title">Allenamento terminato</string>
+    <string name="workout_saving">Salvataggio in Health Connect…</string>
+    <string name="workout_saved">Salvato in Health Connect.</string>
+    <string name="workout_not_saved">Impossibile salvare l\'allenamento in Health Connect.</string>
+    <string name="workout_health_connect_hint">Non salvato in Health Connect. Per salvare gli allenamenti, attiva \"Salva in Health Connect\" nella schermata \"Frequenza cardiaca\".</string>
+    <string name="workout_health_connect_permission_needed">Non ancora salvato. Per salvare questo allenamento, consenti a Xpods di scrivere i dati sull\'esercizio fisico in Health Connect.</string>
+    <string name="workout_too_short">Gli allenamenti più brevi di %1$d secondi non vengono salvati in Health Connect.</string>
+    <string name="workout_done">Fine</string>
+</resources>

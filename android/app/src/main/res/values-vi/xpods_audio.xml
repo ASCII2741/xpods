@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hearing_aid_enable_title">Bật Trợ thính</string>
+    <string name="hearing_aid_enable_message">Bật Trợ thính sẽ tắt Thích nghi tai nghe và Chế độ Xuyên âm tùy chỉnh.</string>
+    <string name="hearing_aid_enable_confirm">Bật</string>
+    <string name="eq_recommended_description">AirPods của bạn dùng cấu hình âm thanh có sẵn. Chọn “Tùy chỉnh” để điều chỉnh âm trầm, âm trung và âm cao.</string>
+</resources>

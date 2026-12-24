@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_anc_label">Dinleme Modu</string>
+    <string name="tile_conversation_awareness">Konuşma Farkındalığı</string>
+    <string name="tile_camera">Kamera Uzaktan Kumandası</string>
+    <string name="tile_mode_off">Kapalı</string>
+    <string name="tile_mode_transparency">Şeffaflık</string>
+    <string name="tile_mode_adaptive">Uyarlanabilir</string>
+    <string name="tile_mode_noise_cancellation">Gürültü Engelleme</string>
+    <string name="tile_disconnected">Bağlı değil</string>
+    <string name="tile_not_supported">Desteklenmiyor</string>
+    <string name="shortcut_camera_short">Kamera</string>
+    <string name="shortcut_camera_long">Kamera Uzaktan Kumandası</string>
+    <string name="shortcut_heart_rate_short">Nabız</string>
+    <string name="shortcut_heart_rate_long">Nabzı ölç</string>
+    <string name="shortcut_find_short">Bul</string>
+    <string name="shortcut_find_long">AirPods\'u Bul</string>
+</resources>

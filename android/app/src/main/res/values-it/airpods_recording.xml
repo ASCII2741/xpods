@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="airpods_recorder">Registratore AirPods</string>
+    <string name="airpods_recorder_experimental">Sperimentale</string>
+    <string name="airpods_recorder_intro">Registra dal microfono dei tuoi AirPods mentre ascolti musica. Tieni aperta questa finestra. La registrazione si interrompe quando esci dall\'app. Salva il file WAV prima di chiudere la finestra.</string>
+    <string name="airpods_recorder_permission">Consenti microfono</string>
+    <string name="airpods_recorder_start">Registra</string>
+    <string name="airpods_recorder_stop">Interrompi</string>
+    <string name="airpods_recorder_discard">Elimina</string>
+    <string name="airpods_recorder_save">Salva WAV</string>
+    <string name="airpods_recorder_waiting">In attesa dell\'audio dai tuoi AirPods…</string>
+    <string name="airpods_recorder_active">Registrazione · %1$02d:%2$02d</string>
+    <string name="airpods_recorder_ready">Registrazione terminata. Salva la tua clip di %1$d s oppure eliminala.</string>
+    <string name="airpods_recorder_saving">Salvataggio della registrazione…</string>
+    <string name="airpods_recorder_permission_error">Prima di registrare, consenti l\'accesso al microfono nelle impostazioni di Android, riattiva il microfono e termina eventuali chiamate in corso.</string>
+    <string name="airpods_recorder_no_audio">Nessun audio ricevuto. Verifica che gli AirPods siano connessi e nelle orecchie, poi riprova.</string>
+    <string name="airpods_recorder_failed">Registrazione non riuscita. Controlla la connessione, lo spazio di archiviazione disponibile e il supporto di AAC-ELD sul telefono.</string>
+    <string name="airpods_recorder_save_error">Impossibile salvare questo file. Scegli un\'altra posizione o riprova.</string>
+    <string name="airpods_recorder_ended_early">Registrazione interrotta prima del previsto. L\'audio acquisito fino a quel momento è stato conservato.</string>
+    <string name="airpods_recorder_no_space">Spazio di archiviazione insufficiente per registrare.</string>
+</resources>

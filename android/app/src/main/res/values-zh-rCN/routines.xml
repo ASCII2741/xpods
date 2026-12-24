@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="routines_title">自动化</string>
+    <string name="routine_when_call">通话时</string>
+    <string name="routine_when_one_out">取下一只 AirPod 时</string>
+    <string name="routine_when_in_ear">戴上 AirPods 时</string>
+    <string name="routine_mode_off">关闭聆听模式</string>
+    <string name="routine_ca_on">打开对话感知</string>
+    <string name="routine_ca_off">关闭对话感知</string>
+    <string name="routine_both">%1$s，%2$s</string>
+    <string name="routine_then_back">%1$s，之后恢复</string>
+    <string name="routine_no_change">不更改</string>
+    <string name="routine_change_back">之后恢复原设置</string>
+    <string name="routine_not_available">这副 AirPods 不支持</string>
+    <string name="routines_note">自动化会在 AirPods 已连接并戴在耳中时运行。其他应用中的通话也算在内。如果你自行更改了设置，你的选择会一直保留，直到下次触发。</string>
+    <string name="routines_unsupported">这副 AirPods 没有可由自动化更改的设置。</string>
+    <string name="routines_tile_on">已打开 %1$d 项</string>
+</resources>

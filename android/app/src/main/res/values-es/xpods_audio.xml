@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hearing_aid_enable_title">Activar Audífono</string>
+    <string name="hearing_aid_enable_message">Al activar Audífono se desactivarán los Ajustes para Auriculares y el Modo Transparencia Personalizado.</string>
+    <string name="hearing_aid_enable_confirm">Activar</string>
+    <string name="eq_recommended_description">Tus AirPods usan su ecualización integrada. Elige Personalizado para ajustar graves, medios y agudos.</string>
+</resources>

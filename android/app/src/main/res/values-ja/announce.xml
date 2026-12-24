@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="announce_unavailable_play">このバージョンでは「通知の読み上げ」を利用できません。</string>
+    <string name="announce_toggle">通知の読み上げ</string>
+    <string name="announce_toggle_description">AirPodsの装着中に、選択したアプリの新着通知をAirPodsで読み上げます。</string>
+    <string name="announce_access_title">通知へのアクセス</string>
+    <string name="announce_access_allowed">許可済み</string>
+    <string name="announce_disclosure">通知を読み上げるには、Xpodsに通知へのアクセスを許可する必要があります。許可すると、Xpodsはこのスマートフォンの通知を確認できるようになります。Xpodsが読み上げるのは、チェックを入れたアプリの通知だけです。読み上げはAirPodsでのみ行われ、その後は何も残りません。また、このアクセスにより、XpodsはWhatsAppやTelegramなど他のアプリの着信も検知するため、AirPodsの装着中にうなずいて電話に出たり、首を横に振って着信を拒否したりできます。この機能はこの画面でオフにできます。通知の内容をログに記録したり、保存したり、どこかに送信したりすることは一切ありません。内容はこのスマートフォン内にとどまります。</string>
+    <string name="announce_grant_access">通知へのアクセスを許可</string>
+    <string name="announce_restricted_settings_hint">Xpodsのスイッチがグレー表示の場合は、「アプリ情報」を開き、右上のメニューをタップして「制限付き設定を許可」を選択してから、もう一度お試しください。</string>
+    <string name="announce_open_app_info">アプリ情報を開く</string>
+    <string name="announce_settings_unavailable">システム設定を開けませんでした。</string>
+    <string name="announce_options_title">オプション</string>
+    <string name="announce_sender_only">送信者のみ読み上げ</string>
+    <string name="announce_sender_only_description">アプリ名と送信者を読み上げ、メッセージは読み上げません。</string>
+    <string name="announce_only_locked">スマートフォンのロック中のみ</string>
+    <string name="announce_only_locked_description">スマートフォンの使用中は読み上げません。</string>
+    <string name="announce_gestures">頭のジェスチャ</string>
+    <string name="announce_gestures_mark_read">首を横に振ると通知を消去し、うなずくと既読にします。</string>
+    <string name="announce_gestures_open">首を横に振ると通知を消去し、うなずくとアプリを開きます。</string>
+    <string name="announce_gestures_dismiss_only">首を横に振ると通知を消去します。</string>
+    <string name="announce_nod_title">うなずいたとき</string>
+    <string name="announce_nod_mark_read">既読にする</string>
+    <string name="announce_nod_open">アプリを開く</string>
+    <string name="announce_nod_none">何もしない</string>
+    <string name="announce_nod_description">「既読にする」は、通知でこの操作に対応しているアプリでのみ機能します。スマートフォンがロックされているときやXpodsがバックグラウンドにあるときは、Androidによってアプリを開く操作が制限される場合があります。</string>
+    <string name="announce_calls_title">他のアプリの着信</string>
+    <string name="announce_call_gestures">頭のジェスチャで応答</string>
+    <string name="announce_call_gestures_description">AirPodsの装着中に、WhatsAppやTelegramなど他のアプリから着信があったとき、うなずいて電話に出たり、首を横に振って着信を拒否したりできます。「通知の読み上げ」がオフのときも機能します。通知へのアクセスを許可し、「頭のジェスチャ」をオンにする必要があります。</string>
+    <string name="announce_apps_title">アプリ</string>
+    <string name="announce_apps_description">チェックを入れたアプリの通知だけを読み上げます。最近通知があったアプリが先に表示されます。</string>
+    <string name="announce_apps_loading">アプリを読み込んでいます…</string>
+    <string name="announce_apps_empty">アプリが見つかりません。</string>
+    <string name="announce_apps_none_ticked">1つ以上のアプリにチェックを入れてください。それまでは何も読み上げられません。</string>
+    <string name="announce_conditions_note">通知を読み上げるのは、AirPodsがXpodsに接続され、少なくとも片方のAirPodを耳に装着していて、音声がAirPodsに出力されているときだけです。サイレント通知、非表示の通知、すでに読み上げた通知の繰り返し、継続中の通知、着信、アラームは読み上げません。サイレント モードの設定にも従います。</string>
+    <string name="announce_background_note">スマートフォンの再起動後やXpodsのアップデート後は、Xpodsを一度開くまで、Androidによって読み上げがブロックされる場合があります。</string>
+    <string name="announce_unknown_app">通知</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="head_tracking_compat_title">Режим сумісності</string>
+    <string name="head_tracking_compat_description">Надсилає альтернативні команди для запуску й зупинки відстеження голови. Змініть цей параметр, якщо відстеження голови не запускається.</string>
+    <string name="activity_live">Наживо</string>
+    <string name="activity_bpm_unit">bpm</string>
+    <string name="activity_duration">Тривалість: %1$s</string>
+    <string name="head_tracking_velocity">Швидкість</string>
+    <string name="head_tracking_axis_horizontal">Горизонталь</string>
+    <string name="head_tracking_axis_vertical">Вертикаль</string>
+    <string name="head_tracking_test_gestures">Перевірити жести головою</string>
+    <string name="head_tracking_gesture_yes">Виявлено жест «Так».</string>
+    <string name="head_tracking_gesture_no">Виявлено жест «Ні».</string>
+</resources>

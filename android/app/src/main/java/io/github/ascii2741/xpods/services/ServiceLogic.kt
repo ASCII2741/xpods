@@ -19,6 +19,7 @@
 
 package io.github.ascii2741.xpods.services
 
+import android.media.AudioManager
 import io.github.ascii2741.xpods.bluetooth.CaseStatus
 import io.github.ascii2741.xpods.data.Battery
 import io.github.ascii2741.xpods.data.BatteryComponent
@@ -97,15 +98,58 @@ internal object ServiceLogic {
     /**
      * The switch decision for activating [target]. [activeAddress] is the address of the connected
      * socket (null when none), [pending] the address of a connect in flight, [saved] the saved pair
-     * (`mac_address`), [wearingActive] whether the connected pair is worn. Case-insensitive.
+     * (`mac_address`), [wearingActive] whether the connected pair is worn. [userRequested]: the user
+     * chose [target] in the app, so a worn pair does not hold it back. Case-insensitive.
      */
-    fun pairSwitch(target: String, pending: String?, activeAddress: String?, wearingActive: Boolean, saved: String): PairSwitch =
+    fun pairSwitch(
+        target: String,
+        pending: String?,
+        activeAddress: String?,
+        wearingActive: Boolean,
+        saved: String,
+        userRequested: Boolean = false
+    ): PairSwitch =
         when {
             target.equals(pending, ignoreCase = true) || target.equals(activeAddress, ignoreCase = true) -> PairSwitch.ALREADY_ACTIVE
-            activeAddress != null && wearingActive -> PairSwitch.KEEP_WORN
+            activeAddress != null && wearingActive && !userRequested -> PairSwitch.KEEP_WORN
             target.equals(saved, ignoreCase = true) -> PairSwitch.SAME_PAIR
             else -> PairSwitch.SWITCH
         }
+
+    /** Whether listening [mode] (1 off, 2 noise cancellation, 3 transparency, 4 adaptive) can be set on these AirPods. */
+    fun modeAvailable(mode: Int, listeningModes: Boolean, adaptive: Boolean, offAllowed: Boolean): Boolean =
+        listeningModes && when (mode) {
+            1 -> offAllowed
+            2, 3 -> true
+            4 -> adaptive
+            else -> false
+        }
+
+    /**
+     * The mode after [currentMode] among those enabled in [configByte] (1 off, 2 noise cancellation,
+     * 4 transparency, 8 adaptive), in the order off, transparency, adaptive, noise cancellation.
+     * With none enabled the current mode stays.
+     */
+    fun nextMode(currentMode: Int, configByte: Int, offAllowed: Boolean): Int {
+        val enabled = buildList {
+            if ((configByte and 0x01) != 0 && offAllowed) add(1)
+            if ((configByte and 0x04) != 0) add(3)
+            if ((configByte and 0x08) != 0) add(4)
+            if ((configByte and 0x02) != 0) add(2)
+        }
+        if (enabled.isEmpty()) return currentMode
+        // indexOf is -1 for a mode that is not enabled, so the cycle then starts at the first one.
+        return enabled[(enabled.indexOf(currentMode) + 1) % enabled.size]
+    }
+
+    /**
+     * True when [audioMode] (an [AudioManager] mode) says that the phone rings or that any app is in a call.
+     * A screened or redirected call is not in the user's ears.
+     */
+    fun inCall(audioMode: Int): Boolean = when (audioMode) {
+        AudioManager.MODE_RINGTONE, AudioManager.MODE_IN_CALL, AudioManager.MODE_IN_COMMUNICATION -> true
+        else -> false
+    }
 
     /** True when at least one bud reports in-ear (0x00). */
     fun wearing(earStatus: List<Byte>): Boolean = earStatus.any { it == IN_EAR }

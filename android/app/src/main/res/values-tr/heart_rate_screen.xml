@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hr_not_connected">Nabzınızı ölçmek için AirPods\'unuzu bağlayın.</string>
+    <string name="hr_intro">AirPods\'un birini veya her ikisini takın ve Ölçümü başlat\'a basın.</string>
+    <string name="hr_measuring">Ölçülüyor. AirPods\'unuzu kulağınızdan çıkarmayın.</string>
+    <string name="hr_section_session">Bu ölçüm</string>
+    <string name="hr_stat_lowest">En düşük</string>
+    <string name="hr_stat_average">Ortalama</string>
+    <string name="hr_stat_highest">En yüksek</string>
+    <string name="hr_stat_duration">Süre</string>
+    <string name="hr_section_measurement">Ölçüm</string>
+    <string name="hr_background">Bu ekrandan çıktığımda ölçmeye devam et</string>
+    <string name="hr_background_description">Açıkken ölçüm, siz Ölçümü durdur\'a basana veya AirPods\'un bağlantısı kesilene kadar devam eder. Daha fazla pil kullanır. Kapalıyken ölçüm, bu ekrandan çıktığınızda veya telefonun ekranı kapandığında durur.</string>
+    <string name="hr_health_connect_description">Ölçümlerinizi, ölçülen her dakika için bir kayıt olacak şekilde Health Connect\'e ekler.</string>
+    <string name="hr_health_connect_denied">Health Connect erişimine izin verilmedi.</string>
+    <string name="hr_alert_high">Yüksek nabız uyarısı</string>
+    <string name="hr_alert_low">Düşük nabız uyarısı</string>
+    <string name="hr_alert_off">Kapalı</string>
+    <string name="hr_alert_above">Bir dakika boyunca %1$d bpm üzerindeyse bildir</string>
+    <string name="hr_alert_below">Bir dakika boyunca %1$d bpm altındaysa bildir</string>
+    <string name="hr_alert_note">Uyarılar yalnızca nabız ölçülürken kontrol edilir.</string>
+    <string name="hr_notifications_needed">Nabız uyarıları almak için bildirimlere izin verin.</string>
+    <string name="hr_allow_notifications">Bildirimlere izin ver</string>
+    <string name="hr_open_notification_settings">Bildirim ayarlarını aç</string>
+    <string name="hr_reading_info">AirPods\'unuzdan bilgiler okunuyor…</string>
+    <string name="hr_not_supported">Bu AirPods\'ta nabız sensörü yok.</string>
+    <string name="hr_medical_note">Yalnızca fitness amaçlıdır. Xpods ve bu ölçümler tıbbi cihaz değildir ve herhangi bir rahatsızlığı teşhis veya tedavi etmek için kullanılmamalıdır.</string>
+    <string name="hr_start_workout">Antrenman başlat</string>
+    <string name="hr_alert_channel">Nabız uyarıları</string>
+    <string name="hr_alert_channel_description">Xpods nabzınızı ölçerken, nabzınız seçtiğiniz sınırların üzerinde veya altında kalırsa sizi uyarır.</string>
+    <string name="hr_alert_high_title">Yüksek nabız</string>
+    <string name="hr_alert_low_title">Düşük nabız</string>
+    <string name="hr_alert_body">Nabzınız bir dakikadır seçtiğiniz aralığın dışında.</string>
+</resources>

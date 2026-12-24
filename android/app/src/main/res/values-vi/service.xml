@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_service_name">Dịch vụ nền</string>
+    <string name="channel_service_description">Duy trì kết nối giữa Xpods và AirPods của bạn. Bạn có thể ẩn thông báo này.</string>
+    <string name="channel_status_name">Trạng thái AirPods</string>
+    <string name="channel_status_description">Hiển thị pin và chế độ nghe khi AirPods đang kết nối.</string>
+    <string name="service_running_title">Xpods đang chạy</string>
+    <string name="service_running_text">Nhấn để ẩn thông báo này.</string>
+    <string name="status_part">%1$s %2$d%%</string>
+    <string name="status_part_charging">%1$s %2$d%%, đang sạc</string>
+    <string name="status_public_title">Đã kết nối AirPods</string>
+    <string name="status_reconnect">Kết nối lại</string>
+    <string name="audio_hint_title">Điều khiển âm lượng đang tạm dừng</string>
+    <string name="audio_hint_text">Sau khi điện thoại khởi động lại, Android tạm dừng tính năng này cho đến khi bạn mở Xpods một lần. Nhấn để mở.</string>
+    <string name="toast_connect_failed">Không thể kết nối với AirPods của bạn.</string>
+    <string name="toast_call_answered">Đã trả lời cuộc gọi</string>
+    <string name="toast_call_answer_failed">Không thể trả lời cuộc gọi.</string>
+    <string name="toast_call_declined">Đã từ chối cuộc gọi</string>
+    <string name="toast_call_decline_failed">Không thể từ chối cuộc gọi.</string>
+    <string name="other_device">thiết bị khác</string>
+    <string name="widget_battery_part">%1$s: %2$d%%</string>
+    <string name="widget_phone">Điện thoại</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_type_title">운동 유형</string>
+    <string name="workout_type_walking">걷기</string>
+    <string name="workout_type_running">달리기</string>
+    <string name="workout_type_biking">자전거 타기</string>
+    <string name="workout_type_strength">근력 운동</string>
+    <string name="workout_type_other">기타 운동</string>
+    <string name="workout_max_hr">최대 심박수</string>
+    <string name="workout_max_hr_description">심박수 구간은 %1$d bpm을 기준으로 합니다. 일반적인 추정치는 220에서 나이를 뺀 값입니다.</string>
+    <string name="workout_not_connected">운동을 시작하려면 AirPods를 연결하세요.</string>
+    <string name="workout_ready">운동하는 동안 화면이 꺼져 있어도 AirPods가 심박수를 측정합니다.</string>
+    <string name="workout_start">운동 시작</string>
+    <string name="workout_health_connect_on">운동을 종료하면 심박수와 함께 Health Connect에 저장됩니다.</string>
+    <string name="workout_health_connect_off">운동을 Health Connect에 저장하려면 심박수 화면에서 ‘Health Connect에 저장’을 켜세요.</string>
+    <string name="workout_health_connect_permission">운동을 Health Connect에 저장하려면 Xpods가 운동 데이터를 쓸 수 있도록 허용하세요.</string>
+    <string name="workout_health_connect_play">이 버전에서는 운동을 Health Connect에 저장할 수 없습니다.</string>
+    <string name="workout_paused">일시 정지됨</string>
+    <string name="workout_paused_note">일시 정지되었습니다. 심박수는 계속 표시되지만 이 운동에는 반영되지 않습니다.</string>
+    <string name="workout_reconnecting">AirPods 연결이 끊겼습니다. 운동은 계속되며, 다시 연결되면 심박수가 다시 표시됩니다.</string>
+    <string name="workout_not_measuring">심박수를 측정하고 있지 않습니다.</string>
+    <string name="workout_measure">심박수 측정</string>
+    <string name="workout_pause">일시 정지</string>
+    <string name="workout_resume">재개</string>
+    <string name="workout_end">운동 종료</string>
+    <string name="workout_zone">구간 %1$d</string>
+    <string name="workout_zone_below">구간 1 미만</string>
+    <string name="workout_zone_range">%1$d–%2$d bpm</string>
+    <string name="workout_zone_from">%1$d bpm 이상</string>
+    <string name="workout_section_stats">이번 운동</string>
+    <string name="workout_section_zones">심박수 구간별 시간</string>
+    <string name="workout_zone_note">구간은 최대 심박수 %1$d bpm을 기준으로 합니다.</string>
+    <string name="workout_leave_title">운동 화면을 나가시겠습니까?</string>
+    <string name="workout_leave_message">운동과 심박수 측정은 계속됩니다. 일시 정지하거나 종료하려면 ‘심박수’에서 ‘운동 시작’을 눌러 이 화면으로 돌아오세요.</string>
+    <string name="workout_leave">나가기</string>
+    <string name="workout_stay">머무르기</string>
+    <string name="workout_summary_title">운동이 종료되었습니다</string>
+    <string name="workout_saving">Health Connect에 저장 중…</string>
+    <string name="workout_saved">Health Connect에 저장되었습니다.</string>
+    <string name="workout_not_saved">운동을 Health Connect에 저장하지 못했습니다.</string>
+    <string name="workout_health_connect_hint">Health Connect에 저장되지 않았습니다. 운동을 저장하려면 심박수 화면에서 ‘Health Connect에 저장’을 켜세요.</string>
+    <string name="workout_health_connect_permission_needed">아직 저장되지 않았습니다. 이 운동을 저장하려면 Xpods가 Health Connect에 운동 데이터를 쓸 수 있도록 허용하세요.</string>
+    <string name="workout_too_short">%1$d초 미만의 운동은 Health Connect에 저장되지 않습니다.</string>
+    <string name="workout_done">완료</string>
+</resources>

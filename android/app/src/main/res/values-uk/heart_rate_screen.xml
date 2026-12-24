@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hr_not_connected">Підключіть AirPods, щоб виміряти пульс.</string>
+    <string name="hr_intro">Надягніть один або обидва AirPods і натисніть «Почати вимірювання».</string>
+    <string name="hr_measuring">Вимірювання триває. Не виймайте AirPods із вух.</string>
+    <string name="hr_section_session">Це вимірювання</string>
+    <string name="hr_stat_lowest">Найнижчий</string>
+    <string name="hr_stat_average">Середній</string>
+    <string name="hr_stat_highest">Найвищий</string>
+    <string name="hr_stat_duration">Тривалість</string>
+    <string name="hr_section_measurement">Вимірювання</string>
+    <string name="hr_background">Продовжувати вимірювання, коли я виходжу з цього екрана</string>
+    <string name="hr_background_description">Якщо ввімкнено, вимірювання триває, доки ви не натиснете «Зупинити вимірювання» або AirPods не відʼєднаються. Заряд витрачається швидше. Якщо вимкнено, воно зупиняється, коли ви виходите з цього екрана або дисплей вимикається.</string>
+    <string name="hr_health_connect_description">Додає ваші показники в Health Connect: один запис на кожну хвилину вимірювання.</string>
+    <string name="hr_health_connect_denied">Доступ до Health Connect не надано.</string>
+    <string name="hr_alert_high">Сповіщення про високий пульс</string>
+    <string name="hr_alert_low">Сповіщення про низький пульс</string>
+    <string name="hr_alert_off">Вимкнено</string>
+    <string name="hr_alert_above">Сповіщати, якщо пульс вищий за %1$d bpm протягом хвилини</string>
+    <string name="hr_alert_below">Сповіщати, якщо пульс нижчий за %1$d bpm протягом хвилини</string>
+    <string name="hr_alert_note">Сповіщення працюють лише під час вимірювання пульсу.</string>
+    <string name="hr_notifications_needed">Щоб отримувати сповіщення про пульс, надайте дозвіл на сповіщення.</string>
+    <string name="hr_allow_notifications">Дозволити сповіщення</string>
+    <string name="hr_open_notification_settings">Відкрити налаштування сповіщень</string>
+    <string name="hr_reading_info">Зчитування даних із ваших AirPods…</string>
+    <string name="hr_not_supported">Ці AirPods не мають датчика пульсу.</string>
+    <string name="hr_medical_note">Лише для фітнесу. Xpods і ці показники не є медичним виробом, і їх не можна використовувати для діагностики чи лікування будь-яких захворювань.</string>
+    <string name="hr_start_workout">Почати тренування</string>
+    <string name="hr_alert_channel">Сповіщення про пульс</string>
+    <string name="hr_alert_channel_description">Повідомляє, коли ваш пульс залишається вищим або нижчим за вибрані вами межі, поки Xpods його вимірює.</string>
+    <string name="hr_alert_high_title">Високий пульс</string>
+    <string name="hr_alert_low_title">Низький пульс</string>
+    <string name="hr_alert_body">Ваш пульс уже хвилину поза вибраним вами діапазоном.</string>
+</resources>

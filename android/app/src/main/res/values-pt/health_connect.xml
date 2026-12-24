@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="health_rationale_title">Como o Xpods usa o Health Connect</string>
+    <string name="health_rationale_body">O Xpods só grava dados no Health Connect depois que você ativa Salvar no Health Connect na tela Frequência cardíaca.\n\nO que é gravado: a frequência cardíaca medida pelos seus AirPods, salva como um registro por minuto de medição, e os treinos que você registra no Xpods, com horário de início, horário de término e tipo. Cada registro indica o modelo dos seus AirPods como dispositivo de origem.\n\nO Xpods só pede permissão para gravar. Ele não lê nenhum dado do Health Connect, e o Xpods em si não faz upload de nada. Você decide, no Health Connect, quais outros aplicativos podem ler esses dados.\n\nPara parar, desative Salvar no Health Connect ou remova as permissões do Xpods no Health Connect. Os dados já gravados permanecem no Health Connect até você excluí-los lá.\n\nAs leituras de frequência cardíaca do Xpods são apenas para fins de condicionamento físico e não são medições médicas.</string>
+    <string name="health_connect_toggle">Salvar no Health Connect</string>
+    <string name="health_connect_unavailable">O Health Connect não está disponível neste dispositivo. Ele precisa do Android 14 ou posterior.</string>
+    <string name="health_connect_grant">Permitir acesso no Health Connect</string>
+</resources>

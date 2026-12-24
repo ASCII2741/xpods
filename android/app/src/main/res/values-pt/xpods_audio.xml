@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hearing_aid_enable_title">Ativar Auxiliar de Audição</string>
+    <string name="hearing_aid_enable_message">Ativar o Auxiliar de Audição desativará as Adaptações de Fone de Ouvido e o Modo Transparência Personalizado.</string>
+    <string name="hearing_aid_enable_confirm">Ativar</string>
+    <string name="eq_recommended_description">Seus AirPods usam a equalização integrada. Escolha Personalizado para ajustar graves, médios e agudos.</string>
+</resources>

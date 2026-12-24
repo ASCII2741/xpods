@@ -17,7 +17,6 @@
     <string name="adaptive">Adaptive</string>
     <string name="noise_cancellation">Noise Cancellation</string>
     <string name="press_and_hold_airpods">Press and Hold AirPods</string>
-    <string name="press_and_hold_listening_mode_description">Press and hold the stem to cycle between the selected listening modes.</string>
     <string name="head_gestures">Head Gestures</string>
     <string name="left">Left</string>
     <string name="right">Right</string>
@@ -127,7 +126,6 @@
     <string name="act_as_an_apple_device_description">Enables multi-device connectivity and Accessibility features like customizing transparency mode (amplification, tone, ambient noise reduction, conversation boost, and EQ)</string>
     <string name="reset">Reset</string>
     <string name="found_offset_restart_bluetooth">Please restart the Bluetooth process</string>
-    <string name="digital_assistant">Digital Assistant</string>
     <string name="on">On</string>
     <string name="camera_remote">Camera Remote</string>
     <string name="camera_control">Camera Control</string>

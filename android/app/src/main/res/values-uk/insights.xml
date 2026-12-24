@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="insights_title">Заряд і використання</string>
+    <string name="insights_time_left">Залишилося часу</string>
+    <string name="insights_about_left">Залишилося приблизно %1$s</string>
+    <string name="insights_per_charge">На одному заряді</string>
+    <string name="insights_about">Приблизно %1$s</string>
+    <string name="insights_needs_session">Щоб оцінити, скільки часу залишилося, Xpods потрібен один сеанс прослуховування.</string>
+    <string name="insights_today">Сьогодні у вухах</string>
+    <string name="insights_chart_title">У вухах за останні 7 днів</string>
+    <string name="insights_chart_description">Останні 7 днів: %1$s. Усього %2$s.</string>
+    <string name="insights_day_value">%1$s %2$s</string>
+    <string name="insights_modes_title">Режими прослуховування за останні 7 днів</string>
+    <string name="insights_mode_value">%1$s · %2$d%%</string>
+    <string name="insights_empty">Поносіть AirPods якийсь час, і тут зʼявляться дані про використання.</string>
+    <string name="insights_note">Вимірюється на цьому телефоні, поки ваші AirPods підключені й у вухах. Вимірювання ведеться завжди; дані можна будь-коли очистити. Про те, що ви слухаєте, нічого не записується.</string>
+    <string name="insights_clear">Очистити історію використання</string>
+    <string name="insights_clear_message">Історію використання й виміряний час роботи від акумулятора буде видалено з цього телефона.</string>
+    <string name="insights_clear_confirm">Очистити</string>
+    <string name="insights_duration_h_min">%1$d год %2$d хв</string>
+    <string name="insights_duration_min">%1$d хв</string>
+</resources>

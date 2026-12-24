@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="whats_new_1_title">Yeni ana sayfa</string>
+    <string name="whats_new_1_body">Pil, kalan süre, dinleme modu ve araçlarınız tek ekranda. AirPods ayarlarının ve uygulama ayarlarının kendi sekmeleri var.</string>
+    <string name="whats_new_2_title">Rutinler</string>
+    <string name="whats_new_2_body">Aramalar sırasında, bir AirPod\'u çıkardığınızda veya AirPods\'u taktığınızda dinleme modunu ya da Sohbet Farkındalığı\'nı Xpods değiştirsin.</string>
+    <string name="whats_new_3_title">Kontrolleriniz</string>
+    <string name="whats_new_3_body">Her AirPod\'da iki kez basmanın, üç kez basmanın ve basılı tutmanın ne yapacağını seçin.</string>
+    <string name="whats_new_4_title">Kalan süre</string>
+    <string name="whats_new_4_body">Xpods, bir dinleme oturumundan sonra pilin ne kadar dayanacağını ve AirPods\'unuzu nasıl kullandığınızı gösterir.</string>
+    <string name="whats_new_5_title">Bağlı kalır</string>
+    <string name="whats_new_5_body">AirPods\'unuz yanıt vermediğinde Xpods yeniden dener. Bildirimde dinleme modu ve onu değiştirmek için düğmeler görünür.</string>
+    <string name="whats_new_6_title">Diğer yenilikler</string>
+    <string name="whats_new_6_body">Uyku zamanlayıcısı, ekolayzer ön ayarları ve tüm AirPods\'larınızın listesi.</string>
+    <string name="whats_new_7_title">Hâlâ ücretsiz</string>
+    <string name="whats_new_7_body">Reklam yok, hesap yok, internet erişimi yok.</string>
+</resources>

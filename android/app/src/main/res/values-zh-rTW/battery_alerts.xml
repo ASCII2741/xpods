@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_alerts_channel">低電量</string>
+    <string name="battery_alerts_channel_description">AirPod 或充電盒電量不足時提醒你。</string>
+    <string name="battery_alerts_toggle">低電量通知</string>
+    <string name="battery_alerts_toggle_description">每只 AirPod 和充電盒的電量降至百分之 20 和百分之 10 時，各通知一次。</string>
+    <string name="battery_alert_title_left">左耳 AirPod 電量不足</string>
+    <string name="battery_alert_title_right">右耳 AirPod 電量不足</string>
+    <string name="battery_alert_title_case">充電盒電量不足</string>
+    <string name="battery_alert_text">剩餘電量 %1$d%%</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_service_name">Arka plan hizmeti</string>
+    <string name="channel_service_description">Xpods\'un AirPods\'unuza bağlı kalmasını sağlar. Bu bildirimi gizleyebilirsiniz.</string>
+    <string name="channel_status_name">AirPods durumu</string>
+    <string name="channel_status_description">AirPods\'unuz bağlıyken pil ve dinleme modu.</string>
+    <string name="service_running_title">Xpods çalışıyor</string>
+    <string name="service_running_text">Bu bildirimi gizlemek için dokunun.</string>
+    <string name="status_part">%1$s %%%2$d</string>
+    <string name="status_part_charging">%1$s %%%2$d, şarj oluyor</string>
+    <string name="status_public_title">AirPods bağlı</string>
+    <string name="status_reconnect">Yeniden bağlan</string>
+    <string name="audio_hint_title">Ses kontrolü duraklatıldı</string>
+    <string name="audio_hint_text">Yeniden başlatmanın ardından Android, siz Xpods\'u bir kez açana kadar bunu duraklatır. Açmak için dokunun.</string>
+    <string name="toast_connect_failed">AirPods\'unuza bağlanılamadı.</string>
+    <string name="toast_call_answered">Arama yanıtlandı</string>
+    <string name="toast_call_answer_failed">Arama yanıtlanamadı.</string>
+    <string name="toast_call_declined">Arama reddedildi</string>
+    <string name="toast_call_decline_failed">Arama reddedilemedi.</string>
+    <string name="other_device">başka bir cihaz</string>
+    <string name="widget_battery_part">%1$s: %%%2$d</string>
+    <string name="widget_phone">Telefon</string>
+</resources>

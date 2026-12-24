@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recordings_save">Sauvegarder</string>
+    <string name="recordings_export">Exporter…</string>
+    <string name="recordings_no_space">Impossible de conserver cet enregistrement dans l\'app. Libérez de l\'espace, supprimez d\'anciens enregistrements ou utilisez « Exporter » pour le sauvegarder ailleurs.</string>
+    <string name="recordings_saved">Enregistrements sauvegardés</string>
+    <string name="recordings_empty">Aucun enregistrement sauvegardé pour l\'instant. Enregistrez un extrait ci-dessus et appuyez sur « Sauvegarder » pour le conserver ici.</string>
+    <string name="recordings_entry">%1$s · %2$s</string>
+    <string name="recordings_playing">%1$s · Lecture</string>
+    <string name="recordings_paused">%1$s · En pause</string>
+    <string name="recordings_total_size">Les enregistrements occupent %1$s sur ce téléphone. Ils restent sur cet appareil et ne sont pas inclus dans les sauvegardes.</string>
+    <string name="recordings_actions">Autres actions</string>
+    <string name="recordings_share">Partager</string>
+    <string name="recordings_share_title">Partager l\'enregistrement</string>
+    <string name="recordings_share_error">Aucune app n\'est disponible pour partager cet enregistrement.</string>
+    <string name="recordings_rename">Renommer</string>
+    <string name="recordings_rename_title">Renommer l\'enregistrement</string>
+    <string name="recordings_name_hint">Nom</string>
+    <string name="recordings_name_invalid">Saisissez un nom sans barre oblique.</string>
+    <string name="recordings_rename_error">Impossible de renommer cet enregistrement.</string>
+    <string name="recordings_delete">Supprimer</string>
+    <string name="recordings_delete_title">Supprimer l\'enregistrement ?</string>
+    <string name="recordings_delete_message">« %1$s » sera supprimé de ce téléphone. Cette action est irréversible.</string>
+    <string name="recordings_delete_error">Impossible de supprimer cet enregistrement.</string>
+    <string name="recordings_play_error">Impossible de lire cet enregistrement.</string>
+</resources>

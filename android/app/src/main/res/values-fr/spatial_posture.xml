@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spatial_audio">Son spatial</string>
+    <string name="spatial_on">Activé pour les contenus multicanaux</string>
+    <string name="spatial_on_stereo">Activé pour les contenus stéréo et multicanaux</string>
+    <string name="spatial_on_other">Activé</string>
+    <string name="spatial_off">Désactivé</string>
+    <string name="spatial_unavailable">Non disponible pour la sortie audio actuelle</string>
+    <string name="spatial_unsupported">Non pris en charge sur ce téléphone</string>
+    <string name="spatial_unknown">Android n\'a signalé aucun état</string>
+    <string name="spatial_head_tracking_note">Le son spatial avec suivi de la tête nécessite un accès root sur Android.</string>
+    <string name="spatial_head_tracker_available">Android signale un capteur de suivi de la tête pour la sortie audio actuelle.</string>
+    <string name="posture_title">Posture</string>
+    <string name="posture_neck_angle">Angle du cou</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">Démarrez le suivi de la tête pour voir l\'angle de votre cou.</string>
+    <string name="posture_calibrate_hint">Asseyez-vous bien droit, regardez droit devant vous et appuyez sur « Calibrer la posture droite ».</string>
+    <string name="posture_waiting">En attente des données de suivi de la tête. Continuez à regarder droit devant vous.</string>
+    <string name="posture_no_data">Aucune donnée de suivi de la tête. Vérifiez que les AirPods sont dans vos oreilles.</string>
+    <string name="posture_calibrate">Calibrer la posture droite</string>
+    <string name="posture_slouch_warning">Votre tête est penchée de plus de %1$d° vers le bas depuis %2$d secondes. Redressez-vous et relevez la tête.</string>
+    <string name="posture_note">Une valeur positive signifie que votre tête est penchée vers le bas par rapport à la position calibrée. La mesure se fait uniquement tant que cet écran est ouvert ; rien n\'est suivi en arrière-plan.</string>
+</resources>

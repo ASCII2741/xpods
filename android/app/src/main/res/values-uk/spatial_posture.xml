@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spatial_audio">Просторове звучання</string>
+    <string name="spatial_on">Увімкнено для багатоканального звуку</string>
+    <string name="spatial_on_stereo">Увімкнено для стерео- та багатоканального звуку</string>
+    <string name="spatial_on_other">Увімкнено</string>
+    <string name="spatial_off">Вимкнено</string>
+    <string name="spatial_unavailable">Недоступно для поточного аудіовиходу</string>
+    <string name="spatial_unsupported">Не підтримується на цьому телефоні</string>
+    <string name="spatial_unknown">Android не повідомив про стан</string>
+    <string name="spatial_head_tracking_note">Для просторового звучання з відстеженням голови на Android потрібен root-доступ.</string>
+    <string name="spatial_head_tracker_available">Android повідомляє, що для поточного аудіовиходу є датчик відстеження голови.</string>
+    <string name="posture_title">Постава</string>
+    <string name="posture_neck_angle">Кут нахилу шиї</string>
+    <string name="posture_degrees">%1$+d°</string>
+    <string name="posture_start_tracking">Запустіть відстеження голови, щоб бачити кут нахилу шиї.</string>
+    <string name="posture_calibrate_hint">Сядьте рівно, дивіться прямо перед собою й натисніть «Відкалібрувати поставу».</string>
+    <string name="posture_waiting">Очікування даних відстеження голови. Продовжуйте дивитися прямо перед собою.</string>
+    <string name="posture_no_data">Немає даних відстеження голови. Перевірте, чи AirPods у ваших вухах.</string>
+    <string name="posture_calibrate">Відкалібрувати поставу</string>
+    <string name="posture_slouch_warning">Ваша голова вже %2$d с нахилена вниз більш ніж на %1$d°. Сядьте рівно й підніміть голову.</string>
+    <string name="posture_note">Додатні значення означають, що голову нахилено вниз відносно відкаліброваного положення. Вимірюється, лише поки відкрито цей екран; у фоновому режимі нічого не відстежується.</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="troubleshooting_step_xposed">請在 Xposed 中確認 Xpods 模組的作用範圍包含 Bluetooth。</string>
+    <string name="troubleshooting_step_disconnect">將 AirPods 放入充電盒並闔上盒蓋，讓 AirPods 中斷連線。</string>
+    <string name="troubleshooting_step_preparing">正在準備收集記錄…</string>
+    <string name="troubleshooting_step_collecting">打開充電盒並連接 AirPods。連線幾秒後就會停止收集，你也可以輕觸「停止」。</string>
+    <string name="troubleshooting_step_done">已收集記錄。請儲存或分享。</string>
+    <string name="troubleshooting_open_xposed">開啟 Xposed 設定</string>
+    <string name="troubleshooting_continue">繼續</string>
+    <string name="troubleshooting_preparing">正在準備…</string>
+    <string name="troubleshooting_collecting">正在收集記錄…</string>
+    <string name="troubleshooting_stop">停止</string>
+    <string name="troubleshooting_share">分享</string>
+    <string name="troubleshooting_save">儲存</string>
+    <string name="troubleshooting_done">完成</string>
+    <string name="troubleshooting_share_log">分享記錄</string>
+    <string name="troubleshooting_log_content">記錄</string>
+    <string name="troubleshooting_log_saved">記錄已儲存</string>
+    <string name="troubleshooting_log_saved_named">記錄已儲存：%1$s</string>
+    <string name="troubleshooting_save_failed">無法儲存記錄：%1$s</string>
+    <string name="troubleshooting_collect_failed">無法收集記錄：%1$s</string>
+    <string name="troubleshooting_log_load_failed">無法開啟記錄：%1$s</string>
+    <string name="troubleshooting_collection_stopped">已停止收集記錄</string>
+    <string name="troubleshooting_delete">刪除</string>
+    <string name="troubleshooting_delete_all">全部刪除</string>
+    <string name="troubleshooting_delete_log_title">要刪除這份記錄嗎？</string>
+    <string name="troubleshooting_delete_all_title">要刪除所有記錄嗎？</string>
+    <string name="troubleshooting_delete_message">這項操作無法復原。</string>
+    <string name="troubleshooting_log_deleted">記錄已刪除</string>
+    <string name="troubleshooting_delete_failed">無法刪除這份記錄</string>
+    <string name="troubleshooting_delete_all_failed">無法刪除這些記錄</string>
+    <plurals name="troubleshooting_logs_deleted">
+        <item quantity="other">已刪除 %d 份記錄</item>
+    </plurals>
+</resources>

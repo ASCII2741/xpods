@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome">Chào mừng bạn đến với Xpods</string>
+    <string name="onboarding_continue">Tiếp tục</string>
+    <string name="onboarding_step">Bước %1$d/%2$d</string>
+    <string name="onboarding_this_phone">Điện thoại này: %1$s %2$s, Android %3$s</string>
+    <string name="onboarding_permissions_required">Bắt buộc</string>
+    <string name="onboarding_permissions_optional">Không bắt buộc</string>
+    <string name="onboarding_permission_bluetooth">Bluetooth</string>
+    <string name="onboarding_permission_bluetooth_description">Giao tiếp với AirPods của bạn</string>
+    <string name="onboarding_permission_notifications">Thông báo</string>
+    <string name="onboarding_permission_notifications_description">Hiển thị trạng thái pin</string>
+    <string name="onboarding_permission_phone">Điện thoại</string>
+    <string name="onboarding_permission_phone_description">Trả lời cuộc gọi bằng cử chỉ đầu</string>
+    <string name="onboarding_permission_overlay">Hiện trên các ứng dụng khác</string>
+    <string name="onboarding_permission_overlay_description">Hiển thị cửa sổ bật lên khi AirPods ở gần hoặc khi âm thanh chuyển sang AirPods</string>
+    <string name="onboarding_permission_granted">Đã cấp</string>
+    <string name="onboarding_grant_all">Cấp tất cả</string>
+    <string name="release_notes_done">Xong</string>
+</resources>

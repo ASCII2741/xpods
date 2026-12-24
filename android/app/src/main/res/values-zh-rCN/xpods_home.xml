@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_connected">已连接</string>
+    <string name="home_battery_level">%1$s，百分之 %2$d</string>
+    <string name="home_battery_level_charging">%1$s，百分之 %2$d，正在充电</string>
+    <string name="home_battery_unknown">%1$s，未知</string>
+    <string name="home_disconnect_audio_hint">Xpods 已断开连接。如要同时断开音频，请使用 Android 的 Bluetooth 设置。</string>
+    <string name="empty_airpods_tab">请连接 AirPods 以更改其设置。</string>
+    <string name="home_bluetooth_off">蓝牙已关闭。</string>
+    <string name="home_turn_on_bluetooth">打开蓝牙</string>
+    <string name="home_permission_missing">Xpods 需要“附近的设备”权限才能找到你的 AirPods。</string>
+    <string name="home_open_app_settings">打开应用设置</string>
+    <string name="home_connecting">正在连接你的 AirPods…</string>
+</resources>

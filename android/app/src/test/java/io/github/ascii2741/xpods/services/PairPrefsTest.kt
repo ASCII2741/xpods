@@ -78,6 +78,20 @@ class PairPrefsTest {
     }
 
     @Test
+    fun theBatteryDrainAndTheOpenRoutineChangesMoveWithTheirPair() {
+        val all = live(a, "Pro 3", 7, true) + mapOf(
+            "mac_address" to a, "drain_min_per_pct" to 4.5f, "routine_pending" to "CALL;2;3;-1;-1"
+        )
+        val onB = apply(all, PairPrefs.planSwitch(all, a, b))
+        assertEquals(4.5f, onB[PairPrefs.slot(a, "drain_min_per_pct")])
+        assertNull(onB["drain_min_per_pct"])
+        assertNull(onB["routine_pending"])
+        val backOnA = apply(onB, PairPrefs.planSwitch(onB, b, a))
+        assertEquals(4.5f, backOnA["drain_min_per_pct"])
+        assertEquals("CALL;2;3;-1;-1", backOnA["routine_pending"])
+    }
+
+    @Test
     fun aKeyTheOldPairLacksRemovesItsStaleSlot() {
         val all = mapOf("airpods_info_mac" to a, "mac_address" to a, PairPrefs.slot(a, "camera_remote_gesture") to "SINGLE_PRESS")
         val edits = PairPrefs.planSwitch(all, a, b)

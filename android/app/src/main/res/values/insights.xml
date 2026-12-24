@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Battery and usage: time left, runtime per charge, and the time the AirPods were worn.
+    Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="insights_title">Battery and usage</string>
+
+    <!-- Battery. %1$s is a duration, such as 3 h 20 min. -->
+    <string name="insights_time_left">Time left</string>
+    <string name="insights_about_left">About %1$s left</string>
+    <string name="insights_per_charge">Per charge</string>
+    <string name="insights_about">About %1$s</string>
+    <string name="insights_needs_session">Xpods needs one listening session to estimate the time left.</string>
+
+    <!-- Time worn -->
+    <string name="insights_today">In your ears today</string>
+    <string name="insights_chart_title">In your ears, last 7 days</string>
+    <!-- The chart, read by TalkBack. %1$s lists the days (insights_day_value), %2$s is the total. -->
+    <string name="insights_chart_description">Last 7 days: %1$s. %2$s in total.</string>
+    <!-- Day of the week, then a duration -->
+    <string name="insights_day_value">%1$s %2$s</string>
+    <string name="insights_modes_title">Listening modes, last 7 days</string>
+    <!-- Duration, then its share -->
+    <string name="insights_mode_value">%1$s · %2$d%%</string>
+    <string name="insights_empty">Wear your AirPods for a while and your usage appears here.</string>
+    <string name="insights_note">Measured on this phone while your AirPods are connected and in your ears. It is always measured; you can clear it at any time. Nothing is recorded about what you listen to.</string>
+
+    <!-- Clear -->
+    <string name="insights_clear">Clear usage history</string>
+    <string name="insights_clear_message">This removes the usage history and the measured battery runtime from this phone.</string>
+    <string name="insights_clear_confirm">Clear</string>
+
+    <!-- Durations: hours and minutes, or minutes alone under an hour -->
+    <string name="insights_duration_h_min">%1$d h %2$d min</string>
+    <string name="insights_duration_min">%1$d min</string>
+</resources>

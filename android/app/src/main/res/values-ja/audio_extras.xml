@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eq_preset_bass">低音ブースト</string>
+    <string name="eq_preset_vocal">ボーカル</string>
+    <string name="eq_preset_treble">高音ブースト</string>
+    <string name="sleep_timer">スリープタイマー</string>
+    <string name="sleep_timer_minutes">%1$d分</string>
+    <string name="sleep_timer_stops_in">あと%1$d分で停止</string>
+    <string name="sleep_timer_cancel">タイマーをキャンセル</string>
+    <string name="sleep_timer_note">時間になると、再生中のメディアを一時停止します。</string>
+    <string name="sleep_timer_notification">時間になると、再生を一時停止します。</string>
+</resources>

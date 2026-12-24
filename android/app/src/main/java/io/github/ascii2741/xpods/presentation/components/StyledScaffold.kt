@@ -72,8 +72,9 @@ import io.github.ascii2741.xpods.presentation.theme.XpodsShapes
 private val ScreenGradientMid = Color(0xFF0D1030)
 
 /**
- * The app's one scaffold: the screen background behind everything, an Xpods top bar (mark and
- * wordmark on the root screen, back button and title elsewhere) and content padded below the bar.
+ * The app's one scaffold: the screen background behind everything, an Xpods top bar (a back button
+ * when there is one, then the mark and wordmark or, without [wordmark], the title) and content
+ * padded below that bar and above [bottomBar].
  */
 @Composable
 fun StyledScaffold(
@@ -84,6 +85,8 @@ fun StyledScaffold(
     onNavigateBack: () -> Unit = {},
     actionButtons: List<@Composable () -> Unit> = emptyList(),
     snackbarHostState: SnackbarHostState = remember { SnackbarHostState() },
+    wordmark: Boolean = !showBackButton,
+    bottomBar: @Composable () -> Unit = {},
     content: @Composable () -> Unit
 ) {
     val colors = Xpods.colors
@@ -112,9 +115,10 @@ fun StyledScaffold(
                 enter = fadeIn() + slideInVertically(initialOffsetY = { -it }),
                 exit = fadeOut() + slideOutVertically(targetOffsetY = { -it })
             ) {
-                TopBar(title, showBackButton, onNavigateBack, actionButtons)
+                TopBar(title, showBackButton, wordmark, onNavigateBack, actionButtons)
             }
-        }
+        },
+        bottomBar = bottomBar
     ) { innerPadding ->
         // With the bar hidden (onboarding, what's new) the screen handles the system bars itself.
         Box(
@@ -131,6 +135,7 @@ fun StyledScaffold(
 private fun TopBar(
     title: String,
     showBackButton: Boolean,
+    wordmark: Boolean,
     onNavigateBack: () -> Unit,
     actionButtons: List<@Composable () -> Unit>
 ) {
@@ -159,19 +164,10 @@ private fun TopBar(
                     modifier = Modifier.size(XpodsDimens.iconSize)
                 )
             }
-            Crossfade(targetState = title, modifier = Modifier.weight(1f), label = "topBarTitle") {
-                Text(
-                    text = it,
-                    style = Xpods.type.title,
-                    color = colors.text,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.semantics { heading() }
-                )
-            }
-        } else {
-            // Root screen: the mark and wordmark stand in for the title. Both are decorative, so
-            // the row carries the name for TalkBack.
+        }
+        if (wordmark) {
+            // The mark and wordmark stand in for the title. Both are decorative, so the row
+            // carries the name for TalkBack.
             val appName = stringResource(R.string.app_name)
             Row(
                 modifier = Modifier
@@ -185,6 +181,17 @@ private fun TopBar(
             ) {
                 XpodsMark(Modifier.size(30.dp))
                 XpodsWordmark(style = Xpods.type.title.copy(fontWeight = FontWeight.ExtraBold))
+            }
+        } else {
+            Crossfade(targetState = title, modifier = Modifier.weight(1f), label = "topBarTitle") {
+                Text(
+                    text = it,
+                    style = Xpods.type.title,
+                    color = colors.text,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.semantics { heading() }
+                )
             }
         }
         actionButtons.forEach { actionButton -> actionButton() }

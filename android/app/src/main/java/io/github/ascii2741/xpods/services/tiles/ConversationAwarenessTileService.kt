@@ -91,6 +91,9 @@ class ConversationAwarenessTileService : TileService() {
             updateTile()
             return
         }
+        // After a start from the background Android ignores the app's volume changes until a tap starts the service.
+        // Only while connected: without the Bluetooth permission such a start would end the app.
+        runCatching { startForegroundService(Intent(this, AirPodsService::class.java)) }
         val enabled = reportedValue(service) == ENABLED
         val sent = try {
             service.aacpManager.sendControlCommand(

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_welcome">Xpods\'a hoş geldiniz</string>
+    <string name="onboarding_continue">Devam et</string>
+    <string name="onboarding_step">%1$d. adım, toplam %2$d adım</string>
+    <string name="onboarding_this_phone">Bu telefon: %1$s %2$s, Android %3$s</string>
+    <string name="onboarding_permissions_required">Gerekli</string>
+    <string name="onboarding_permissions_optional">İsteğe bağlı</string>
+    <string name="onboarding_permission_bluetooth">Bluetooth</string>
+    <string name="onboarding_permission_bluetooth_description">AirPods\'unuzla iletişim kurmak için</string>
+    <string name="onboarding_permission_notifications">Bildirimler</string>
+    <string name="onboarding_permission_notifications_description">Pil durumunu göstermek için</string>
+    <string name="onboarding_permission_phone">Telefon</string>
+    <string name="onboarding_permission_phone_description">Aramaları kafa hareketleriyle yanıtlamak için</string>
+    <string name="onboarding_permission_overlay">Diğer uygulamaların üzerinde göster</string>
+    <string name="onboarding_permission_overlay_description">AirPods yakındayken veya ses AirPods\'a geçtiğinde açılır pencere göstermek için</string>
+    <string name="onboarding_permission_granted">İzin verildi</string>
+    <string name="onboarding_grant_all">Tümüne izin ver</string>
+    <string name="release_notes_done">Bitti</string>
+</resources>

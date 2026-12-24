@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_anc_label">Режим прослуховування</string>
+    <string name="tile_conversation_awareness">Виявлення Розмови</string>
+    <string name="tile_camera">Пульт камери</string>
+    <string name="tile_mode_off">Вимкнено</string>
+    <string name="tile_mode_transparency">Проникність</string>
+    <string name="tile_mode_adaptive">Адаптування</string>
+    <string name="tile_mode_noise_cancellation">Шумогасіння</string>
+    <string name="tile_disconnected">Відʼєднано</string>
+    <string name="tile_not_supported">Немає підтримки</string>
+    <string name="shortcut_camera_short">Камера</string>
+    <string name="shortcut_camera_long">Пульт камери</string>
+    <string name="shortcut_heart_rate_short">Пульс</string>
+    <string name="shortcut_heart_rate_long">Виміряти пульс</string>
+    <string name="shortcut_find_short">Знайти</string>
+    <string name="shortcut_find_long">Знайти AirPods</string>
+</resources>

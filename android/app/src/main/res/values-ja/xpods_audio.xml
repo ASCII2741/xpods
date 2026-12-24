@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hearing_aid_enable_title">ヒアリング補助を有効にする</string>
+    <string name="hearing_aid_enable_message">ヒアリング補助を有効にすると、「ヘッドフォン調整」とカスタマイズした外部音取り込みモードは無効になります。</string>
+    <string name="hearing_aid_enable_confirm">有効にする</string>
+    <string name="eq_recommended_description">AirPodsに内蔵されたチューニングを使用します。低音域、中音域、高音域を調整するには「カスタム」を選択してください。</string>
+</resources>

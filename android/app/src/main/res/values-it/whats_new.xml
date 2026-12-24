@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="whats_new_1_title">Una nuova Home</string>
+    <string name="whats_new_1_body">Batteria, tempo rimanente, modalità di ascolto e i tuoi strumenti in un\'unica schermata. Le impostazioni degli AirPods e quelle dell\'app hanno schede separate.</string>
+    <string name="whats_new_2_title">Routine</string>
+    <string name="whats_new_2_body">Lascia che Xpods modifichi la modalità di ascolto o Rilevamento conversazione durante le chiamate, quando togli un AirPod o quando indossi i tuoi AirPods.</string>
+    <string name="whats_new_3_title">I tuoi controlli</string>
+    <string name="whats_new_3_body">Scegli cosa fanno la doppia pressione, la tripla pressione e la pressione prolungata su ciascun AirPod.</string>
+    <string name="whats_new_4_title">Tempo rimanente</string>
+    <string name="whats_new_4_body">Dopo una sessione di ascolto, Xpods mostra quanto durerà la batteria e come usi i tuoi AirPods.</string>
+    <string name="whats_new_5_title">Resta connesso</string>
+    <string name="whats_new_5_body">Xpods riprova quando i tuoi AirPods non rispondono, e la notifica mostra la modalità di ascolto con i pulsanti per cambiarla.</string>
+    <string name="whats_new_6_title">Altre novità</string>
+    <string name="whats_new_6_body">Un timer di spegnimento, preset dell\'equalizzatore e un elenco di tutti i tuoi AirPods.</string>
+    <string name="whats_new_7_title">Resta gratuito</string>
+    <string name="whats_new_7_body">Nessuna pubblicità, nessun account, nessun accesso a internet.</string>
+</resources>

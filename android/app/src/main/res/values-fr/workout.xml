@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="workout_type_title">Type d\'entraînement</string>
+    <string name="workout_type_walking">Marche</string>
+    <string name="workout_type_running">Course à pied</string>
+    <string name="workout_type_biking">Vélo</string>
+    <string name="workout_type_strength">Musculation</string>
+    <string name="workout_type_other">Autre entraînement</string>
+    <string name="workout_max_hr">Fréquence cardiaque maximale</string>
+    <string name="workout_max_hr_description">Les zones de fréquence cardiaque sont basées sur %1$d bpm. Une estimation courante est 220 moins votre âge.</string>
+    <string name="workout_not_connected">Connectez vos AirPods pour démarrer un entraînement.</string>
+    <string name="workout_ready">Vos AirPods mesurent votre fréquence cardiaque pendant l\'entraînement, même quand l\'écran est éteint.</string>
+    <string name="workout_start">Démarrer l\'entraînement</string>
+    <string name="workout_health_connect_on">Quand vous terminez un entraînement, il est enregistré dans Health Connect avec votre fréquence cardiaque.</string>
+    <string name="workout_health_connect_off">Pour enregistrer les entraînements dans Health Connect, activez « Enregistrer dans Health Connect » sur l\'écran « Fréquence cardiaque ».</string>
+    <string name="workout_health_connect_permission">Pour enregistrer les entraînements dans Health Connect, autorisez Xpods à écrire les données d\'exercice.</string>
+    <string name="workout_health_connect_play">L\'enregistrement des entraînements dans Health Connect n\'est pas disponible dans cette version.</string>
+    <string name="workout_paused">En pause</string>
+    <string name="workout_paused_note">En pause. Votre fréquence cardiaque reste affichée, mais ne compte pas pour cet entraînement.</string>
+    <string name="workout_reconnecting">AirPods déconnectés. L\'entraînement continue, et la fréquence cardiaque reviendra quand ils se reconnecteront.</string>
+    <string name="workout_not_measuring">La fréquence cardiaque n\'est pas mesurée.</string>
+    <string name="workout_measure">Mesurer la fréquence cardiaque</string>
+    <string name="workout_pause">Pause</string>
+    <string name="workout_resume">Reprendre</string>
+    <string name="workout_end">Terminer l\'entraînement</string>
+    <string name="workout_zone">Zone %1$d</string>
+    <string name="workout_zone_below">Sous la zone 1</string>
+    <string name="workout_zone_range">%1$d–%2$d bpm</string>
+    <string name="workout_zone_from">%1$d bpm et plus</string>
+    <string name="workout_section_stats">Cet entraînement</string>
+    <string name="workout_section_zones">Temps par zone de fréquence cardiaque</string>
+    <string name="workout_zone_note">Les zones sont basées sur une fréquence cardiaque maximale de %1$d bpm.</string>
+    <string name="workout_leave_title">Quitter l\'écran d\'entraînement ?</string>
+    <string name="workout_leave_message">L\'entraînement continue et votre fréquence cardiaque est toujours mesurée. Pour le mettre en pause ou le terminer, revenez par « Fréquence cardiaque », puis « Démarrer un entraînement ».</string>
+    <string name="workout_leave">Quitter</string>
+    <string name="workout_stay">Rester</string>
+    <string name="workout_summary_title">Entraînement terminé</string>
+    <string name="workout_saving">Enregistrement dans Health Connect…</string>
+    <string name="workout_saved">Enregistré dans Health Connect.</string>
+    <string name="workout_not_saved">Impossible d\'enregistrer l\'entraînement dans Health Connect.</string>
+    <string name="workout_health_connect_hint">Non enregistré dans Health Connect. Pour enregistrer les entraînements, activez « Enregistrer dans Health Connect » sur l\'écran « Fréquence cardiaque ».</string>
+    <string name="workout_health_connect_permission_needed">Pas encore enregistré. Autorisez Xpods à écrire les données d\'exercice dans Health Connect pour enregistrer cet entraînement.</string>
+    <string name="workout_too_short">Les entraînements de moins de %1$d secondes ne sont pas enregistrés dans Health Connect.</string>
+    <string name="workout_done">Terminé</string>
+</resources>

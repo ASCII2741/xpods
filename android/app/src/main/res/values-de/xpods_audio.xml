@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hearing_aid_enable_title">Hörhilfe aktivieren</string>
+    <string name="hearing_aid_enable_message">Wenn du die Hörhilfe aktivierst, werden die Kopfhöreranpassungen und der angepasste Transparenzmodus deaktiviert.</string>
+    <string name="hearing_aid_enable_confirm">Aktivieren</string>
+    <string name="eq_recommended_description">Deine AirPods verwenden ihre integrierte Klangabstimmung. Wähle „Eigene“, um Tiefen, Mitten und Höhen anzupassen.</string>
+</resources>

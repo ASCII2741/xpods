@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="health_rationale_title">Xpods, Health Connect\'i nasıl kullanır?</string>
+    <string name="health_rationale_body">Xpods, Health Connect\'e yalnızca siz Nabız ekranında Health Connect\'e kaydet seçeneğini açtıktan sonra veri yazar.\n\nYazılan veriler: AirPods\'unuzun ölçtüğü nabız (ölçülen her dakika için bir kayıt olarak) ve Xpods\'ta kaydettiğiniz antrenmanlar (başlangıç saati, bitiş saati ve türüyle birlikte). Her kayıtta kaynak cihaz olarak AirPods modeliniz belirtilir.\n\nXpods yalnızca yazma izni ister. Health Connect\'ten hiçbir veri okumaz ve Xpods\'un kendisi hiçbir yere veri yüklemez. Bu verileri başka hangi uygulamaların okuyabileceğine Health Connect\'te siz karar verirsiniz.\n\nDurdurmak için Health Connect\'e kaydet seçeneğini kapatın veya Health Connect\'te Xpods izinlerini kaldırın. Daha önce yazılmış veriler, siz oradan silene kadar Health Connect\'te kalır.\n\nXpods\'taki nabız ölçümleri yalnızca fitness amaçlıdır ve tıbbi ölçüm değildir.</string>
+    <string name="health_connect_toggle">Health Connect\'e kaydet</string>
+    <string name="health_connect_unavailable">Health Connect bu cihazda kullanılamıyor. Android 14 veya üzeri gerekir.</string>
+    <string name="health_connect_grant">Health Connect\'te erişime izin ver</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recordings_save">Salva</string>
+    <string name="recordings_export">Esporta…</string>
+    <string name="recordings_no_space">Impossibile conservare questa registrazione nell\'app. Libera spazio di archiviazione, elimina vecchie registrazioni oppure usa \"Esporta\" per salvarla altrove.</string>
+    <string name="recordings_saved">Registrazioni salvate</string>
+    <string name="recordings_empty">Ancora nessuna registrazione salvata. Registra una clip qui sopra e tocca \"Salva\" per conservarla qui.</string>
+    <string name="recordings_entry">%1$s · %2$s</string>
+    <string name="recordings_playing">%1$s · In riproduzione</string>
+    <string name="recordings_paused">%1$s · In pausa</string>
+    <string name="recordings_total_size">Le registrazioni occupano %1$s su questo telefono. Restano su questo dispositivo e non vengono incluse nei backup.</string>
+    <string name="recordings_actions">Altre azioni</string>
+    <string name="recordings_share">Condividi</string>
+    <string name="recordings_share_title">Condividi registrazione</string>
+    <string name="recordings_share_error">Nessuna app disponibile per condividere questa registrazione.</string>
+    <string name="recordings_rename">Rinomina</string>
+    <string name="recordings_rename_title">Rinomina registrazione</string>
+    <string name="recordings_name_hint">Nome</string>
+    <string name="recordings_name_invalid">Inserisci un nome senza barre oblique.</string>
+    <string name="recordings_rename_error">Impossibile rinominare questa registrazione.</string>
+    <string name="recordings_delete">Elimina</string>
+    <string name="recordings_delete_title">Eliminare la registrazione?</string>
+    <string name="recordings_delete_message">\"%1$s\" verrà rimossa da questo telefono. Questa operazione non può essere annullata.</string>
+    <string name="recordings_delete_error">Impossibile eliminare questa registrazione.</string>
+    <string name="recordings_play_error">Impossibile riprodurre questa registrazione.</string>
+</resources>

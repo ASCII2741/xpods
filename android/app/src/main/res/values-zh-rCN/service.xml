@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_service_name">后台服务</string>
+    <string name="channel_service_description">让 Xpods 与你的 AirPods 保持连接。你可以隐藏此通知。</string>
+    <string name="channel_status_name">AirPods 状态</string>
+    <string name="channel_status_description">AirPods 连接期间显示电量和聆听模式。</string>
+    <string name="service_running_title">Xpods 正在运行</string>
+    <string name="service_running_text">点按即可隐藏此通知。</string>
+    <string name="status_part">%1$s %2$d%%</string>
+    <string name="status_part_charging">%1$s %2$d%%，正在充电</string>
+    <string name="status_public_title">AirPods 已连接</string>
+    <string name="status_reconnect">重新连接</string>
+    <string name="audio_hint_title">音量控制已暂停</string>
+    <string name="audio_hint_text">手机重启后，Android 会暂停音量控制，直到你打开一次 Xpods。点按即可打开。</string>
+    <string name="toast_connect_failed">无法连接到你的 AirPods。</string>
+    <string name="toast_call_answered">已接听来电</string>
+    <string name="toast_call_answer_failed">无法接听来电。</string>
+    <string name="toast_call_declined">已拒接来电</string>
+    <string name="toast_call_decline_failed">无法拒接来电。</string>
+    <string name="other_device">其他设备</string>
+    <string name="widget_battery_part">%1$s：%2$d%%</string>
+    <string name="widget_phone">手机</string>
+</resources>

@@ -1,6 +1,6 @@
 # Xpods Privacy Policy
 
-Effective date: December 13, 2026
+Effective date: December 24, 2026
 
 Xpods brings AirPods features to Android. This policy explains how the FOSS and
 Google Play builds handle your information.
@@ -38,7 +38,8 @@ Xpods is independent and is not affiliated with or endorsed by Apple.
 | Your phone's Bluetooth address | Needed by the AirPods protocol for connection and audio switching | App-private settings | Clear app storage or uninstall |
 | Apps chosen for Announce Notifications (FOSS) | To know which notifications to read aloud | App-private settings | Untick the apps, or clear app storage |
 | Heart-rate alert limits, workout type and maximum heart rate (FOSS) | To apply your preferences | App-private settings | Clear app storage or uninstall |
-| Last seen: time, battery levels, in-ear or in-case state | Find AirPods | App-private file | "Forget last seen" |
+| Last seen, for each of your AirPods: time, battery levels, in-ear or in-case state | Find AirPods and My AirPods | App-private file | "Forget last seen" |
+| Usage history of up to 30 days: time your AirPods were in your ears per day and per listening mode, and how fast their battery drains. Older days are deleted the next time you wear your AirPods. No audio, no apps, no location. Always measured while your AirPods are connected | To show Battery and usage and the time left | App-private file and settings | "Clear usage history" |
 | One hearing-check result, only if you tap "Keep result" | To show it again later | App-private file | "Delete kept result" |
 | Saved microphone recordings | Because you tapped Save | App-private folder | Delete in Recordings |
 | Troubleshooting log files (rooted phones only) | Because you started a log capture | App-private folder | Clear app storage or uninstall |
@@ -64,6 +65,10 @@ service when they connect.
 Xpods observes whether the phone is ringing, in a call or idle, and can answer or end a
 call when you use the AirPods controls, including with head gestures. Xpods does not read
 phone numbers, contacts or call history.
+
+Routines look only at the phone's audio mode: ringing, in a call or not in a call. This
+needs no permission and includes calls in other apps. It does not show Xpods which app is
+used or who is calling.
 
 ### Heart rate (FOSS)
 Heart-rate readings from your AirPods are kept in memory only, to show your current heart
@@ -112,8 +117,9 @@ transcript is cleared when you leave the screen.
 
 ### Find AirPods
 When your AirPods disconnect, Xpods saves the time, their battery levels and whether they
-were in your ears or in the case. No location is recorded. If you enable the left-behind
-alert, Xpods posts a notification when they do not reconnect shortly afterwards.
+were in your ears or in the case, separately for each of your AirPods. No location is
+recorded. If you enable the left-behind alert, Xpods posts a notification when they do not
+reconnect shortly afterwards.
 
 ### Hearing Check
 Answers and results are kept in memory and discarded when you leave the check. A result
@@ -166,12 +172,14 @@ Messages you send are used only to reply to you and fix problems.
 | Permission | Used for |
 | --- | --- |
 | Bluetooth (connect, scan, advertise) | Finding, connecting to and controlling your AirPods. The scan is not used for location. |
-| Notifications | The connection notification, battery, heart-rate and left-behind alerts |
+| Notifications | The connection notification, battery, heart-rate and left-behind alerts, the sleep timer's countdown |
+| Promoted notifications | Showing the sleep timer's countdown in the status bar |
+| Keep the phone awake | Only until a sleep timer you started ends |
 | Foreground service, run at startup, companion device | Staying connected in the background |
 | Phone state, answer calls | Knowing when a call is ringing or active; answering and ending calls from the AirPods |
 | Microphone | AirPods recorder, Live Translation, sound in videos |
 | Camera | The camera remote screen |
-| Display over other apps | The connection popup |
+| Display over other apps | The connection popup, and opening the digital assistant from a stem press |
 | Modify audio settings | Volume and audio routing features |
 | Health Connect: write heart rate, write exercise (FOSS) | Saving measurements and workouts when you turn that on |
 | Notification access (FOSS) | Announce Notifications and call gestures for other apps |

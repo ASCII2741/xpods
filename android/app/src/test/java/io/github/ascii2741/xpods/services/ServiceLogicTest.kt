@@ -197,6 +197,79 @@ class ServiceLogicTest {
     }
 
     @Test
+    fun aSwitchTheUserAskedForReplacesAWornPair() {
+        // [phone] is connected and worn.
+        fun decide(target: String, saved: String, userRequested: Boolean) =
+            ServiceLogic.pairSwitch(target, null, phone, true, saved, userRequested)
+        assertEquals(ServiceLogic.PairSwitch.KEEP_WORN, decide(other, phone, userRequested = false))
+        assertEquals(ServiceLogic.PairSwitch.SWITCH, decide(other, phone, userRequested = true))
+        assertEquals(ServiceLogic.PairSwitch.KEEP_WORN, decide(other, other, userRequested = false))
+        assertEquals(ServiceLogic.PairSwitch.SAME_PAIR, decide(other, other, userRequested = true))
+    }
+
+    @Test
+    fun aSwitchTheUserAskedForToTheActivePairDoesNothing() {
+        assertEquals(
+            ServiceLogic.PairSwitch.ALREADY_ACTIVE,
+            ServiceLogic.pairSwitch(phone, null, phone.lowercase(), true, phone, userRequested = true)
+        )
+        assertEquals(
+            ServiceLogic.PairSwitch.ALREADY_ACTIVE,
+            ServiceLogic.pairSwitch(other, other, phone, true, phone, userRequested = true)
+        )
+    }
+
+    @Test
+    fun modesNeedTheirCapabilityOrSetting() {
+        assertTrue(ServiceLogic.modeAvailable(1, listeningModes = true, adaptive = false, offAllowed = true))
+        assertFalse(ServiceLogic.modeAvailable(1, listeningModes = true, adaptive = true, offAllowed = false))
+        assertTrue(ServiceLogic.modeAvailable(2, listeningModes = true, adaptive = false, offAllowed = false))
+        assertTrue(ServiceLogic.modeAvailable(3, listeningModes = true, adaptive = false, offAllowed = false))
+        assertTrue(ServiceLogic.modeAvailable(4, listeningModes = true, adaptive = true, offAllowed = false))
+        assertFalse(ServiceLogic.modeAvailable(4, listeningModes = true, adaptive = false, offAllowed = true))
+    }
+
+    @Test
+    fun noModeIsAvailableWithoutListeningModesOrOutsideOneToFour() {
+        for (mode in 1..4) {
+            assertFalse(ServiceLogic.modeAvailable(mode, listeningModes = false, adaptive = true, offAllowed = true))
+        }
+        for (mode in listOf(-1, 0, 5)) {
+            assertFalse(ServiceLogic.modeAvailable(mode, listeningModes = true, adaptive = true, offAllowed = true))
+        }
+    }
+
+    @Test
+    fun nextModeCyclesThroughTheEnabledModes() {
+        // Transparency, adaptive, noise cancellation, then around again.
+        assertEquals(4, ServiceLogic.nextMode(3, 0b1110, false))
+        assertEquals(2, ServiceLogic.nextMode(4, 0b1110, false))
+        assertEquals(3, ServiceLogic.nextMode(2, 0b1110, false))
+        // Off comes first when it is allowed, and is skipped when it is not.
+        assertEquals(3, ServiceLogic.nextMode(1, 0b0111, true))
+        assertEquals(1, ServiceLogic.nextMode(2, 0b0111, true))
+        assertEquals(3, ServiceLogic.nextMode(2, 0b0111, false))
+    }
+
+    @Test
+    fun nextModeStartsAtTheFirstEnabledModeWhenTheCurrentOneIsNot() {
+        assertEquals(3, ServiceLogic.nextMode(0, 0b1110, true))
+        assertEquals(3, ServiceLogic.nextMode(1, 0b0111, false))
+    }
+
+    @Test
+    fun nextModeKeepsTheCurrentModeWhenNoneIsEnabled() {
+        assertEquals(3, ServiceLogic.nextMode(3, 0, true))
+        assertEquals(1, ServiceLogic.nextMode(1, 0b0001, false))
+    }
+
+    @Test
+    fun inCallWhileThePhoneRingsOrACallIsOn() {
+        // Ringing, a phone call and a call in another app; not idle, screened, redirected or invalid.
+        assertEquals(listOf(1, 2, 3), (-2..6).filter { ServiceLogic.inCall(it) })
+    }
+
+    @Test
     fun wearingWhenAnyBudIsInEar() {
         assertTrue(ServiceLogic.wearing(ear(0x00, 0x01)))
         assertTrue(ServiceLogic.wearing(ear(0x01, 0x00)))

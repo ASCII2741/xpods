@@ -38,7 +38,6 @@ import io.github.ascii2741.xpods.data.AirPodsPro3
 import io.github.ascii2741.xpods.utils.BluetoothCryptography
 import javax.crypto.Cipher
 import javax.crypto.spec.SecretKeySpec
-import kotlin.collections.iterator
 import kotlin.io.encoding.Base64
 import kotlin.io.encoding.ExperimentalEncodingApi
 
@@ -337,8 +336,10 @@ class BLEManager(private val context: Context) {
                         listener.onLidStateChanged(parsedStatus.lidOpen)
                         Log.d(TAG, "Lid state ${if (parsedStatus.lidOpen) "opened" else "closed"} (detected from new device)")
                     }
+                    // Later adverts report only what changed, so the first one reports its levels here.
+                    listener.onBatteryChanged(parsedStatus)
                 } else {
-                    if (parsedStatus != previousStatus) {
+                    if (!parsedStatus.sameStateAs(previousStatus)) {
                         listener.onDeviceStatusChanged(parsedStatus, previousStatus)
                     }
 
@@ -596,3 +597,7 @@ class BLEManager(private val context: Context) {
         private const val LID_CLOSE_TIMEOUT_MS = 2500L
     }
 }
+
+/** Equal apart from lastSeen and rssi, which change with every advert. */
+internal fun BLEManager.AirPodsStatus.sameStateAs(other: BLEManager.AirPodsStatus): Boolean =
+    copy(lastSeen = 0, rssi = 0) == other.copy(lastSeen = 0, rssi = 0)

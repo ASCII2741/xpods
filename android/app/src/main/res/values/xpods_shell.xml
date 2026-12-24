@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    Xpods app shell: top bar titles and action buttons.
+    Xpods app shell: tabs, top bar titles and action buttons.
     Copyright (C) 2026 ASCII2741 and Xpods contributors. See the project README and LICENSE for terms.
 -->
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- The tabs of the bottom bar; the third one is "settings". -->
+    <string name="tab_home">Home</string>
+    <string name="tab_airpods" translatable="false">AirPods</string>
     <string name="privacy_policy_title">Privacy policy</string>
     <string name="head_tracking_start">Start head tracking</string>
     <string name="head_tracking_stop">Pause head tracking</string>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="companion_title">Conexão em segundo plano</string>
+    <string name="companion_toggle">Manter conectado em segundo plano</string>
+    <string name="companion_description">Permite que o Android inicie o Xpods quando seus AirPods se conectarem, mesmo que o aplicativo tenha sido fechado, e mostre o novo nome nas configurações de Bluetooth depois que você os renomear. O Android pede sua permissão uma única vez.</string>
+    <string name="companion_no_airpods">Conecte seus AirPods a este telefone uma vez e depois ative esta opção.</string>
+    <string name="companion_waiting">Aguardando a confirmação do Android…</string>
+    <string name="companion_failed">O Android não encontrou os AirPods. Mantenha-os conectados e fora do estojo e tente novamente.</string>
+    <string name="companion_other_airpods">Configurado para outros AirPods. Para usar com estes AirPods, desative e ative novamente.</string>
+</resources>

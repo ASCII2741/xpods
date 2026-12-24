@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="my_airpods_title">我的 AirPods</string>
+    <string name="my_airpods_in_use">使用中</string>
+    <string name="my_airpods_connected">已連線</string>
+    <string name="my_airpods_not_connected">未連線</string>
+    <string name="my_airpods_part">%1$s %2$d%%</string>
+    <string name="my_airpods_last_seen">上次出現：%1$s</string>
+    <string name="my_airpods_use">使用這副 AirPods</string>
+    <string name="my_airpods_note">Xpods 一次只能控制一副 AirPods。若要將聲音切換到另一副，請在藍牙設定中選擇。</string>
+    <string name="my_airpods_bluetooth_settings">藍牙設定</string>
+    <string name="my_airpods_empty">尚未配對任何 AirPods。</string>
+</resources>
